@@ -1,17 +1,17 @@
 ## Problem
-_(Nội dung)_
+Sinh viên trong các trường đại học thường gặp nhiều khó khăn khi muốn mua hoặc bán lại sách cũ sau mỗi học kỳ. Việc trao đổi sách hiện nay chủ yếu diễn ra trên các nhóm Facebook, nơi thông tin thường rời rạc, dễ bị trôi bài. Ngoài ra, quá trình tìm kiếm sách cũ theo nhu cầu tốn nhiều thời gian. Chính vì vậy, nhu cầu về một nền tảng chuyên biệt dành riêng cho sinh viên để trao đổi, mua bán sách cũ một cách nhanh chóng, thuận tiện là rất lớn.
 
 ## Solution
-_(Nội dung)_
+Ứng dụng trao đổi - mua bán sách cũ cho phép người dùng đăng bài bán sách nhanh chóng, đính kèm các thông tin về sách (khoa, ngành, tác giả, năm xuất bản, tình trạng sách,...) và địa điểm giao dịch. Người dùng có thể lọc sách theo nhu cầu bằng tên sách, hình ảnh sách và có thể sắp xếp theo giá bán. Người mua và người bán có thể trò chuyện để xác nhận thời gian giao dịch.
 
 ## Value
-_(Nội dung)_
+Ứng dụng mang đến cho sinh viên sự tiện lợi và nhanh chóng, giúp họ dễ dàng tìm được đúng đầu sách mình cần hoặc đăng bán các loại sách cũ chỉ trong vài phút với thao tác đơn giản.
 
 ## Advantage
-_(Nội dung)_
+Dữ liệu sách được phân loại theo trường, khoa, ngành, giúp tìm nhanh và chính xác hơn. Thấy rõ xem sách đã bán hay chưa mà không cần nhắn hỏi trực tiếp người đăng.
 
 ## Customer/User
-_(Nội dung)_
+Đối tượng chính của ứng dụng là sinh viên trong các trường đại học, cao đẳng, bao gồm cả người bán - những sinh viên muốn thanh lý sách cũ mà mình không còn xài, và người mua - những sinh viên có nhu cầu tìm sách cũ với giá rẻ.
 
 ## Metrics đề xuất và giá trị kỳ vọng
 
