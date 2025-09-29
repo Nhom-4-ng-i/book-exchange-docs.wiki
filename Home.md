@@ -8,11 +8,11 @@ Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các t
 > * Dễ tham gia vào các group, dễ dàng đăng bài.
 
 * Nhược điểm:
-> <img width="861" height="680" alt="image" src="https://github.com/user-attachments/assets/49d5a32b-7fb0-4546-847b-531d67b91fb1" />
+> * <img width="861" height="680" alt="image" src="https://github.com/user-attachments/assets/49d5a32b-7fb0-4546-847b-531d67b91fb1" />
 > * Không nêu rõ tình trạng và thông tin chi tiết của sách, dẫn đến việc dễ bị mua sách không chất lượng như mong muốn.
-> <img width="860" height="679" alt="image" src="https://github.com/user-attachments/assets/08b4c704-864b-4f4d-a3b2-6ea9d833cc1f" />
+> * <img width="860" height="679" alt="image" src="https://github.com/user-attachments/assets/08b4c704-864b-4f4d-a3b2-6ea9d833cc1f" />
 > * Không rõ thông tin người bán sách, dẫn đến việc dễ bị lừa đảo, bị scam.
-> <img width="1919" height="801" alt="image" src="https://github.com/user-attachments/assets/a46888a2-8f72-42c0-8a27-33f950a6e8df" />
+> * <img width="1919" height="801" alt="image" src="https://github.com/user-attachments/assets/a46888a2-8f72-42c0-8a27-33f950a6e8df" />
 > * Không có tính năng tìm kiếm bộ lọc, khó tìm sách mong muốn.
 > * Không có khu vực, địa điểm trao đổi cụ thể dẫn đến việc khi tìm được sách mong muốn nhưng địa điểm trao đổi lại quá xa.
 
