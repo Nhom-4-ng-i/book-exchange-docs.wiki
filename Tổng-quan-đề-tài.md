@@ -7,14 +7,14 @@ Xuất phát từ vấn đề trên, nhóm chúng tôi đề xuất xây dựng 
 
 ## 1.2 Mục tiêu và ý nghĩa
 * Mục tiêu
-** Xây dựng một ứng dụng mobile có giao diện thân thiện, dễ sử dụng, tập trung hỗ trợ sinh viên trong việc đăng bán, tìm kiếm và liên hệ trao đổi sách/tài liệu cũ.
-** Cung cấp cơ chế tìm kiếm bộ lọc hiệu quả theo nhiều tiêu chí: ngành học, môn học, mã môn, tình trạng sách, vị trí.
-** Thiết kế form đăng sách/tài liệu chuẩn, bao gồm đầy đủ thông tin: tên, tác giả, môn học, mã môn, trạng thái, tình trạng, giá, hình ảnh, vị trí, phương thức trao đổi và thông tin liên hệ.
-** Đảm bảo cơ chế kiểm duyệt nhẹ nhằm hạn chế spam/rao vặt không liên quan và có chức năng báo cáo, chặn người dùng vi phạm.
+* * Xây dựng một ứng dụng mobile có giao diện thân thiện, dễ sử dụng, tập trung hỗ trợ sinh viên trong việc đăng bán, tìm kiếm và liên hệ trao đổi sách/tài liệu cũ.
+* * Cung cấp cơ chế tìm kiếm bộ lọc hiệu quả theo nhiều tiêu chí: ngành học, môn học, mã môn, tình trạng sách, vị trí.
+* * Thiết kế form đăng sách/tài liệu chuẩn, bao gồm đầy đủ thông tin: tên, tác giả, môn học, mã môn, trạng thái, tình trạng, giá, hình ảnh, vị trí, phương thức trao đổi và thông tin liên hệ.
+* * Đảm bảo cơ chế kiểm duyệt nhẹ nhằm hạn chế spam/rao vặt không liên quan và có chức năng báo cáo, chặn người dùng vi phạm.
 * Ý nghĩa
-** Giúp sinh viên tiết kiệm chi phí học tập nhờ việc tận dụng lại sách/tài liệu cũ.
-** Tạo ra một kênh trao đổi tập trung, minh bạch và đáng tin cậy hơn so với các nhóm mạng xã hội dàn trải.
-** Góp phần giảm lãng phí sách, khuyến khích tinh thần chia sẻ tri thức, đồng thời hỗ trợ phát triển cộng đồng học tập bền vững.
+* * Giúp sinh viên tiết kiệm chi phí học tập nhờ việc tận dụng lại sách/tài liệu cũ.
+* * Tạo ra một kênh trao đổi tập trung, minh bạch và đáng tin cậy hơn so với các nhóm mạng xã hội dàn trải.
+* * Góp phần giảm lãng phí sách, khuyến khích tinh thần chia sẻ tri thức, đồng thời hỗ trợ phát triển cộng đồng học tập bền vững.
 
 ## 1.3 Đối tượng sử dụng và phạm vi ứng dụng
 * Đối tượng sử dụng
