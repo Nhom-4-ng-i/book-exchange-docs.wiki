@@ -1,4 +1,4 @@
 - [Tổng quan đề tài](https://github.com/Nhom-4-ng-i/Exchange-old-books/wiki/T%E1%BB%95ng-quan-%C4%91%E1%BB%81-t%C3%A0i)
 - [Xây dựng bộ tiêu chí đánh giá](https://github.com/Nhom-4-ng-i/Exchange-old-books/wiki/X%C3%A2y-d%E1%BB%B1ng-b%E1%BB%99-ti%C3%AAu-ch%C3%AD-%C4%91%C3%A1nh-gi%C3%A1)
 - [Tổng hợp kết quả khảo sát](https://github.com/Nhom-4-ng-i/Exchange-old-books/wiki/T%E1%BB%95ng-h%E1%BB%A3p-k%E1%BA%BFt-qu%E1%BA%A3-kh%E1%BA%A3o-s%C3%A1t)
-- [[Mô hình Business Canvas](https://github.com/Nhom-4-ng-i/Exchange-old-books/wiki/M%C3%B4-h%C3%ACnh-Business-Canvas)]
+- [Mô hình Business Canvas](https://github.com/Nhom-4-ng-i/Exchange-old-books/wiki/M%C3%B4-h%C3%ACnh-Business-Canvas)
