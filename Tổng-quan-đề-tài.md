@@ -6,22 +6,22 @@ Hiện nay, việc trao đổi hoặc bán lại sách cũ chủ yếu diễn ra
 Xuất phát từ vấn đề trên, nhóm chúng tôi đề xuất xây dựng ứng dụng di động **“Trao đổi Sách Cũ cho Sinh viên”** – một nền tảng kết nối người có nhu cầu thanh lý sách/tài liệu với người cần tìm mua, đảm bảo tiện lợi, tiết kiệm, và tối ưu trải nghiệm người dùng.
 
 ## Mục tiêu và ý nghĩa
-Mục tiêu
+### Mục tiêu
 * Xây dựng một ứng dụng mobile có giao diện thân thiện, dễ sử dụng, tập trung hỗ trợ sinh viên trong việc đăng bán, tìm kiếm và liên hệ trao đổi sách/tài liệu cũ.
 * Cung cấp cơ chế tìm kiếm bộ lọc hiệu quả theo nhiều tiêu chí: ngành học, môn học, mã môn, tình trạng sách, vị trí.
 * Thiết kế form đăng sách/tài liệu chuẩn, bao gồm đầy đủ thông tin: tên, tác giả, môn học, mã môn, trạng thái, tình trạng, giá, hình ảnh, vị trí, phương thức trao đổi và thông tin liên hệ.
 * Đảm bảo cơ chế kiểm duyệt nhẹ nhằm hạn chế spam/rao vặt không liên quan và có chức năng báo cáo, chặn người dùng vi phạm.
-Ý nghĩa
+### Ý nghĩa
 * Giúp sinh viên tiết kiệm chi phí học tập nhờ việc tận dụng lại sách/tài liệu cũ.
 * Tạo ra một kênh trao đổi tập trung, minh bạch và đáng tin cậy hơn so với các nhóm mạng xã hội dàn trải.
 * Góp phần giảm lãng phí sách, khuyến khích tinh thần chia sẻ tri thức, đồng thời hỗ trợ phát triển cộng đồng học tập bền vững.
 
 ## Đối tượng sử dụng và phạm vi ứng dụng
-Đối tượng sử dụng
+### Đối tượng sử dụng
 * Học sinh/Sinh viên các trường trung học, đại học, cao đẳng có nhu cầu thanh lý/trao đổi sách/tài liệu tại thành phố Hồ Chí Minh hay rộng hơn là cả nước.
 * Cựu sinh viên có nhu cầu thanh lý/trao đổi sách/tài liệu.
 * Các câu lạc bộ, thư viện trường có nhu cầu tặng hoặc thu gom sách/tài liệu.
-Phạm vi ứng 
+### Phạm vi ứng 
 * Ứng dụng hoạt động chủ yếu trong môi trường học tập: lớp học, thư viện, ký túc xá.
 * Thời điểm sử dụng tập trung vào cuối kỳ/đầu kỳ khi sinh viên cần bán hoặc mua sách/tài liệu, trước mỗi kỳ thi khi cần ôn tập, hoặc khi chuyển nhà, ra trường.
 * Giai đoạn đầu triển khai trong phạm vi sinh viên trong khu vực, về lâu dài có thể mở rộng quy mô cho cộng đồng sinh viên trong nước hay hơn thế nữa là sinh viên quốc tế.
