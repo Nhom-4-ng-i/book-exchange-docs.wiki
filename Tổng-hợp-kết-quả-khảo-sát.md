@@ -2,16 +2,25 @@
 Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2025 đến 25/09/2025, với mục tiêu thu thập thông tin từ người dùng về nhu cầu và trải nghiệm khi mua bán sách cũ. Thời điểm kết thúc khảo sát được xác định khi đã thu thập đủ số liệu đại diện cho nhóm đối tượng mục tiêu (sinh viên trong độ tuổi từ 18 đến 24), và khi có đủ phản hồi để tiến hành phân tích sâu hơn. Để đảm bảo tính chính xác, khảo sát đã được dừng vào ngày 25/09/2025, sau khi dữ liệu đã được kiểm tra và đảm bảo đầy đủ.
 
 ## Trình bày dữ liệu bằng bảng biểu và biểu đồ
-<img width="580" height="290" alt="Screenshot 2025-09-30 at 22 27 30" src="https://github.com/user-attachments/assets/d5e506b1-2037-41ce-a21e-f9f22d616c7b" />
-<img width="579" height="297" alt="Screenshot 2025-09-30 at 22 51 41" src="https://github.com/user-attachments/assets/8e220c81-f5be-41ee-9625-bff639672a5e" />
+<img width="750" height="306" alt="Screenshot 2025-09-30 at 23 04 05" src="https://github.com/user-attachments/assets/f6b7f3ae-765a-4e60-b045-2e734b1be35d" />
 
-<img width="616" height="281" alt="Screenshot 2025-09-30 at 22 52 32" src="https://github.com/user-attachments/assets/9d3883d4-983a-4032-b101-a0f7a2d554f5" />
-<img width="575" height="284" alt="Screenshot 2025-09-30 at 22 52 57" src="https://github.com/user-attachments/assets/4bbb2cd1-b938-472c-b754-77fe40f96199" />
+<img width="753" height="304" alt="Screenshot 2025-09-30 at 23 04 20" src="https://github.com/user-attachments/assets/9573135c-8dd2-47f9-8be5-7c0b94c3d097" />
+<img width="744" height="299" alt="Screenshot 2025-09-30 at 23 04 27" src="https://github.com/user-attachments/assets/9afaacca-fa10-4857-97b8-8290ab490f72" />
+<img width="745" height="301" alt="Screenshot 2025-09-30 at 23 04 35" src="https://github.com/user-attachments/assets/67bd452a-003e-43f7-b29b-903589d37cc1" />
+<img width="740" height="297" alt="Screenshot 2025-09-30 at 23 04 43" src="https://github.com/user-attachments/assets/ebaed64e-f571-4fd7-aeec-a6d490501c70" />
+<img width="739" height="301" alt="Screenshot 2025-09-30 at 23 04 53" src="https://github.com/user-attachments/assets/52760909-6662-4130-8bd9-9cbaca706dfd" />
+<img width="738" height="292" alt="Screenshot 2025-09-30 at 23 05 02" src="https://github.com/user-attachments/assets/43ed8eba-77a0-4db1-aa35-e4ee4de149c1" />
+<img width="746" height="324" alt="Screenshot 2025-09-30 at 23 05 10" src="https://github.com/user-attachments/assets/afddd546-e39b-44aa-87d2-a8ab68aa95d2" />
+<img width="744" height="299" alt="Screenshot 2025-09-30 at 23 05 17" src="https://github.com/user-attachments/assets/634bacc1-c7d7-4aa4-b9ac-a0b666d95d5b" />
+<img width="738" height="352" alt="Screenshot 2025-09-30 at 23 05 24" src="https://github.com/user-attachments/assets/849e3fd8-ca34-43fb-b0c4-39b1411ba2d4" />
+<img width="740" height="296" alt="Screenshot 2025-09-30 at 23 05 31" src="https://github.com/user-attachments/assets/72c7d513-7972-4947-a135-f43959cdedca" />
+<img width="749" height="348" alt="Screenshot 2025-09-30 at 23 05 39" src="https://github.com/user-attachments/assets/1764c1b1-89c2-4681-a5bb-b41fe469ce98" />
+<img width="746" height="337" alt="Screenshot 2025-09-30 at 23 05 48" src="https://github.com/user-attachments/assets/282d9d5e-047b-459c-9bc7-ef60f0c441cd" />
+<img width="746" height="337" alt="Screenshot 2025-09-30 at 23 05 48" src="https://github.com/user-attachments/assets/11261ac8-0775-4125-b74d-e293f0e879e4" />
 
-<img width="608" height="285" alt="Screenshot 2025-09-30 at 22 53 38" src="https://github.com/user-attachments/assets/9d3fd370-e78d-4ed4-8fd8-274c67c9b518" />
-<img width="696" height="289" alt="Screenshot 2025-09-30 at 22 54 08" src="https://github.com/user-attachments/assets/30044a03-52b6-490d-a2ad-6d0d565f09d3" />
-
-link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6fN0-aNzvMHoiI2I7jxW-FPy94I06ZhOz0Xc/edit?resourcekey=&gid=926840566#gid=926840566
+link kết quả khảo 
+<img width="746" height="337" alt="Screenshot 2025-09-30 at 23 05 48" src="https://github.com/user-attachments/assets/d70871e7-dd88-47ff-821e-90270a941538" />
+sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6fN0-aNzvMHoiI2I7jxW-FPy94I06ZhOz0Xc/edit?resourcekey=&gid=926840566#gid=926840566
 
 ## Rút ra insight và đánh giá giả định ban đầu
 ## Insight từ Khảo Sát
