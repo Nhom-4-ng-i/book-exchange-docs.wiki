@@ -15,15 +15,15 @@ Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2
 <img width="738" height="352" alt="Screenshot 2025-09-30 at 23 05 24" src="https://github.com/user-attachments/assets/849e3fd8-ca34-43fb-b0c4-39b1411ba2d4" />
 <img width="740" height="296" alt="Screenshot 2025-09-30 at 23 05 31" src="https://github.com/user-attachments/assets/72c7d513-7972-4947-a135-f43959cdedca" />
 <img width="749" height="348" alt="Screenshot 2025-09-30 at 23 05 39" src="https://github.com/user-attachments/assets/1764c1b1-89c2-4681-a5bb-b41fe469ce98" />
-
-link kết quả khảo 
 <img width="746" height="337" alt="Screenshot 2025-09-30 at 23 05 48" src="https://github.com/user-attachments/assets/d70871e7-dd88-47ff-821e-90270a941538" />
-sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6fN0-aNzvMHoiI2I7jxW-FPy94I06ZhOz0Xc/edit?resourcekey=&gid=926840566#gid=926840566
+
 <img width="746" height="354" alt="Screenshot 2025-09-30 at 23 09 53" src="https://github.com/user-attachments/assets/f5d8342b-4719-471f-a3bd-0c947daac824" />
 <img width="740" height="370" alt="Screenshot 2025-09-30 at 23 10 02" src="https://github.com/user-attachments/assets/0f2bbeb2-5d9f-485b-8d61-c97def34229a" />
 <img width="741" height="347" alt="Screenshot 2025-09-30 at 23 10 10" src="https://github.com/user-attachments/assets/2c45e6b7-1759-467a-9def-bf67e71ae898" />
 <img width="759" height="367" alt="Screenshot 2025-09-30 at 23 10 18" src="https://github.com/user-attachments/assets/69057f95-552a-4767-a062-396da37f9f83" />
 <img width="745" height="295" alt="Screenshot 2025-09-30 at 23 10 27" src="https://github.com/user-attachments/assets/21142d42-3517-43d6-8432-0fb601b95db6" />
+
+Link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6fN0-aNzvMHoiI2I7jxW-FPy94I06ZhOz0Xc/edit?resourcekey=&gid=926840566#gid=926840566
 
 ## Rút ra insight và đánh giá giả định ban đầu
 ## Insight từ Khảo Sát
