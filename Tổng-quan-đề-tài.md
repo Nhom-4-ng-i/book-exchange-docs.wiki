@@ -7,10 +7,14 @@ Xuất phát từ vấn đề trên, nhóm chúng tôi đề xuất xây dựng 
 
 ## Mục tiêu và ý nghĩa
 ### Mục tiêu
-* Xây dựng một ứng dụng mobile có giao diện thân thiện, dễ sử dụng, tập trung hỗ trợ sinh viên trong việc đăng bán, tìm kiếm và liên hệ trao đổi sách/tài liệu cũ.
-* Cung cấp cơ chế tìm kiếm bộ lọc hiệu quả theo nhiều tiêu chí: ngành học, môn học, mã môn, tình trạng sách, vị trí.
-* Thiết kế form đăng sách/tài liệu chuẩn, bao gồm đầy đủ thông tin: tên, tác giả, môn học, mã môn, trạng thái, tình trạng, giá, hình ảnh, vị trí, phương thức trao đổi và thông tin liên hệ.
-* Đảm bảo cơ chế kiểm duyệt nhẹ nhằm hạn chế spam/rao vặt không liên quan và có chức năng báo cáo, chặn người dùng vi phạm.
+* Xây dựng một ứng dụng mobile (Android và IOS) có giao diện thân thiện, dễ sử dụng, tập trung hỗ trợ sinh viên trong việc đăng bán, tìm kiếm và liên hệ trao đổi sách/tài liệu cũ.
+* Cung cấp cơ chế tìm kiếm và bộ lọc hiệu quả theo nhiều tiêu chí: ngành học, môn học, mã môn, trạng thái sách, vị trí, khoảng giá.  
+* Thiết kế form đăng sách/tài liệu chuẩn gồm: tên sách/tài liệu, tác giả, môn học, mã môn, trạng thái (mới / chưa đọc / khá / rách), giá, hình ảnh, vị trí (khuôn viên trường / vị trí hẹn), phương thức trao đổi (gặp trực tiếp), thông tin liên hệ (số điện thoại / Messenger / liên hệ qua app). 
+* Nơi sinh viên đăng sách/tài liệu muốn pass, tìm kiếm sách/tài liệu cần mua, và liên hệ trực tiếp.
+* Giao dịch offline (gặp trao tận tay, app chỉ là trung gian để người mua và người bán có thể trao đổi với nhau) và hiển thị thông tin vị trí, thời gian gợi ý để thuận tiện thỏa thuận.  
+* Áp dụng cơ chế kiểm duyệt nhẹ nhằm hạn chế spam và rao vặt: xác thực gmail cùng các chức năng report, flag, blocking; kèm hệ thống đánh giá/feedback cơ bản. 
+- Gửi thông báo khi có sách/tài liệu phù hợp theo yêu cầu người dùng.
+
 ### Ý nghĩa
 * Giúp sinh viên tiết kiệm chi phí học tập nhờ việc tận dụng lại sách/tài liệu cũ.
 * Tạo ra một kênh trao đổi tập trung, minh bạch và đáng tin cậy hơn so với các nhóm mạng xã hội dàn trải.
