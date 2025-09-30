@@ -2,9 +2,7 @@
 Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2025 đến 25/09/2025, với mục tiêu thu thập thông tin từ người dùng về nhu cầu và trải nghiệm khi mua bán sách cũ. Thời điểm kết thúc khảo sát được xác định khi đã thu thập đủ số liệu đại diện cho nhóm đối tượng mục tiêu (sinh viên trong độ tuổi từ 18 đến 24), và khi có đủ phản hồi để tiến hành phân tích sâu hơn. Để đảm bảo tính chính xác, khảo sát đã được dừng vào ngày 25/09/2025, sau khi dữ liệu đã được kiểm tra và đảm bảo đầy đủ.
 
 ## Trình bày dữ liệu bằng bảng biểu và biểu đồ
-![alt](
-<img width="580" height="290" alt="Screenshot 2025-09-30 at 22 27 30" src="https://github.com/user-attachments/assets/2bd2bfc6-a2d2-406d-b6f2-b2e1788d2b6d" />
-)
+<img width="580" height="290" alt="Screenshot 2025-09-30 at 22 27 30" src="https://github.com/user-attachments/assets/d5e506b1-2037-41ce-a21e-f9f22d616c7b" />
 
 link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6fN0-aNzvMHoiI2I7jxW-FPy94I06ZhOz0Xc/edit?resourcekey=&gid=926840566#gid=926840566
 
@@ -13,6 +11,7 @@ link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6f
 
 1. **Nhóm đối tượng chính**:  
    Kết quả khảo sát cho thấy đối tượng tham gia chủ yếu là sinh viên trong độ tuổi từ 18 đến 24, chiếm đến 85%. Điều này khẳng định rằng nhóm người dùng chính của ứng dụng mua bán sách cũ là sinh viên, đặc biệt là những người có nhu cầu học tập và sử dụng sách giáo trình, tài liệu học tập.
+
 
 2. **Tần suất mua bán sách cũ**:  
    Tần suất mua và thanh lý sách/tài liệu chủ yếu là thỉnh thoảng (50%). Điều này phản ánh rằng mặc dù việc mua bán sách cũ không phải là thói quen thường xuyên, nhưng nhu cầu vẫn tồn tại và có thể được thúc đẩy thêm qua các kênh giao dịch dễ dàng hơn.
