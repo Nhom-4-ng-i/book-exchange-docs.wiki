@@ -5,17 +5,109 @@ Sau khi khảo sát nhu cầu của sinh viên, nhóm nhận thấy việc trao 
 * Xác định cơ sở để chứng minh rằng cần có một ứng dụng mới – Exchange Old Books, nhằm phục vụ trực tiếp cho nhu cầu của sinh viên.
 
 ## Xây dựng bộ tiêu chí đánh giá
-* **Tính năng:**
-> * Khả năng đăng bán/tìm kiếm sách (Có/Không).
-> * Bộ lọc tìm kiếm chi tiết (Ngành, môn học, trạng thái sách, giá, vị trí).
-> * Cơ chế trao đổi trực tiếp (Có/Không).
-> * Cơ chế kiểm duyệt và chống spam (Có/Không).
 
-* **Trải nghiệm người dùng:**
-> * Dễ sử dụng: Dễ/Vừa/Khó.
-> * Mức độ phù hợp với sinh viên: Thấp/Trung bình/Cao.
-> * Tốc độ thao tác: Nhanh/Vừa/Chậm.
-> * Giao diện: Thân thiện/Khó sử dụng.
+**Tiền đề**  
+Bộ tiêu chí này được xây dựng dựa trên kết quả khảo sát **147** phản hồi (đa số 18–24 tuổi, 132/147 là sinh viên). Những vấn đề nổi bật thu được từ khảo sát: nhiều bài đăng bị **spam**, **thông tin thiếu** (tên, mã môn, tình trạng), **bài bị trôi**, khó **kiểm chứng người bán**, và nhu cầu rõ ràng về **lọc theo môn/ngành, tình trạng, giá, vị trí**. Đồng thời có độ sẵn sàng dùng bản beta cao (125/147 = ~85% Sẵn sàng/Hoàn toàn sẵn sàng).
+
+**Nguyên tắc xây dựng tiêu chí**
+- Mỗi tiêu chí **đo lường được** bằng thang điểm/nhãn cụ thể.  
+- Có **hướng dẫn chấm** và **mapping** rõ ràng từ câu hỏi khảo sát sang tiêu chí.  
+- Chia thành hai nhóm chính: **Tính năng (Functional)** và **Trải nghiệm người dùng (UX)** để thuận tiện phân tích.
+
+---
+
+### 1. Danh sách tiêu chí, thang đo và lý do (mapping từ khảo sát)
+
+#### A. Nhóm Tính năng (Functional)
+1. **Khả năng đăng bán / tìm kiếm sách**  
+   - *Lý do (survey):* đa số người dùng từng/muốn đăng tìm sách.  
+   - *Thang đo:* Có = 1, Không = 0 → map sang 0–100 (0 / 100).  
+   - *Câu khảo sát liên quan:* “Bạn đã từng mua hoặc thanh lý…?”, “Bạn sẽ sử dụng kênh nào…”.
+
+2. **Bộ lọc tìm kiếm chi tiết (ngành, môn, mã môn, tình trạng, giá, vị trí)**  
+   - *Lý do:* tính năng này được chọn nhiều trong mục “tính năng cần thiết”.  
+   - *Thang đo:* 0 = Không có; 1 = Có lọc cơ bản (giá, khu vực); 2 = Có lọc chuyên sâu (ngành, môn, mã môn, tình trạng) → quy về 0/50/100.  
+   - *Câu khảo sát liên quan:* “Khi trao đổi/tìm kiếm… những tính năng nào là cần thiết?”
+
+3. **Cơ chế trao đổi trực tiếp (offline trong trường / hiển thị vị trí)**  
+   - *Lý do:* người dùng muốn giao dịch trong khuôn viên để giảm chi phí & tiện lợi.  
+   - *Thang đo:* Có = 100; Không = 0.
+
+4. **Cơ chế kiểm duyệt & chống spam (report, verification, moderation)**  
+   - *Lý do:* nhiều phản hồi về spam, khó kiểm chứng người bán.  
+   - *Thang đo:* 0 = Không; 1 = Có cơ bản (report); 2 = Có đầy đủ (report + verification + duyệt tin) → 0/50/100.
+
+5. **Thông báo theo yêu cầu / Watchlist / Wishlist**  
+   - *Lý do:* khảo sát cho thấy người dùng muốn nhận thông báo khi có sách đúng nhu cầu.  
+   - *Thang đo:* Có = 100; Không = 0.
+
+6. **Chi phí / Phí giao dịch (tác động đến quyết định người dùng)**  
+   - *Lý do:* một số ý kiến lo ngại phí hoa hồng.  
+   - *Thang đo:* 0 = Phí cao; 1 = Phí thấp; 2 = Miễn phí hoặc phí tượng trưng → map 0/50/100.
+
+#### B. Nhóm Trải nghiệm người dùng (UX)
+1. **Dễ sử dụng (Usability)**  
+   - *Thang đo:* 1–5 (map tuyến tính sang 0–100: 1→0, 2→25, 3→50, 4→75, 5→100).  
+   - *Câu khảo sát liên quan:* rating/nhận xét về giao diện, tốc độ thao tác.
+
+2. **Giao diện phù hợp với sinh viên (UI phù hợp)**  
+   - *Thang đo:* Thấp = 0; Trung bình = 50; Cao = 100.  
+   - *Lý do:* nhiều phản hồi mong muốn giao diện thân thiện, mobile-first.
+
+3. **Tốc độ thao tác (Số bước/Thời gian thực hiện thao tác chính)**  
+   - *Thang đo:* Chậm = 0; Vừa = 50; Nhanh = 100.  
+   - *Ghi chú:* có thể đo bằng user test / heuristic.
+
+4. **Khả năng dùng trên di động (Mobile friendly / Responsive)**  
+   - *Thang đo:* Có = 100; Không = 0.
+
+---
+
+### 2. Trọng số gợi ý (weights)
+Để tổng hợp thành **1 điểm tổng (0–100)**, đề xuất gán trọng số dựa trên mức quan tâm từ khảo sát (tính năng quan trọng hơn UX nhưng UX vẫn rất quan trọng):
+
+- Nhóm Tính năng (Functional): **60% tổng**  
+  - Bộ lọc chi tiết: 18%  
+  - Kiểm duyệt & chống spam: 12%  
+  - Đăng/tìm sách: 10%  
+  - Trao đổi trực tiếp: 10%  
+  - Thông báo theo yêu cầu: 6%  
+  - Chi phí/Phí giao dịch: 4%
+
+- Nhóm UX: **40% tổng**  
+  - Dễ sử dụng: 18%  
+  - Giao diện phù hợp: 10%  
+  - Tốc độ thao tác: 7%  
+  - Mobile friendly: 5%
+
+---
+
+### 3. Hướng dẫn chấm & tổng hợp điểm (step-by-step)
+1. **Thu thập dữ liệu** cho mỗi giải pháp từ: trải nghiệm trực tiếp, tính năng mô tả, và phản hồi khảo sát.  
+2. **Quy đổi** mọi tiêu chí về thang 0–100 theo mô tả ở mục 1.  
+3. **Nhân với trọng số** tương ứng rồi cộng lại:  (Trọng số tính theo tỷ lệ phần trăm; chuẩn hóa để tổng = 100).  
+4. **So sánh** các giải pháp theo điểm tổng; nêu rõ ưu/nhược điểm chính kèm số liệu minh chứng (ví dụ: “Facebook: điểm tổng 45/100 — nhiều người dùng nhưng thiếu bộ lọc chuyên sâu; 62% người khảo sát báo gặp spam”).  
+5. **Kèm nguồn**: với mỗi điểm ghi rõ nguồn (ví dụ: “survey: 63% chọn ‘Nhiều bài đăng spam’”; “quan sát: không có bộ lọc theo mã môn”).
+
+---
+
+### 4. Mapping tiêu chí ↔ câu hỏi khảo sát (ví dụ)
+- **Bộ lọc tìm kiếm chi tiết** ← câu: *“Khi trao đổi/tìm kiếm… tính năng nào là cần thiết?”* (tần suất chọn `Tìm kiếm theo môn học`, `Lọc theo tình trạng`, `Lọc theo giá`, `Lọc theo vị trí`).  
+- **Kiểm duyệt & chống spam** ← câu: *“Khi sử dụng kênh hiện tại, bạn thường gặp khó khăn nào?”* (Nhiều bài đăng spam, Khó kiểm chứng uy tín).  
+- **Dễ sử dụng / Giao diện / Tốc độ thao tác** ← các câu rating về mức độ hài lòng và nhận xét mở.  
+- **Thông báo theo yêu cầu** ← câu chọn `Thông báo khi có sách mới đúng nhu cầu`, `wishlist`.
+
+---
+
+### 5. Ví dụ áp dụng nhanh (minh hoạ)
+- Tổng phản hồi: **147**.  
+- *Insight ví dụ:* 125/147 (~85%) **sẵn sàng** dùng bản beta → chứng minh tính khả thi triển khai MVP.  
+- *Tính năng ưu tiên theo khảo sát (top picks):* `Tìm kiếm theo môn học`, `Lọc theo tình trạng`, `Lọc theo vị trí`, `Thông báo`, `Liên hệ trực tiếp` — do đó các tiêu chí liên quan được gán trọng số cao hơn.
+
+---
+
+### 6. Kết luận
+Bộ tiêu chí này đảm bảo **khách quan, đo lường được** và **dựa trên dữ liệu khảo sát**. Khi áp dụng, nhóm sẽ có được một ma trận so sánh giữa các giải pháp (Facebook, Shopee/ChợTốt, Thư viện/CLB, Exchange Old Books) với điểm số rõ ràng và luận giải dựa trên số liệu thực tế. Kết quả sẽ là cơ sở thuyết phục cho phần “Khoảng trống thị trường” và việc định nghĩa yêu cầu chức năng cho ứng dụng.
 
 ## Thực tế trải nghiệm giải 
 Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các trường Trung học/Đại học khu vực thành phố Hồ Chí Minh thì nhóm tôi thu được kết quả như sau:
