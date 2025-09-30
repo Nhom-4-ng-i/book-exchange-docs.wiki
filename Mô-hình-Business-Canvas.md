@@ -11,7 +11,7 @@ Sinh viên trong các trường đại học thường gặp nhiều khó khăn 
 Dữ liệu sách được phân loại theo trường, khoa, ngành, giúp tìm nhanh và chính xác hơn. Thấy rõ xem sách đã bán hay chưa mà không cần nhắn hỏi trực tiếp người đăng.
 
 ## Customer/User
-Đối tượng chính của ứng dụng là sinh viên trong các trường đại học, cao đẳng, bao gồm cả người bán - những sinh viên muốn thanh lý sách cũ mà mình không còn xài, và người mua - những sinh viên có nhu cầu tìm sách cũ với giá rẻ.
+Đối tượng chính của ứng dụng là sinh viên trong các trường đại học, cao đẳng, cụ sinh viên, nhóm người học tự do, học sinh bao gồm cả người bán - những người muốn thanh lý sách cũ mà mình không còn xài và người mua - những sinh viên có nhu cầu tìm sách cũ với giá rẻ.
 
 ## Metrics đề xuất và giá trị kỳ vọng
 
