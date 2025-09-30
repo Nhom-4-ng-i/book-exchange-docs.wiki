@@ -10,7 +10,7 @@ Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2
 | **Bạn có gặp khó khăn khi tìm sách/tài liệu cũ không?**           | Thỉnh thoảng: 40% <br> Hiếm khi: 35% <br> Rất thường xuyên: 25% | Thỉnh thoảng: 40% <br> Hiếm khi: 35% <br> Rất thường xuyên: 25% |
 | **Những tính năng nào bạn cần khi trao đổi/tìm kiếm sách cũ?**    | Tìm kiếm theo môn học/ngành học: 90% <br> Lọc theo giá: 75% <br> Lọc theo tình trạng sách: 65% <br> Tính năng gợi ý sách: 50% | Tìm kiếm theo môn học/ngành học: 90% <br> Lọc theo giá: 75% <br> Lọc theo tình trạng sách: 65% <br> Tính năng gợi ý sách: 50% |
 
-
+link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6fN0-aNzvMHoiI2I7jxW-FPy94I06ZhOz0Xc/edit?resourcekey=&gid=926840566#gid=926840566
 
 ## Rút ra insight và đánh giá giả định ban đầu
 ## Insight từ Khảo Sát
