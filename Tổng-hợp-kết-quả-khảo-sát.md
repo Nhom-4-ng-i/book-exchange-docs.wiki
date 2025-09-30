@@ -13,16 +13,23 @@ Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2
 
 
 ## Rút ra insight và đánh giá giả định ban đầu
-Insight:
-Nhóm đối tượng chính: Đối tượng khảo sát chủ yếu là sinh viên trong độ tuổi từ 18 đến 24, chiếm đến 85% số người tham gia. Điều này cho thấy rằng nhóm người dùng chính của ứng dụng mua bán sách cũ là sinh viên, đặc biệt là những người có nhu cầu học tập và sử dụng sách giáo trình, tài liệu học tập.
-Thói quen mua bán sách cũ: Tần suất mua và thanh lý sách/tài liệu chủ yếu là thỉnh thoảng (50%), điều này phản ánh rằng mặc dù việc mua bán sách cũ không phải là thói quen thường xuyên, nhưng nhu cầu vẫn tồn tại và có thể được thúc đẩy thêm qua các kênh giao dịch dễ dàng hơn.
-Sự kết hợp giữa sách in và tài liệu điện tử: Người dùng có thói quen kết hợp sách in và tài liệu điện tử, chiếm đến 70%, cho thấy xu hướng sử dụng tài liệu điện tử đang ngày càng phổ biến và cần được tích hợp trong ứng dụng.
-Khó khăn trong việc tìm kiếm sách: Mặc dù một số người gặp khó khăn khi tìm sách, tỷ lệ người gặp khó khăn thường xuyên (25%) không quá lớn. Tuy nhiên, việc cung cấp tính năng tìm kiếm theo ngành học/môn học và lọc theo giá trị sẽ giúp giảm thiểu khó khăn này.
-Các tính năng cần thiết: Tính năng tìm kiếm theo môn học/ngành học, lọc theo giá và tình trạng sách đều là các tính năng rất được ưa chuộng, điều này nhấn mạnh sự cần thiết của một công cụ tìm kiếm mạnh mẽ và có khả năng phân loại sách cũ rõ ràng.
-Đánh giá giả định ban đầu:
-Giả định rằng sinh viên sẽ là nhóm đối tượng chính sử dụng ứng dụng là chính xác, vì khảo sát cho thấy 85% người tham gia là sinh viên.
-Giả định rằng người dùng có nhu cầu mua bán sách cũ theo ngành học và môn học là hợp lý, bởi tính năng tìm kiếm theo tiêu chí này nhận được sự quan tâm cao (90% người tham gia).
-Giả định về nhu cầu kết hợp sách in và tài liệu điện tử cũng được xác nhận, với 70% người dùng sử dụng cả hai loại tài liệu.
+## Insight từ Khảo Sát
+
+1. **Nhóm đối tượng chính**:  
+   Kết quả khảo sát cho thấy đối tượng tham gia chủ yếu là sinh viên trong độ tuổi từ 18 đến 24, chiếm đến 85%. Điều này khẳng định rằng nhóm người dùng chính của ứng dụng mua bán sách cũ là sinh viên, đặc biệt là những người có nhu cầu học tập và sử dụng sách giáo trình, tài liệu học tập.
+
+2. **Tần suất mua bán sách cũ**:  
+   Tần suất mua và thanh lý sách/tài liệu chủ yếu là thỉnh thoảng (50%). Điều này phản ánh rằng mặc dù việc mua bán sách cũ không phải là thói quen thường xuyên, nhưng nhu cầu vẫn tồn tại và có thể được thúc đẩy thêm qua các kênh giao dịch dễ dàng hơn.
+
+3. **Thói quen sử dụng sách**:  
+   Người tham gia khảo sát có thói quen kết hợp giữa sách in và tài liệu điện tử, chiếm đến 70%. Điều này cho thấy xu hướng sử dụng tài liệu học tập đa dạng, không chỉ giới hạn ở sách in mà còn cả tài liệu số hóa. Việc tích hợp tài liệu điện tử vào ứng dụng sẽ giúp ứng dụng phù hợp với nhu cầu học tập hiện đại.
+
+4. **Khó khăn trong việc tìm kiếm sách**:  
+   Mặc dù một số người gặp khó khăn khi tìm kiếm sách (25%), tỷ lệ này không quá lớn. Tuy nhiên, việc cung cấp tính năng tìm kiếm theo ngành học/môn học và lọc theo giá trị sẽ giúp giảm thiểu khó khăn này và nâng cao trải nghiệm người dùng.
+
+5. **Các tính năng cần thiết**:  
+   Tính năng tìm kiếm theo môn học/ngành học, lọc theo giá và tình trạng sách đều là các tính năng rất được ưa chuộng, điều này nhấn mạnh sự cần thiết của một công cụ tìm kiếm mạnh mẽ và có khả năng phân loại sách cũ rõ ràng. Việc này giúp người dùng dễ dàng tìm được sách phù hợp với nhu cầu học tập của mình.
+
 ## Tự đánh giá quá trình khảo sát
 Quá trình khảo sát đã diễn ra khá suôn sẻ, với sự tham gia của nhóm đối tượng mục tiêu chủ yếu là sinh viên. Tuy nhiên, việc thu thập dữ liệu còn hạn chế ở một số nhóm đối tượng ngoài sinh viên, như những người đã đi làm hoặc những người thuộc các độ tuổi khác. Điều này có thể ảnh hưởng đến tính đại diện của dữ liệu cho toàn bộ nhóm người dùng.
 Tuy nhiên, khảo sát đã cung cấp cái nhìn rõ ràng về nhu cầu và thói quen của người dùng trong việc mua bán sách cũ, giúp định hướng phát triển ứng dụng phù hợp hơn với nhu cầu thực tế. Việc sử dụng bảng biểu và biểu đồ giúp trực quan hóa dữ liệu, làm cho các kết quả khảo sát dễ dàng tiếp cận và hiểu rõ hơn. Quá trình khảo sát cũng cần được mở rộng hơn trong các đợt khảo sát tiếp theo để đảm bảo tính đại diện cao hơn cho tất cả các nhóm người dùng.
