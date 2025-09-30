@@ -93,13 +93,11 @@ Các chỉ số dưới đây được nhóm đề xuất nhằm đo lường m�
 | Problem | Solution | Value |
 |---------|----------|-------|
 | - Người tiêu dùng **muốn** mua sắm bền vững, ưu tiên sản phẩm thân thiện môi trường. <br> - Người tiêu dùng **cần** minh bạch về chuỗi cung ứng (fair trade, lượng phát thải carbon, nguồn gốc nguyên liệu). | - Ứng dụng mobile hiển thị thông tin sản phẩm (điểm bền vững, nguồn nguyên liệu, lượng phát thải carbon). <br> - Công cụ quét mã vạch cho kết quả đánh giá tức thì. <br> - Bộ theo dõi giỏ hàng xanh (Green Shopping Tracker). | - Lựa chọn sản phẩm **xanh hơn** và minh bạch hơn. <br> - Trải nghiệm lập kế hoạch bữa ăn **hiệu quả hơn** (healthy + sustainable). <br> - Cảm giác đóng góp **tích cực hơn** cho xã hội và môi trường. |
-
-| Customer/User | Advantages | Metrics |
-|---------------|------------|---------|
+| **Customer/User** | **Advantages** | **Metrics** |
 | - Người tiêu dùng quan tâm đến môi trường, muốn giảm dấu chân carbon cá nhân. <br> - Người mua hàng ưu tiên sản phẩm công bằng và bền vững. <br> - Thanh niên và thế hệ trẻ có xu hướng chọn thương hiệu đạo đức, xanh. | - Hệ thống chấm điểm bền vững độc quyền, tổng hợp dữ liệu từ nhiều nguồn. <br> - Quan hệ đối tác với các tổ chức chứng nhận môi trường (eco-certification). <br> - Công cụ theo dõi “eco-footprint” cá nhân hóa, trực quan. | - Số lượng người dùng thường xuyên sử dụng eco-footprint tracker. <br> - Tỷ lệ giữ chân người dùng theo thời gian (retention rate). <br> - Doanh thu định kỳ hàng tháng (MRR) từ gói premium. <br> - Số lượt quét mã vạch và đánh giá sản phẩm trong app. |
-
-| Channels | Costs | Revenue |
-|----------|-------|---------|
+| **Channels** | **Costs** | **Revenue** |
 | - Kênh thu hút: hợp tác với influencer xanh trên Instagram, TikTok. <br> - Kênh quảng bá: chiến dịch truyền thông trên mạng xã hội và blog xanh. <br> - Kênh đối tác: hợp tác với thương hiệu bền vững, website môi trường. | - Chi phí phát triển app (tích hợp dữ liệu sản phẩm, quét barcode). <br> - Chi phí lưu trữ và phân tích dữ liệu môi trường. <br> - Chi phí vận hành server & cloud. <br> - Chi phí marketing qua social media, hợp tác influencer. | - Mô hình freemium: người dùng nâng cấp gói premium để có tính năng chi tiết (theo dõi dấu chân carbon cá nhân). <br> - Doanh thu liên kết (affiliate) từ các thương hiệu xanh. <br> - Quảng cáo chọn lọc từ nhãn hàng bền vững. |
+
+
 
 
