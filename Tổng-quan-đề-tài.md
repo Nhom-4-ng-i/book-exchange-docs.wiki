@@ -27,13 +27,13 @@ Xuất phát từ vấn đề trên, nhóm chúng tôi đề xuất xây dựng 
 * Giai đoạn đầu triển khai trong phạm vi sinh viên trong khu vực, về lâu dài có thể mở rộng quy mô cho cộng đồng sinh viên trong nước hay hơn thế nữa là sinh viên quốc tế.
 
 ## Điều kiện hoàn thành
-* **Kỹ thuật:** Đội ngũ lập trình nắm vững công nghệ phát triển ứng dụng di động, cơ sở dữ liệu, bảo mật thông tin, và thiết kế trải nghiệm người dùng.
+* **Kỹ thuật:** Đội ngũ lập trình nắm vững công nghệ phát triển ứng dụng di động, cơ sở dữ liệu, bảo mật thông tin và thiết kế trải nghiệm người dùng.
 
-* **Hạ tầng:** Máy chủ lưu trữ dữ liệu, đường truyền mạng ổn định, công cụ phát triển.
+* **Hạ tầng:** Máy chủ lưu trữ dữ liệu, đường truyền mạng tương đối ổn định, công cụ phát triển.
 
-* **Nhân lực:** Phân chia rõ ràng các vai trò: phát triển frontend, backend, thiết kế UI/UX, kiểm thử, quản lý dự án.
+* **Nhân lực:** Phân chia rõ ràng các vai trò: phát triển frontend, backend.
 
 * **Thời gian:** Có kế hoạch cụ thể cho từng giai đoạn: khảo sát – phân tích yêu cầu – thiết kế – lập trình – kiểm thử – triển khai.
 
-## Kết luận chương
-Chương này đã giới thiệu tổng quan về đề tài **“Ứng dụng Trao đổi Sách Cũ cho Sinh viên”** bao gồm lý do chọn đề tài, mục tiêu – ý nghĩa, đối tượng và phạm vi ứng dụng, cùng những điều kiện cần thiết để hoàn thành. Đây là nền tảng định hướng quan trọng cho các chương tiếp theo, trong đó nhóm sẽ trình bày chi tiết về cơ sở lý thuyết, phân tích yêu cầu, thiết kế hệ thống và quá trình triển khai ứng dụng.
+## Kết luận
+Giới thiệu tổng quan về đề tài **“Ứng dụng Trao đổi Sách Cũ cho Sinh viên”** bao gồm lý do chọn đề tài, mục tiêu – ý nghĩa, đối tượng và phạm vi ứng dụng, cùng những điều kiện cần thiết để hoàn thành. Đây là nền tảng định hướng quan trọng cho các chương tiếp theo, trong đó nhóm sẽ trình bày chi tiết về cơ sở lý thuyết, phân tích yêu cầu, thiết kế hệ thống và quá trình triển khai ứng dụng.
