@@ -1,6 +1,6 @@
 ## Xác định mục tiêu nghiên cứu 
 Sau khi khảo sát nhu cầu của sinh viên, nhóm nhận thấy việc trao đổi, mua bán sách/tài liệu cũ vẫn chưa có nền tảng chuyên biệt và hiệu quả. Do đó, mục tiêu nghiên cứu của chương này là:
-* Phân tích tối thiểu 3–5 giải pháp hiện tại có liên quan đến việc trao đổi sách/tài liệu cũ.
+* Phân tích tối thiểu 5 giải pháp hiện tại có liên quan đến việc trao đổi sách/tài liệu cũ.
 * Tìm ra điểm mạnh, điểm yếu và khoảng trống của từng giải pháp.
 * Xác định cơ sở để chứng minh rằng cần có một ứng dụng mới – Exchange Old Books, nhằm phục vụ trực tiếp cho nhu cầu của sinh viên.
 
