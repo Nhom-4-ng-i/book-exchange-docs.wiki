@@ -20,15 +20,15 @@ Nhiều sinh viên sau khi học xong môn học không còn dùng đến sách/
 **How:** Nhóm có thể xây dựng app mobile (Android và IOS). Form chuẩn để đăng sách/tài liệu: tên sách/tài liệu, tác giả, môn học, mã môn, trạng thái (mới/chưa đọc/khá/rách), giá, hình ảnh, vị trí (khuôn viên trường), phương thức trao đổi (gặp trực tiếp), liên hệ (số điện thoại / messenger). nơi sinh viên đăng sách/tài liệu muốn pass, tìm kiếm sách/tài liệu cần mua, và liên hệ trực tiếp. Cơ chế kiểm duyệt nhẹ (report, flag, blocking) và verification sinh viên (chỉ dùng email trường / mã sinh viên). Gửi thông báo khi có sách/tài liệu theo yêu cầu.  
 
 **Who:**  
-Sinh viên (đặc biệt sinh viên Bách Khoa hoặc mọi trường đại học).  
-Cựu sinh viên muốn thanh lý sách/tài liệu.  
-Thư viện trường / CLB có nhu cầu tặng/thu gom sách/tài liệu.  
+* Sinh viên (đặc biệt sinh viên Bách Khoa hoặc mọi trường đại học).  
+* Cựu sinh viên muốn thanh lý sách/tài liệu.  
+* Thư viện trường / CLB có nhu cầu tặng/thu gom sách/tài liệu.  
 
 **Where/When:**  
-Sử dụng nhiều nhất trong môi trường học tập (thư viện, lớp học, ký túc xá).  
-Cuối kỳ/đầu kỳ sinh viên thanh lý sách/tài liệu sau học hoặc cần mua sách/tài liệu cho học kỳ mới.  
-Trước mỗi kỳ thi cần ôn tập.  
-Khi chuyển nhà, ra trường.  
+* Sử dụng nhiều nhất trong môi trường học tập (thư viện, lớp học, ký túc xá).  
+* Cuối kỳ/đầu kỳ sinh viên thanh lý sách/tài liệu sau học hoặc cần mua sách/tài liệu cho học kỳ mới.  
+* Trước mỗi kỳ thi cần ôn tập.  
+* Khi chuyển nhà, ra trường.  
 
 ### Core Feature chốt lại:
 Ứng dụng quản lý sách/tài liệu cũ, cho phép đăng sách/tài liệu cần pass và mô tả cơ bản (tên sách/tài liệu, môn học, tình trạng, giá, địa điểm giao dịch), Tìm kiếm/lọc sách/tài liệu theo môn học và liên hệ trực tiếp với người pass.  
