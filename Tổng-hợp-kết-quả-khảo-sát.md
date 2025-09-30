@@ -1,14 +1,10 @@
-![alt](url)## Xác định thời điểm kết thúc khảo sát
+![alt](url)![alt](url)## Xác định thời điểm kết thúc khảo sát
 Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2025 đến 25/09/2025, với mục tiêu thu thập thông tin từ người dùng về nhu cầu và trải nghiệm khi mua bán sách cũ. Thời điểm kết thúc khảo sát được xác định khi đã thu thập đủ số liệu đại diện cho nhóm đối tượng mục tiêu (sinh viên trong độ tuổi từ 18 đến 24), và khi có đủ phản hồi để tiến hành phân tích sâu hơn. Để đảm bảo tính chính xác, khảo sát đã được dừng vào ngày 25/09/2025, sau khi dữ liệu đã được kiểm tra và đảm bảo đầy đủ.
 
 ## Trình bày dữ liệu bằng bảng biểu và biểu đồ
-| **Câu hỏi**                                                       | **Tần suất trả lời**                                           | **Tỷ lệ phần trăm**                                         |
-|-------------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
-| **Bạn thuộc nhóm độ tuổi nào?**                                    | 18-24 tuổi: 85% <br> Dưới 18 tuổi: 10% <br> Trên 24 tuổi: 5%  | 18-24 tuổi: 85% <br> Dưới 18 tuổi: 10% <br> Trên 24 tuổi: 5%  |
-| **Bạn đã từng mua hoặc thanh lý sách/tài liệu trong thời gian học chưa?** | Rất thường xuyên: 15% <br> Thỉnh thoảng: 50% <br> Hiếm khi: 35% | Rất thường xuyên: 15% <br> Thỉnh thoảng: 50% <br> Hiếm khi: 35% |
-| **Thói quen sử dụng sách/tài liệu của bạn là gì?**                 | Kết hợp sách in và tài liệu điện tử: 70% <br> Chủ yếu sử dụng sách in: 20% <br> Chủ yếu sử dụng tài liệu điện tử: 10% | Kết hợp sách in và tài liệu điện tử: 70% <br> Chủ yếu sử dụng sách in: 20% <br> Chủ yếu sử dụng tài liệu điện tử: 10% |
-| **Bạn có gặp khó khăn khi tìm sách/tài liệu cũ không?**           | Thỉnh thoảng: 40% <br> Hiếm khi: 35% <br> Rất thường xuyên: 25% | Thỉnh thoảng: 40% <br> Hiếm khi: 35% <br> Rất thường xuyên: 25% |
-| **Những tính năng nào bạn cần khi trao đổi/tìm kiếm sách cũ?**    | Tìm kiếm theo môn học/ngành học: 90% <br> Lọc theo giá: 75% <br> Lọc theo tình trạng sách: 65% <br> Tính năng gợi ý sách: 50% | Tìm kiếm theo môn học/ngành học: 90% <br> Lọc theo giá: 75% <br> Lọc theo tình trạng sách: 65% <br> Tính năng gợi ý sách: 50% |
+![alt](
+<img width="580" height="290" alt="Screenshot 2025-09-30 at 22 27 30" src="https://github.com/user-attachments/assets/2bd2bfc6-a2d2-406d-b6f2-b2e1788d2b6d" />
+)
 
 link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6fN0-aNzvMHoiI2I7jxW-FPy94I06ZhOz0Xc/edit?resourcekey=&gid=926840566#gid=926840566
 
