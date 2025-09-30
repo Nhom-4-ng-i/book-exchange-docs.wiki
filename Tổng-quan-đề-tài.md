@@ -13,7 +13,7 @@ Xuất phát từ vấn đề trên, nhóm chúng tôi đề xuất xây dựng 
 * Nơi sinh viên đăng sách/tài liệu muốn pass, tìm kiếm sách/tài liệu cần mua, và liên hệ trực tiếp.
 * Giao dịch offline (gặp trao tận tay, app chỉ là trung gian để người mua và người bán có thể trao đổi với nhau) và hiển thị thông tin vị trí, thời gian gợi ý để thuận tiện thỏa thuận.  
 * Áp dụng cơ chế kiểm duyệt nhẹ nhằm hạn chế spam và rao vặt: xác thực gmail cùng các chức năng report, flag, blocking; kèm hệ thống đánh giá/feedback cơ bản. 
-- Gửi thông báo khi có sách/tài liệu phù hợp theo yêu cầu người dùng.
+* Gửi thông báo khi có sách/tài liệu phù hợp theo yêu cầu người dùng.
 
 ### Ý nghĩa
 * Giúp sinh viên tiết kiệm chi phí học tập nhờ việc tận dụng lại sách/tài liệu cũ.
