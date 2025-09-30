@@ -69,7 +69,7 @@ Các chỉ số dưới đây được nhóm đề xuất nhằm đo lường m�
 - **Marketing costs:**  
   - Quảng bá khảo sát qua Facebook, Zalo group của các khoa/viện, CLB để tăng lượng phản hồi.  
   - Liên quan trực tiếp đến mục tiêu khảo sát “Thu thập gợi ý thêm về tính năng” và “Đo lường mức độ hài lòng với các kênh hiện tại”.  
-  - Xử lý dữ liệu về mức độ khó khăn khi tìm mua/ pass sách, mức độ bất tiện khi sử dụng group Facebook/Zalo, các vấn đề thường gặp khi thanh lý sách.  
+  - Xử lý dữ liệu về mức độ khó khăn khi tìm mua/ pass sách, mức độ bất tiện khi sử dụng group Facebook/Zalo,..., các vấn đề thường gặp khi thanh lý sách.  
 
 ## Revenue
 - **Transaction fee:**  
@@ -90,14 +90,12 @@ Các chỉ số dưới đây được nhóm đề xuất nhằm đo lường m�
 
 ## Kết luận
 
-| Problem | Solution | Value |
+| **Problem** | **Solution** | **Value** |
 |---------|----------|-------|
-| - Người tiêu dùng **muốn** mua sắm bền vững, ưu tiên sản phẩm thân thiện môi trường. <br> - Người tiêu dùng **cần** minh bạch về chuỗi cung ứng (fair trade, lượng phát thải carbon, nguồn gốc nguyên liệu). | - Ứng dụng mobile hiển thị thông tin sản phẩm (điểm bền vững, nguồn nguyên liệu, lượng phát thải carbon). <br> - Công cụ quét mã vạch cho kết quả đánh giá tức thì. <br> - Bộ theo dõi giỏ hàng xanh (Green Shopping Tracker). | - Lựa chọn sản phẩm **xanh hơn** và minh bạch hơn. <br> - Trải nghiệm lập kế hoạch bữa ăn **hiệu quả hơn** (healthy + sustainable). <br> - Cảm giác đóng góp **tích cực hơn** cho xã hội và môi trường. |
+| - Sinh viên muốn mua/bán sách cũ nhanh chóng, tiện lợi sau mỗi học kỳ. <br> - Sinh viên cần tìm sách theo khoa, ngành, giá cả, tình trạng sách một cách dễ dàng và minh bạch. | - Ứng dụng cho phép đăng bài bán sách kèm thông tin chi tiết (tên sách, khoa/ngành, tác giả, năm xuất bản, tình trạng, địa điểm giao dịch). <br> - Công cụ lọc và sắp xếp sách theo nhu cầu (tên, hình ảnh, giá). <br> - Hệ thống chat trực tiếp giữa người mua và người bán để xác nhận giao dịch. | - Dễ dàng tìm đúng đầu sách cần thiết hoặc đăng bán sách cũ chỉ trong vài phút. <br> - Tiết kiệm thời gian so với tìm kiếm trên các nền tảng khác. <br> - Giao dịch minh bạch, tiện lợi và nhanh chóng. |
 | **Customer/User** | **Advantages** | **Metrics** |
-| - Người tiêu dùng quan tâm đến môi trường, muốn giảm dấu chân carbon cá nhân. <br> - Người mua hàng ưu tiên sản phẩm công bằng và bền vững. <br> - Thanh niên và thế hệ trẻ có xu hướng chọn thương hiệu đạo đức, xanh. | - Hệ thống chấm điểm bền vững độc quyền, tổng hợp dữ liệu từ nhiều nguồn. <br> - Quan hệ đối tác với các tổ chức chứng nhận môi trường (eco-certification). <br> - Công cụ theo dõi “eco-footprint” cá nhân hóa, trực quan. | - Số lượng người dùng thường xuyên sử dụng eco-footprint tracker. <br> - Tỷ lệ giữ chân người dùng theo thời gian (retention rate). <br> - Doanh thu định kỳ hàng tháng (MRR) từ gói premium. <br> - Số lượt quét mã vạch và đánh giá sản phẩm trong app. |
+| - Sinh viên đại học, cao đẳng, sinh viên tự do, học sinh quan tâm đến việc mua/bán sách cũ. <br> - Người bán: muốn thanh lý sách không dùng. <br> - Người mua: muốn tìm sách cũ với giá rẻ. | - Dữ liệu sách phân loại theo trường, khoa, ngành, giúp tìm nhanh, chính xác. <br> - Thấy rõ sách đã bán hay chưa mà không cần hỏi trực tiếp người đăng. <br> - Hỗ trợ chat trực tiếp, sắp xếp theo giá, tình trạng sách. | - Số lượng người dùng đăng ký (target: 100 trong tháng đầu). <br> - Monthly Active Users (MAU, target: 50). <br> - Số giao dịch thành công (target: ≥10/tháng). <br> - Retention rate (target: 30% sau 1 tháng). <br> - Số sách được đăng bán (target: 30 quyển/tháng đầu). <br> - Thời gian trung bình để bán 1 cuốn sách (3–5 ngày cho đại cương, <14 ngày cho chuyên ngành). <br> - Điểm hài lòng người dùng (4.3–4.5/5).|
 | **Channels** | **Costs** | **Revenue** |
-| - Kênh thu hút: hợp tác với influencer xanh trên Instagram, TikTok. <br> - Kênh quảng bá: chiến dịch truyền thông trên mạng xã hội và blog xanh. <br> - Kênh đối tác: hợp tác với thương hiệu bền vững, website môi trường. | - Chi phí phát triển app (tích hợp dữ liệu sản phẩm, quét barcode). <br> - Chi phí lưu trữ và phân tích dữ liệu môi trường. <br> - Chi phí vận hành server & cloud. <br> - Chi phí marketing qua social media, hợp tác influencer. | - Mô hình freemium: người dùng nâng cấp gói premium để có tính năng chi tiết (theo dõi dấu chân carbon cá nhân). <br> - Doanh thu liên kết (affiliate) từ các thương hiệu xanh. <br> - Quảng cáo chọn lọc từ nhãn hàng bền vững. |
-
-
+| - Thu hút: hợp tác influencer sinh viên trên TikTok, Instagram, Facebook; chương trình “Pass sách nhận quà”; referral reward. <br> - Quảng bá: Facebook/Instagram/Zalo group khoa, blog tips học tập, email, bảng tin điện tử trường. <br> - Đối tác: Đoàn – Hội sinh viên, CLB sách, thư viện trường. | <br> - Development: hệ thống đăng bài, lưu trữ dữ liệu, app beta. <br> - Operational: thu thập/ xử lý 50+ phản hồi, quản lý thông tin người dùng, phân tích hành vi sử dụng. <br> - Marketing: quảng bá khảo sát, quảng cáo social media, hợp tác CLB/influencer. | - Transaction fee: 3.000–4.000 VNĐ/giao dịch thành công. <br> - Freemium: đăng nhiều sách cùng lúc, ưu tiên hiển thị. <br> - Affiliate/Partnership: hoa hồng từ nhà sách hoặc CLB học thuật. <br> - In-app advertising: quảng cáo chọn lọc liên quan sinh viên (sách, văn phòng phẩm, khóa học online). |
 
 
