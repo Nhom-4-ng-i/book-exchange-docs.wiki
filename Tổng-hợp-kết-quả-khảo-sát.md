@@ -3,6 +3,13 @@ Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2
 
 ## Trình bày dữ liệu bằng bảng biểu và biểu đồ
 <img width="580" height="290" alt="Screenshot 2025-09-30 at 22 27 30" src="https://github.com/user-attachments/assets/d5e506b1-2037-41ce-a21e-f9f22d616c7b" />
+<img width="579" height="297" alt="Screenshot 2025-09-30 at 22 51 41" src="https://github.com/user-attachments/assets/8e220c81-f5be-41ee-9625-bff639672a5e" />
+
+<img width="616" height="281" alt="Screenshot 2025-09-30 at 22 52 32" src="https://github.com/user-attachments/assets/9d3883d4-983a-4032-b101-a0f7a2d554f5" />
+<img width="575" height="284" alt="Screenshot 2025-09-30 at 22 52 57" src="https://github.com/user-attachments/assets/4bbb2cd1-b938-472c-b754-77fe40f96199" />
+
+<img width="608" height="285" alt="Screenshot 2025-09-30 at 22 53 38" src="https://github.com/user-attachments/assets/9d3fd370-e78d-4ed4-8fd8-274c67c9b518" />
+<img width="696" height="289" alt="Screenshot 2025-09-30 at 22 54 08" src="https://github.com/user-attachments/assets/30044a03-52b6-490d-a2ad-6d0d565f09d3" />
 
 link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6fN0-aNzvMHoiI2I7jxW-FPy94I06ZhOz0Xc/edit?resourcekey=&gid=926840566#gid=926840566
 
