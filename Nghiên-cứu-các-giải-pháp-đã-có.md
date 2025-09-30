@@ -14,8 +14,6 @@ Bộ tiêu chí này được xây dựng dựa trên kết quả khảo sát **
 - Có **hướng dẫn chấm** và **mapping** rõ ràng từ câu hỏi khảo sát sang tiêu chí.  
 - Chia thành hai nhóm chính: **Tính năng (Functional)** và **Trải nghiệm người dùng (UX)** để thuận tiện phân tích.
 
----
-
 ### 1. Danh sách tiêu chí, thang đo và lý do (mapping từ khảo sát)
 
 #### A. Nhóm Tính năng (Functional)
@@ -61,8 +59,6 @@ Bộ tiêu chí này được xây dựng dựa trên kết quả khảo sát **
 4. **Khả năng dùng trên di động (Mobile friendly / Responsive)**  
    - *Thang đo:* Có = 100; Không = 0.
 
----
-
 ### 2. Trọng số gợi ý (weights)
 Để tổng hợp thành **1 điểm tổng (0–100)**, đề xuất gán trọng số dựa trên mức quan tâm từ khảo sát (tính năng quan trọng hơn UX nhưng UX vẫn rất quan trọng):
 
@@ -80,8 +76,6 @@ Bộ tiêu chí này được xây dựng dựa trên kết quả khảo sát **
   - Tốc độ thao tác: 7%  
   - Mobile friendly: 5%
 
----
-
 ### 3. Hướng dẫn chấm & tổng hợp điểm (step-by-step)
 1. **Thu thập dữ liệu** cho mỗi giải pháp từ: trải nghiệm trực tiếp, tính năng mô tả, và phản hồi khảo sát.  
 2. **Quy đổi** mọi tiêu chí về thang 0–100 theo mô tả ở mục 1.  
@@ -89,27 +83,18 @@ Bộ tiêu chí này được xây dựng dựa trên kết quả khảo sát **
 4. **So sánh** các giải pháp theo điểm tổng; nêu rõ ưu/nhược điểm chính kèm số liệu minh chứng (ví dụ: “Facebook: điểm tổng 45/100 — nhiều người dùng nhưng thiếu bộ lọc chuyên sâu; 62% người khảo sát báo gặp spam”).  
 5. **Kèm nguồn**: với mỗi điểm ghi rõ nguồn (ví dụ: “survey: 63% chọn ‘Nhiều bài đăng spam’”; “quan sát: không có bộ lọc theo mã môn”).
 
----
-
 ### 4. Mapping tiêu chí ↔ câu hỏi khảo sát (ví dụ)
 - **Bộ lọc tìm kiếm chi tiết** ← câu: *“Khi trao đổi/tìm kiếm… tính năng nào là cần thiết?”* (tần suất chọn `Tìm kiếm theo môn học`, `Lọc theo tình trạng`, `Lọc theo giá`, `Lọc theo vị trí`).  
 - **Kiểm duyệt & chống spam** ← câu: *“Khi sử dụng kênh hiện tại, bạn thường gặp khó khăn nào?”* (Nhiều bài đăng spam, Khó kiểm chứng uy tín).  
 - **Dễ sử dụng / Giao diện / Tốc độ thao tác** ← các câu rating về mức độ hài lòng và nhận xét mở.  
 - **Thông báo theo yêu cầu** ← câu chọn `Thông báo khi có sách mới đúng nhu cầu`, `wishlist`.
 
----
-
 ### 5. Ví dụ áp dụng nhanh (minh hoạ)
 - Tổng phản hồi: **147**.  
 - *Insight ví dụ:* 125/147 (~85%) **sẵn sàng** dùng bản beta → chứng minh tính khả thi triển khai MVP.  
 - *Tính năng ưu tiên theo khảo sát (top picks):* `Tìm kiếm theo môn học`, `Lọc theo tình trạng`, `Lọc theo vị trí`, `Thông báo`, `Liên hệ trực tiếp` — do đó các tiêu chí liên quan được gán trọng số cao hơn.
 
----
-
-### 6. Kết luận
-Bộ tiêu chí này đảm bảo **khách quan, đo lường được** và **dựa trên dữ liệu khảo sát**. Khi áp dụng, nhóm sẽ có được một ma trận so sánh giữa các giải pháp (Facebook, Shopee/ChợTốt, Thư viện/CLB, Exchange Old Books) với điểm số rõ ràng và luận giải dựa trên số liệu thực tế. Kết quả sẽ là cơ sở thuyết phục cho phần “Khoảng trống thị trường” và việc định nghĩa yêu cầu chức năng cho ứng dụng.
-
-## Thực tế trải nghiệm giải 
+## Thực tế trải nghiệm giải pháp
 Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các trường Trung học/Đại học khu vực thành phố Hồ Chí Minh thì nhóm tôi thu được kết quả như sau:
 <img width="875" height="437" alt="image" src="https://github.com/user-attachments/assets/1dcea906-e647-4dd1-ab28-007e96d66762" />
 
@@ -174,19 +159,32 @@ Dựa trên khảo sát và trải nghiệm trực tiếp, nhóm tiến hành ph
 * Xây dựng bộ tiêu chí khách quan, chia thành nhóm Tính năng và Trải nghiệm người dùng, để đảm bảo đánh giá công bằng.
 * Tổng hợp kết quả thành bảng so sánh, minh chứng khoảng trống thị trường và làm cơ sở cho đề xuất giải pháp mới.
 
-### Kết luận chương
+### Kết luận
 Qua phân tích có thể thấy:
-* **Điểm mạnh của giải pháp hiện có:**
-> * Facebook/Zalo Group có cộng đồng lớn, dễ tiếp cận.
-> * Shopee/Chợ Tốt có hệ thống thương mại điện tử chuyên nghiệp, hỗ trợ thanh toán và giao hàng.
-> * Thư viện/CLB trao đổi sách đảm bảo minh bạch, hạn chế rủi ro scam.
-* **Khoảng trống chưa được giải quyết:**
-> * Thiếu nền tảng chuyên biệt cho sinh viên.
-> * Chưa có bộ lọc chi tiết theo ngành/môn học để tìm sách học tập nhanh chóng.
-> * Chưa tối ưu cho trao đổi trực tiếp trong khuôn viên trường (giảm chi phí, tăng tiện lợi).
-> * Các nền tảng hiện tại hoặc quá rộng (Facebook, Chợ Tốt), hoặc quá hình thức (thư viện), dẫn đến trải nghiệm chưa tối ưu.
-* _**Exchange Old Books** chính là giải pháp để lấp đầy khoảng trống này:_
-> * Giao diện thân thiện, dễ sử dụng.
-> * Bộ lọc chi tiết theo ngành, môn, tình trạng sách.
-> * Hỗ trợ trao đổi trực tiếp trong trường.
-> * Có kiểm duyệt, báo cáo chống spam/scam.
+1. Điểm mạnh của các giải pháp hiện tại
+> - Facebook/Zalo Group có cộng đồng lớn, dễ tiếp cận.
+> - Shopee/Chợ Tốt có hệ thống thương mại điện tử chuyên nghiệp, hỗ trợ thanh toán và giao hàng.
+> - Thư viện/CLB trao đổi sách đảm bảo minh bạch, hạn chế rủi ro scam.
+> - Đa dạng nguồn sách: Người dùng có thể dễ dàng tìm kiếm nhiều loại sách từ học thuật đến giải trí.
+> - Nền tảng phổ biến, dễ tiếp cận: Các kênh như Facebook Marketplace, nhóm cộng đồng, hay các sàn TMĐT quen thuộc với sinh viên.
+> - Tiện lợi trong giao dịch: Một số nền tảng hỗ trợ nhắn tin nhanh, trao đổi trực tiếp giữa người mua và người bán.
+> - Khả năng tiết kiệm chi phí: Người mua có thể tìm được sách giá rẻ hơn so với mua mới.
+
+2. Khoảng trống chưa được giải quyết
+> - Thiếu nền tảng chuyên biệt cho sinh viên.
+> - Chưa tối ưu cho trao đổi trực tiếp trong khuôn viên trường (giảm chi phí, tăng tiện lợi).
+> - Chưa có cơ chế kiểm chứng chất lượng sách → Người mua lo ngại tình trạng sách không như mô tả.  
+> - Thiếu tính năng quản lý giao dịch → Không theo dõi được lịch sử mua bán, khó giải quyết tranh chấp.  
+> - Giao diện chưa tối ưu cho sinh viên → Khó tìm kiếm sách học tập theo môn học, trường hoặc nhu cầu cụ thể.  
+> - Chưa có hệ thống đánh giá đáng tin cậy → Độ tin cậy của người bán chưa được đảm bảo.  
+> - Không có tính năng hỗ trợ học tập mở rộng → Như gợi ý tài liệu liên quan, chia sẻ review học phần.  
+> - Không có tính năng thông báo sách mà người dùng muốn khi có.
+
+3. Hướng đi của ứng dụng nhóm đề xuất
+Ứng dụng mà nhóm phát triển sẽ tập trung giải quyết các vấn đề còn thiếu:  
+> - Giao diện thân thiện, dễ sử dụng.
+> - Xây dựng hệ thống đánh giá và xác thực để tăng niềm tin giữa người mua và người bán.  
+> - Tối ưu trải nghiệm cho sinh viên: Cho phép lọc sách theo môn học, ngành, trường học, giá, tình trạng sách.  
+> - Tích hợp quản lý giao dịch: Theo dõi lịch sử mua bán, hỗ trợ xác nhận tình trạng sách.  
+> - Tăng cường yếu tố cộng đồng: Cho phép sinh viên review sách, chia sẻ kinh nghiệm học tập.  
+> - Hướng đến một nền tảng chuyên biệt cho sinh viên: Khác biệt so với các kênh TMĐT hoặc group chung, giúp tập trung đúng đối tượng và nhu cầu.  
