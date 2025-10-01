@@ -57,14 +57,9 @@ Các chỉ số dưới đây được nhóm đề xuất nhằm đo lường m�
 
 ## Costs
 - **Development costs:**  
-  - Xây dựng form khảo sát trực tuyến, hệ thống lưu trữ dữ liệu (Google Form, server, database).  
+  - Vận hành server và cloud.  
   - Phát triển ứng dụng bản beta để đo lường mức độ sẵn sàng sử dụng từ sinh viên.  
   - Liên quan trực tiếp đến mục tiêu khảo sát “Đo lường mức độ sẵn sàng sử dụng bản beta”.
-
-- **Operational costs:**  
-  - Thu thập và xử lý tối thiểu 50 phản hồi hợp lệ từ sinh viên (bao gồm lưu trữ, phân tích dữ liệu).  
-  - Quản lý thông tin người sử dụng app: khoa/ngành, năm học, thói quen sử dụng sách/tài liệu.  
-  - Liên quan trực tiếp đến mục tiêu khảo sát “Xác định nhóm đối tượng chính” và “Thu thập dữ liệu về hành vi sử dụng sách/tài liệu”.
 
 - **Marketing costs:**  
   - Quảng bá khảo sát qua Facebook, Zalo group của các khoa/viện, CLB để tăng lượng phản hồi.  
@@ -96,6 +91,6 @@ Các chỉ số dưới đây được nhóm đề xuất nhằm đo lường m�
 | **Customer/User** | **Advantages** | **Metrics** |
 | - Sinh viên đại học, cao đẳng, sinh viên tự do, học sinh quan tâm đến việc mua/bán sách cũ. <br> - Người bán: muốn thanh lý sách không dùng. <br> - Người mua: muốn tìm sách cũ với giá rẻ. | - Dữ liệu sách phân loại theo trường, khoa, ngành, giúp tìm nhanh, chính xác.  <br> - Thấy rõ sách đã bán hay chưa mà không cần hỏi trực tiếp người đăng. <br> - Hỗ trợ chat trực tiếp, sắp xếp theo giá, tình trạng sách. <br> - Thông báo & wishlist. <br> - Trao đổi trực tiếp. | - Số lượng người dùng đăng ký (target: 100 trong tháng đầu). <br> - Monthly Active Users (MAU, target: 50). <br> - Số giao dịch thành công (target: ≥10/tháng). <br> - Retention rate (target: 30% sau 1 tháng). <br> - Số sách được đăng bán (target: 30 quyển/tháng đầu). <br> - Thời gian trung bình để bán 1 cuốn sách (3–5 ngày cho đại cương, <14 ngày cho chuyên ngành). <br> - Điểm hài lòng người dùng (4.3–4.5/5).|
 | **Channels** | **Costs** | **Revenue** |
-| - Thu hút: hợp tác influencer sinh viên trên TikTok, Instagram, Facebook; chương trình “Pass sách nhận quà”; referral reward. <br> - Quảng bá: Facebook/Instagram/Zalo group khoa, blog tips học tập, email, bảng tin điện tử trường. <br> - Đối tác: Đoàn – Hội sinh viên, CLB sách, thư viện trường. | <br> - Development: hệ thống đăng bài, lưu trữ dữ liệu, app beta. <br> - Operational: thu thập/ xử lý 50+ phản hồi, quản lý thông tin người dùng, phân tích hành vi sử dụng. <br> - Marketing: quảng bá khảo sát, quảng cáo social media, hợp tác CLB/influencer. | - Transaction fee: 3.000–4.000 VNĐ/giao dịch thành công. <br> - Freemium: đăng nhiều sách cùng lúc, ưu tiên hiển thị. <br> - Affiliate/Partnership: hoa hồng từ nhà sách hoặc CLB học thuật. <br> - In-app advertising: quảng cáo chọn lọc liên quan sinh viên (sách, văn phòng phẩm, khóa học online). |
+| - Thu hút: hợp tác influencer sinh viên trên TikTok, Instagram, Facebook; chương trình “Pass sách nhận quà”; referral reward. <br> - Quảng bá: Facebook/Instagram/Zalo group khoa, blog tips học tập, email, bảng tin điện tử trường. <br> - Đối tác: Đoàn – Hội sinh viên, CLB sách, thư viện trường. | <br> - Development: hệ thống đăng bài, lưu trữ dữ liệu, app beta. <br> - Marketing: quảng bá khảo sát, quảng cáo social media, hợp tác CLB/influencer. | - Transaction fee: 3.000–4.000 VNĐ/giao dịch thành công. <br> - Freemium: đăng nhiều sách cùng lúc, ưu tiên hiển thị. <br> - Affiliate/Partnership: hoa hồng từ nhà sách hoặc CLB học thuật. <br> - In-app advertising: quảng cáo chọn lọc liên quan sinh viên (sách, văn phòng phẩm, khóa học online). |
 
 
