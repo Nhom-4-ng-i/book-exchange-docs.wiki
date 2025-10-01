@@ -46,6 +46,15 @@ Sinh viên chủ yếu có thói quen **kết hợp sách in và tài liệu đi
 
 
 <img width="738" height="292" alt="Screenshot 2025-09-30 at 23 05 02" src="https://github.com/user-attachments/assets/43ed8eba-77a0-4db1-aa35-e4ee4de149c1" />
+
+- **Thỉnh thoảng** (38 người) là lựa chọn phổ biến nhất, cho thấy sinh viên gặp khó khăn không phải thường xuyên, nhưng vẫn có những lúc cần phải tìm kiếm sách/tài liệu cũ.
+- **Bình thường** (30 người) phản ánh một lượng lớn sinh viên không gặp quá nhiều khó khăn trong việc mua bán sách cũ, nhưng vẫn có một số vấn đề tồn tại.
+- **Hiếm khi** (18 người) cho thấy một nhóm ít người không gặp phải vấn đề lớn khi tìm mua sách cũ.
+- **Rất thường xuyên** (8 người) và **Không bao giờ** (5 người) phản ánh một phần nhỏ sinh viên không gặp khó khăn gì hoặc cảm thấy việc mua/pass sách là một thách thức lớn.
+
+Từ kết quả này, có thể thấy rằng phần lớn sinh viên gặp khó khăn trong việc mua/pass sách cũ **thỉnh thoảng** hoặc **bình thường**, cho thấy có nhu cầu cải thiện việc tìm kiếm sách và cung cấp các thông tin hỗ trợ để làm giảm khó khăn này.
+
+
 <img width="746" height="324" alt="Screenshot 2025-09-30 at 23 05 10" src="https://github.com/user-attachments/assets/afddd546-e39b-44aa-87d2-a8ab68aa95d2" />
 <img width="744" height="299" alt="Screenshot 2025-09-30 at 23 05 17" src="https://github.com/user-attachments/assets/634bacc1-c7d7-4aa4-b9ac-a0b666d95d5b" />
 <img width="738" height="352" alt="Screenshot 2025-09-30 at 23 05 24" src="https://github.com/user-attachments/assets/849e3fd8-ca34-43fb-b0c4-39b1411ba2d4" />
