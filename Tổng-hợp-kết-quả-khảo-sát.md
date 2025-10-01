@@ -9,6 +9,9 @@ Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2
 | 2025-09-15 | 9                 |
 | 2025-09-16 | 34                |
 
+### Biểu đồ khảo sát số lượng người dùng : 
+<img width="760" height="420" alt="Screenshot 2025-10-01 at 09 40 15" src="https://github.com/user-attachments/assets/bdcc5c39-9903-4ea1-8772-7dd17d84ff7e" />
+
 
 ## Trình bày dữ liệu bằng bảng biểu và biểu đồ
 <img width="750" height="306" alt="Screenshot 2025-09-30 at 23 04 05" src="https://github.com/user-attachments/assets/f6b7f3ae-765a-4e60-b045-2e734b1be35d" />
@@ -54,7 +57,7 @@ Link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6f
    Tính năng tìm kiếm theo môn học/ngành học, lọc theo giá và tình trạng sách đều là các tính năng rất được ưa chuộng, điều này nhấn mạnh sự cần thiết của một công cụ tìm kiếm mạnh mẽ và có khả năng phân loại sách cũ rõ ràng. Việc này giúp người dùng dễ dàng tìm được sách phù hợp với nhu cầu học tập của mình.
 
 ## Tự đánh giá quá trình khảo sát
-## Đánh giá mức độ thành công của khảo sát
+
 
 ### 1. Đạt mục tiêu thu thập thông tin từ nhóm người dùng chính
 Khảo sát đã tập trung vào đối tượng mục tiêu là sinh viên, những người thường xuyên mua, bán hoặc thanh lý sách/tài liệu học tập. Điều này giúp đảm bảo rằng các phản hồi thu thập được phản ánh chính xác nhu cầu thực tế của nhóm người dùng mà ứng dụng hướng đến.  
