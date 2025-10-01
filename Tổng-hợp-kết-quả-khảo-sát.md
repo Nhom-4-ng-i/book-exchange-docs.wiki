@@ -41,7 +41,7 @@ Sinh viên năm 3 (15 người) có nhu cầu mua bán giáo trình để hoàn 
 
 Sinh viên chủ yếu có thói quen **kết hợp sách in và tài liệu điện tử** (51 người), cho thấy nhu cầu sử dụng linh hoạt cả hai loại tài liệu. Một nhóm lớn sinh viên cũng **chủ yếu dùng tài liệu điện tử** (27 người), phản ánh xu hướng chuyển sang tài liệu số. Tuy nhiên, vẫn có một bộ phận nhỏ **chủ yếu dùng giáo trình in** (11 người) và **chỉ sử dụng khi ôn thi** (7 người). Một số ít sinh viên **không sử dụng** hoặc **hiếm khi sử dụng sách/tài liệu** (3 người). 
 
-Ứng dụng nên tập trung phát triển các tính năng hỗ trợ **cả sách in lẫn tài liệu điện tử**, đáp ứng đa dạng nhu cầu người dùng.
+
 
 
 
