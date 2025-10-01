@@ -23,6 +23,10 @@ Việc gần như không có phản hồi từ nhóm trên 24 tuổi cho thấy 
 
 <img width="753" height="304" alt="Screenshot 2025-09-30 at 23 04 20" src="https://github.com/user-attachments/assets/9573135c-8dd2-47f9-8be5-7c0b94c3d097" />
 <img width="744" height="299" alt="Screenshot 2025-09-30 at 23 04 27" src="https://github.com/user-attachments/assets/9afaacca-fa10-4857-97b8-8290ab490f72" />
+
+Ngành Kỹ thuật – Công nghệ chiếm tỷ lệ cao nhất (39 người). Điều này cho thấy sinh viên ngành kỹ thuật, công nghệ, đặc biệt là các ngành như Công nghệ thông tin, Điện tử, Cơ khí có nhu cầu cao trong việc tìm kiếm và trao đổi giáo trình. Đây là đối tượng người dùng chính của ứng dụng, vì các ngành này thường xuyên cần tài liệu học tập chuyên ngành và giáo trình kỹ thuật.
+
+
 <img width="745" height="301" alt="Screenshot 2025-09-30 at 23 04 35" src="https://github.com/user-attachments/assets/67bd452a-003e-43f7-b29b-903589d37cc1" />
 <img width="740" height="297" alt="Screenshot 2025-09-30 at 23 04 43" src="https://github.com/user-attachments/assets/ebaed64e-f571-4fd7-aeec-a6d490501c70" />
 <img width="739" height="301" alt="Screenshot 2025-09-30 at 23 04 53" src="https://github.com/user-attachments/assets/52760909-6662-4130-8bd9-9cbaca706dfd" />
