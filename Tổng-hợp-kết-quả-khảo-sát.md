@@ -29,7 +29,7 @@ Ngành Kỹ thuật – Công nghệ chiếm tỷ lệ cao nhất (39 người).
 
 <img width="745" height="301" alt="Screenshot 2025-09-30 at 23 04 35" src="https://github.com/user-attachments/assets/67bd452a-003e-43f7-b29b-903589d37cc1" />
 
-Sinh viên năm 4 chiếm số lượng cao nhất (67 người). Điều này cho thấy sinh viên năm cuối có nhu cầu rất lớn trong việc tìm kiếm và trao đổi giáo trình để chuẩn bị cho kỳ thi tốt nghiệp, các môn học chuyên sâu, hoặc tìm tài liệu phục vụ cho khóa luận, nghiên cứu.Ngoài ra, họ cũng là nhóm đối tượng có nhiều sách và giáo trình cần bán hoặc trao đổi nhất
+Sinh viên năm 4 chiếm số lượng cao nhất (67 người). Điều này cho thấy sinh viên năm cuối có nhu cầu rất lớn trong việc tìm kiếm và trao đổi giáo trình để chuẩn bị cho kỳ thi tốt nghiệp, các môn học chuyên sâu, hoặc tìm tài liệu phục vụ cho khóa luận, nghiên cứu.Ngoài ra, họ cũng là nhóm đối tượng có nhiều sách và giáo trình cần bán hoặc trao đổi nhất.
 Sinh viên năm 3 (15 người) có nhu cầu mua bán giáo trình để hoàn thành các môn học nâng cao hoặc các môn chuyên ngành. Đây là nhóm sinh viên cũng rất tích cực tham gia vào việc tìm kiếm tài liệu học tập.
 
 <img width="740" height="297" alt="Screenshot 2025-09-30 at 23 04 43" src="https://github.com/user-attachments/assets/ebaed64e-f571-4fd7-aeec-a6d490501c70" />
