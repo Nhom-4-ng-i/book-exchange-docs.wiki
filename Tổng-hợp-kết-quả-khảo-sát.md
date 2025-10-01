@@ -67,6 +67,8 @@ Ngoài ra, cũng có các nguyên nhân khác như **khó tìm sách/tài liệu
 
 Tuy có những khó khăn trong việc mua bán sách cũ, nhưng chỉ 15% người khảo sát chọn mua sách mới
 <img width="738" height="352" alt="Screenshot 2025-09-30 at 23 05 24" src="https://github.com/user-attachments/assets/849e3fd8-ca34-43fb-b0c4-39b1411ba2d4" />
+
+Hiện tại , nền tảng được mọi người sử dụng nhiều nhất là FaceBook. Đứng thứ hai là mua bán thông qua những người quen biết.
 <img width="740" height="296" alt="Screenshot 2025-09-30 at 23 05 31" src="https://github.com/user-attachments/assets/72c7d513-7972-4947-a135-f43959cdedca" />
 <img width="749" height="348" alt="Screenshot 2025-09-30 at 23 05 39" src="https://github.com/user-attachments/assets/1764c1b1-89c2-4681-a5bb-b41fe469ce98" />
 <img width="746" height="337" alt="Screenshot 2025-09-30 at 23 05 48" src="https://github.com/user-attachments/assets/d70871e7-dd88-47ff-821e-90270a941538" />
