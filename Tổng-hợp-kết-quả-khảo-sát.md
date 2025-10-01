@@ -15,6 +15,7 @@ Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2
 
 ## Trình bày dữ liệu bằng bảng biểu và biểu đồ
 <img width="750" height="306" alt="Screenshot 2025-09-30 at 23 04 05" src="https://github.com/user-attachments/assets/f6b7f3ae-765a-4e60-b045-2e734b1be35d" />
+
 Nhóm 18 – 24 tuổi chiếm áp đảo (95 người, gần như toàn bộ phản hồi). Điều này phản ánh đúng đối tượng chính của khảo sát: sinh viên đại học và cao đẳng, vốn đang trong độ tuổi này.
 Nhóm dưới 18 tuổi chỉ chiếm thiểu số (4 người). Đây có thể là học sinh trung học phổ thông, nhưng không phải nhóm đối tượng trọng tâm của khảo sát.
 Việc gần như không có phản hồi từ nhóm trên 24 tuổi cho thấy ứng dụng mua bán sách cũ chủ yếu thu hút được sinh viên trẻ, ít tiếp cận tới cựu sinh viên hoặc người đi làm.
