@@ -56,6 +56,13 @@ Từ kết quả này, có thể thấy rằng phần lớn sinh viên gặp kh�
 
 
 <img width="746" height="324" alt="Screenshot 2025-09-30 at 23 05 10" src="https://github.com/user-attachments/assets/afddd546-e39b-44aa-87d2-a8ab68aa95d2" />
+
+- Các **nguyên nhân phổ biến** khi sinh viên gặp khó khăn trong việc mua/pass sách/tài liệu cũ bao gồm:
+  - **Thiếu thông tin nơi bán/nguồn mua** (4 người) và **Khó tìm đúng đầu sách cần thiết** (4 người), phản ánh rằng việc thiếu thông tin rõ ràng và không dễ dàng tìm thấy đúng sách/tài liệu mình cần là một vấn đề lớn.
+  - **Sách/tài liệu cũ không đảm bảo chất lượng** (4 người), cho thấy sinh viên có sự lo ngại về chất lượng của sách/tài liệu cũ, điều này ảnh hưởng trực tiếp đến quyết định mua hoặc bán sách cũ.
+  - **Giá sách/tài liệu cũ vẫn còn cao** (3 người), cho thấy rằng mức giá cao của sách cũ có thể là một yếu tố cản trở sinh viên trong việc quyết định mua bán.
+
+Ngoài ra, cũng có các nguyên nhân khác như **khó tìm sách/tài liệu cũ đúng yêu cầu** và **thiếu thông tin nguồn bán**, thể hiện rõ rằng **tính minh bạch và chất lượng sách/tài liệu** là yếu tố quan trọng trong việc phát triển ứng dụng.
 <img width="744" height="299" alt="Screenshot 2025-09-30 at 23 05 17" src="https://github.com/user-attachments/assets/634bacc1-c7d7-4aa4-b9ac-a0b666d95d5b" />
 <img width="738" height="352" alt="Screenshot 2025-09-30 at 23 05 24" src="https://github.com/user-attachments/assets/849e3fd8-ca34-43fb-b0c4-39b1411ba2d4" />
 <img width="740" height="296" alt="Screenshot 2025-09-30 at 23 05 31" src="https://github.com/user-attachments/assets/72c7d513-7972-4947-a135-f43959cdedca" />
