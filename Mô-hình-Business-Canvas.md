@@ -68,7 +68,7 @@ Các chỉ số dưới đây được nhóm đề xuất nhằm đo lường m�
 
 ## Revenue
 - **Transaction fee:**  
-  - Thu phí tượng trưng (3.000–4.000 VNĐ) cho mỗi giao dịch sách thành công nhằm duy trì hệ thống.  
+  - Thu phí tượng trưng (3.000–4.000 VNĐ) cho mỗi giao dịch sách thành công nhằm duy trì hệ thống nếu giá trị sách trên 100.000 VNĐ.  
   - Mức phí thấp để không ảnh hưởng đến quyết định mua/bán của sinh viên.
 
 - **Mô hình freemium:**  
@@ -91,6 +91,6 @@ Các chỉ số dưới đây được nhóm đề xuất nhằm đo lường m�
 | **Customer/User** | **Advantages** | **Metrics** |
 | - Sinh viên đại học, cao đẳng, sinh viên tự do, học sinh quan tâm đến việc mua/bán sách cũ. <br> - Người bán: muốn thanh lý sách không dùng. <br> - Người mua: muốn tìm sách cũ với giá rẻ. | - Dữ liệu sách phân loại theo trường, khoa, ngành, giúp tìm nhanh, chính xác.  <br> - Thấy rõ sách đã bán hay chưa mà không cần hỏi trực tiếp người đăng. <br> - Hỗ trợ chat trực tiếp, sắp xếp theo giá, tình trạng sách. <br> - Thông báo & wishlist. <br> - Trao đổi trực tiếp. | - Số lượng người dùng đăng ký (target: 100 trong tháng đầu). <br> - Monthly Active Users (MAU, target: 50). <br> - Số giao dịch thành công (target: ≥10/tháng). <br> - Retention rate (target: 30% sau 1 tháng). <br> - Số sách được đăng bán (target: 30 quyển/tháng đầu). <br> - Thời gian trung bình để bán 1 cuốn sách (3–5 ngày cho đại cương, <14 ngày cho chuyên ngành). <br> - Điểm hài lòng người dùng (4.3–4.5/5).|
 | **Channels** | **Costs** | **Revenue** |
-| - Thu hút: hợp tác influencer sinh viên trên TikTok, Instagram, Facebook; chương trình “Pass sách nhận quà”; referral reward. <br> - Quảng bá: Facebook/Instagram/Zalo group khoa, blog tips học tập, email, bảng tin điện tử trường. <br> - Đối tác: Đoàn – Hội sinh viên, CLB sách, thư viện trường. | <br> - Development: hệ thống đăng bài, lưu trữ dữ liệu, app beta. <br> - Marketing: quảng bá khảo sát, quảng cáo social media, hợp tác CLB/influencer. | - Transaction fee: 3.000–4.000 VNĐ/giao dịch thành công. <br> - Freemium: đăng nhiều sách cùng lúc, ưu tiên hiển thị. <br> - Affiliate/Partnership: hoa hồng từ nhà sách hoặc CLB học thuật. <br> - In-app advertising: quảng cáo chọn lọc liên quan sinh viên (sách, văn phòng phẩm, khóa học online). |
+| - Thu hút: hợp tác influencer sinh viên trên TikTok, Instagram, Facebook; chương trình “Pass sách nhận quà”; referral reward. <br> - Quảng bá: Facebook/Instagram/Zalo group khoa, blog tips học tập, email, bảng tin điện tử trường. <br> - Đối tác: Đoàn – Hội sinh viên, CLB sách, thư viện trường. | <br> - Development: hệ thống đăng bài, lưu trữ dữ liệu, app beta. <br> - Marketing: quảng bá khảo sát, quảng cáo social media, hợp tác CLB/influencer. | - Transaction fee: 3.000–4.000 VNĐ/giao dịch thành công (nếu trên 100.000 VNĐ khi đăng). <br> - Freemium: đăng nhiều sách cùng lúc, ưu tiên hiển thị. <br> - Affiliate/Partnership: hoa hồng từ nhà sách hoặc CLB học thuật. <br> - In-app advertising: quảng cáo chọn lọc liên quan sinh viên (sách, văn phòng phẩm, khóa học online). |
 
 
