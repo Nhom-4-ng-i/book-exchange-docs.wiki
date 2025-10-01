@@ -45,5 +45,27 @@ Link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6f
    Tính năng tìm kiếm theo môn học/ngành học, lọc theo giá và tình trạng sách đều là các tính năng rất được ưa chuộng, điều này nhấn mạnh sự cần thiết của một công cụ tìm kiếm mạnh mẽ và có khả năng phân loại sách cũ rõ ràng. Việc này giúp người dùng dễ dàng tìm được sách phù hợp với nhu cầu học tập của mình.
 
 ## Tự đánh giá quá trình khảo sát
-Quá trình khảo sát đã diễn ra khá suôn sẻ, với sự tham gia của nhóm đối tượng mục tiêu chủ yếu là sinh viên. Tuy nhiên, việc thu thập dữ liệu còn hạn chế ở một số nhóm đối tượng ngoài sinh viên, như những người đã đi làm hoặc những người thuộc các độ tuổi khác. Điều này có thể ảnh hưởng đến tính đại diện của dữ liệu cho toàn bộ nhóm người dùng.
-Tuy nhiên, khảo sát đã cung cấp cái nhìn rõ ràng về nhu cầu và thói quen của người dùng trong việc mua bán sách cũ, giúp định hướng phát triển ứng dụng phù hợp hơn với nhu cầu thực tế. Việc sử dụng bảng biểu và biểu đồ giúp trực quan hóa dữ liệu, làm cho các kết quả khảo sát dễ dàng tiếp cận và hiểu rõ hơn. Quá trình khảo sát cũng cần được mở rộng hơn trong các đợt khảo sát tiếp theo để đảm bảo tính đại diện cao hơn cho tất cả các nhóm người dùng.
+## Đánh giá mức độ thành công của khảo sát
+
+### 1. Đạt mục tiêu thu thập thông tin từ nhóm người dùng chính
+Khảo sát đã tập trung vào đối tượng mục tiêu là sinh viên, những người thường xuyên mua, bán hoặc thanh lý sách/tài liệu học tập. Điều này giúp đảm bảo rằng các phản hồi thu thập được phản ánh chính xác nhu cầu thực tế của nhóm người dùng mà ứng dụng hướng đến.  
+
+### 2. Xác định nhu cầu và thói quen sử dụng sách
+Qua khảo sát, chúng tôi đã nắm được thói quen sử dụng sách của sinh viên, đặc biệt là việc kết hợp giữa sách in và tài liệu điện tử. Insight này định hướng việc phát triển ứng dụng không chỉ hỗ trợ sách vật lý mà còn tích hợp các tài liệu số hóa, tạo trải nghiệm học tập toàn diện.
+
+### 3. Xác nhận khó khăn hiện tại trong việc mua/bán sách cũ
+Khảo sát giúp làm rõ những khó khăn sinh viên gặp phải khi tìm kiếm hoặc trao đổi sách cũ qua các kênh hiện tại như Facebook, Zalo hay sàn thương mại điện tử. Điều này cung cấp cơ sở để thiết kế các tính năng nhằm **giảm thiểu bất tiện**, như tìm kiếm chính xác theo môn học, lọc sách theo tình trạng hoặc giá cả, và tạo kênh giao tiếp trực tiếp giữa người mua và người bán.
+
+### 4. Xác định các tính năng ưu tiên cho ứng dụng
+Thông qua khảo sát, chúng tôi đã xác định những tính năng được người dùng ưu tiên, như tìm kiếm theo môn học/ngành học, lọc theo giá/tình trạng sách, và tính năng liên hệ trực tiếp. Những insight này giúp định hướng phát triển **phiên bản đầu tiên của ứng dụng** với các tính năng thiết yếu, tối ưu hóa trải nghiệm người dùng.
+
+### 5. Xác định mức độ sẵn sàng sử dụng ứng dụng
+Khảo sát cũng làm rõ mức độ quan tâm và sẵn sàng thử nghiệm ứng dụng beta từ nhóm sinh viên. Điều này giúp chúng tôi đánh giá **tiềm năng chấp nhận của người dùng** và lập kế hoạch triển khai bản beta để thu thập phản hồi, hoàn thiện ứng dụng trước khi ra mắt chính thức.
+
+### 6. Đánh giá tổng thể mức độ thành công
+- Khảo sát đã **thu thập insight chất lượng** về nhu cầu, thói quen, khó khăn và tính năng mong muốn của người dùng.  
+- Cung cấp **định hướng rõ ràng** cho việc phát triển ứng dụng: từ giao diện, cơ chế tìm kiếm, bộ lọc, đến tính năng liên hệ trực tiếp và gợi ý sách.  
+- Hỗ trợ **ra quyết định thiết kế ưu tiên các tính năng cốt lõi** và xác định các điểm cần cải thiện trong tương lai.  
+
+> Kết luận: Khảo sát được coi là thành công vì nó cung cấp thông tin định hướng cụ thể cho việc phát triển ứng dụng mua bán sách cũ, giảm rủi ro thiết kế không phù hợp với nhu cầu thực tế của sinh viên.
+
