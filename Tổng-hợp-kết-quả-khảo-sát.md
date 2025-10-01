@@ -1,5 +1,14 @@
 ## Xác định thời điểm kết thúc khảo sát
 Khảo sát được thực hiện trong khoảng thời gian từ ngày 13/09/2025 đến 25/09/2025, với mục tiêu thu thập thông tin từ người dùng về nhu cầu và trải nghiệm khi mua bán sách cũ. Thời điểm kết thúc khảo sát được xác định khi đã thu thập đủ số liệu đại diện cho nhóm đối tượng mục tiêu (sinh viên trong độ tuổi từ 18 đến 24), và khi có đủ phản hồi để tiến hành phân tích sâu hơn. Để đảm bảo tính chính xác, khảo sát đã được dừng vào ngày 25/09/2025, sau khi dữ liệu đã được kiểm tra và đảm bảo đầy đủ.
+# 📊 Thống kê số lượng phản hồi khảo sát theo ngày
+
+| Ngày       | Số lượng phản hồi |
+|------------|-------------------|
+| 2025-09-13 | 43                |
+| 2025-09-14 | 13                |
+| 2025-09-15 | 9                 |
+| 2025-09-16 | 34                |
+
 
 ## Trình bày dữ liệu bằng bảng biểu và biểu đồ
 <img width="750" height="306" alt="Screenshot 2025-09-30 at 23 04 05" src="https://github.com/user-attachments/assets/f6b7f3ae-765a-4e60-b045-2e734b1be35d" />
