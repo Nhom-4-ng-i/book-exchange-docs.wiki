@@ -72,6 +72,10 @@ Hiện tại , nền tảng được mọi người sử dụng nhiều nhất l
 
 <img width="740" height="296" alt="Screenshot 2025-09-30 at 23 05 31" src="https://github.com/user-attachments/assets/72c7d513-7972-4947-a135-f43959cdedca" />
 <img width="749" height="348" alt="Screenshot 2025-09-30 at 23 05 39" src="https://github.com/user-attachments/assets/1764c1b1-89c2-4681-a5bb-b41fe469ce98" />
+
+Với độ thường xuyên mua bán sách cũ như dữ liệu trên. Mức độ hài lòng của những người làm khảo sát cho thấy họ chưa hài lòng với các nền tảng phục vụ nhu cầu mua bán sách cũ. Cần có một giải pháp riêng cho việc mua bán sách đã qua sử dụng.Nhóm tiếp tục lấy những mong muốn mà một ứng dụng mua bán sách cũ sẽ mang lại cho khách hàng, dữ liệu được thể hiện ở các biểu đồ tiếp theo
+
+
 <img width="746" height="337" alt="Screenshot 2025-09-30 at 23 05 48" src="https://github.com/user-attachments/assets/d70871e7-dd88-47ff-821e-90270a941538" />
 
 <img width="746" height="354" alt="Screenshot 2025-09-30 at 23 09 53" src="https://github.com/user-attachments/assets/f5d8342b-4719-471f-a3bd-0c947daac824" />
