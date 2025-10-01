@@ -74,7 +74,7 @@ Ngoài ra, cũng có các nguyên nhân khác như **khó tìm sách/tài liệu
 <img width="741" height="347" alt="Screenshot 2025-09-30 at 23 10 10" src="https://github.com/user-attachments/assets/2c45e6b7-1759-467a-9def-bf67e71ae898" />
 <img width="759" height="367" alt="Screenshot 2025-09-30 at 23 10 18" src="https://github.com/user-attachments/assets/69057f95-552a-4767-a062-396da37f9f83" />
 <img width="745" height="295" alt="Screenshot 2025-09-30 at 23 10 27" src="https://github.com/user-attachments/assets/21142d42-3517-43d6-8432-0fb601b95db6" />
-
+Hơn 50% số người làm khảo sát sẵn sàng thử nghiệm bản beta của ứng dụng nếu nó được ra mắt
 Link kết quả khảo sát : https://docs.google.com/spreadsheets/d/1hjp0nLJ6fN0-aNzvMHoiI2I7jxW-FPy94I06ZhOz0Xc/edit?resourcekey=&gid=926840566#gid=926840566
 
 ## Rút ra insight và đánh giá giả định ban đầu
