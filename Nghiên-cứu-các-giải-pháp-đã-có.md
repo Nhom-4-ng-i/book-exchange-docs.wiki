@@ -235,7 +235,6 @@ Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các t
 > * Kho tài liệu học thuật chính thống, bao gồm giáo trình, luận văn, tạp chí khoa học.  
 > * Có liên kết với nhiều cơ sở dữ liệu quốc tế (Springer, IEEE, Elsevier…).  
 > * Giao diện đơn giản, hỗ trợ tìm kiếm.  
-> * Giao diện dễ dùng, có bộ lọc nâng cao (giá, thể loại, tình trạng sách).  
 > * Dễ dàng truy cập bằng tài khoản sinh viên trong hệ thống ĐHQG.
 > * Không tốn chi phí thuê sách.
 
