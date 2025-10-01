@@ -38,7 +38,7 @@ Sinh viên năm 3 (15 người) có nhu cầu mua bán giáo trình để hoàn 
 
 <img width="739" height="301" alt="Screenshot 2025-09-30 at 23 04 53" src="https://github.com/user-attachments/assets/52760909-6662-4130-8bd9-9cbaca706dfd" />
 
-# Nhận xét về thói quen sử dụng sách/tài liệu
+
 
 1. ***Kết hợp sách in và tài liệu điện tử*** (51 người):
    - Thói quen này phổ biến nhất, cho thấy sinh viên hiện nay có xu hướng sử dụng ***cả sách giáo trình in và tài liệu điện tử*** để học tập. Điều này chứng tỏ ***tính linh hoạt*** trong việc sử dụng các tài liệu học tập từ nhiều nguồn khác nhau, từ sách in đến tài liệu số (PDF, eBook, bài giảng trực tuyến,...).
