@@ -101,13 +101,15 @@ Bộ tiêu chí này được xây dựng dựa trên kết quả khảo sát **
 ## Danh sách và thực tế trải nghiệm giải pháp
 
 Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các trường Trung học/Đại học khu vực thành phố Hồ Chí Minh thì nhóm tôi thu được kết quả như sau:
+<p align="center">
 <img width="875" height="437" alt="image" src="https://github.com/user-attachments/assets/1dcea906-e647-4dd1-ab28-007e96d66762" />
+</p>
 
 ### Facebook Marketplace - Các group, các page pass sách cũ, các nhóm học tập của trường Đại học
 * **Lý do chọn giải pháp**  
-> Là kênh được nhiều sinh viên sử dụng nhất để mua bán đồ cũ, trong đó có sách.  
-> Miễn phí đăng tin, dễ tiếp cận, có sẵn trong ứng dụng Facebook quen thuộc.  
-> Nhiều người bán, nguồn sách đa dạng. 
+> * Là kênh được nhiều sinh viên sử dụng nhất để mua bán đồ cũ, trong đó có sách.  
+> * Miễn phí đăng tin, dễ tiếp cận, có sẵn trong ứng dụng Facebook quen thuộc.  
+> * Nhiều người bán, nguồn sách đa dạng. 
 
 * **Ưu điểm:**
 > * Giao diện quen thuộc, dễ tiếp cận, nhiều sinh viên đã quen dùng, thông tin trao đổi phong phú.
@@ -116,14 +118,21 @@ Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các t
 > * Có tìm kiếm chung cho tất cả bài viết
 
 * **Nhược điểm:**
-* <img src="https://scontent.fsgn5-14.fna.fbcdn.net/v/t1.15752-9/552699600_765095529687020_2540091303661557992_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHcOBMTmJD9VSUaxawcwrDXrqhTs_2YxKOuqFOz_ZjEo2MKdPY7QCVF-ZIav7TWj6Fak5UCdoLGMYcbxBP-3n1H&_nc_ohc=n7HKhzpsUHcQ7kNvwH69Wws&_nc_oc=AdnGin57YBftxll75P9uoZMHDChE4jhsIYCFsOm1nd7D0rXv5OBDNHPbSGVrYtu4uVI&_nc_zt=23&_nc_ht=scontent.fsgn5-14.fna&oh=03_Q7cD3QE7v0z96UkO32YBWrbpoxbCYqzgXMm3Y0yEiyDik1_Daw&oe=69039E79" width="20%" />
-> Không nêu rõ tình trạng và thông tin chi tiết của sách, dẫn đến việc dễ bị mua sách không chất lượng và không như yêu cầu như mong muốn hoặc muốn biết chi tiết về phần gì phải thao tác hỏi liên tục với người bán (nếu nhiều người dẫn đến người bán phải gửi đi gửi lại 1 đoạn tin nhắn cho nhiều người nhiều lần).
-> Không rõ thông tin người bán sách, dẫn đến việc dễ bị lừa đảo.
-> Giá cả không rõ ràng.
-* <img src="https://scontent.fsgn5-14.fna.fbcdn.net/v/t1.15752-9/552699600_765095529687020_2540091303661557992_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHcOBMTmJD9VSUaxawcwrDXrqhTs_2YxKOuqFOz_ZjEo2MKdPY7QCVF-ZIav7TWj6Fak5UCdoLGMYcbxBP-3n1H&_nc_ohc=n7HKhzpsUHcQ7kNvwH69Wws&_nc_oc=AdnGin57YBftxll75P9uoZMHDChE4jhsIYCFsOm1nd7D0rXv5OBDNHPbSGVrYtu4uVI&_nc_zt=23&_nc_ht=scontent.fsgn5-14.fna&oh=03_Q7cD3QE7v0z96UkO32YBWrbpoxbCYqzgXMm3Y0yEiyDik1_Daw&oe=69039E79" width="20%" />
-> Không có tính năng bộ lọc dẫn đến khó tìm kiếm theo ý mình, khó tìm sách mong muốn (do không phải lúc nào người đăng pass cũng để giá và tên sách ở mô tả làm cho lúc tìm thì không ra những bài viết đó).
-> Không có khu vực, địa điểm trao đổi cụ thể dẫn đến việc khi tìm được sách mong muốn nhưng địa điểm trao đổi lại quá xa.
-> Đăng bài dễ bị trôi, gặp spam.
+<p align="center">
+<img src="https://scontent.fsgn5-14.fna.fbcdn.net/v/t1.15752-9/552699600_765095529687020_2540091303661557992_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHcOBMTmJD9VSUaxawcwrDXrqhTs_2YxKOuqFOz_ZjEo2MKdPY7QCVF-ZIav7TWj6Fak5UCdoLGMYcbxBP-3n1H&_nc_ohc=n7HKhzpsUHcQ7kNvwH69Wws&_nc_oc=AdnGin57YBftxll75P9uoZMHDChE4jhsIYCFsOm1nd7D0rXv5OBDNHPbSGVrYtu4uVI&_nc_zt=23&_nc_ht=scontent.fsgn5-14.fna&oh=03_Q7cD3QE7v0z96UkO32YBWrbpoxbCYqzgXMm3Y0yEiyDik1_Daw&oe=69039E79" width="20%" />
+</p>
+
+> * Không nêu rõ tình trạng và thông tin chi tiết của sách, dẫn đến việc dễ bị mua sách không chất lượng và không như yêu cầu như mong muốn hoặc muốn biết chi tiết về phần gì phải thao tác hỏi liên tục với người bán (nếu nhiều người dẫn đến người bán phải gửi đi gửi lại 1 đoạn tin nhắn cho nhiều người nhiều lần).
+> * Không rõ thông tin người bán sách, dẫn đến việc dễ bị lừa đảo.
+> * Giá cả không rõ ràng.
+
+<p align="center">
+<img src="https://scontent.fsgn5-14.fna.fbcdn.net/v/t1.15752-9/552699600_765095529687020_2540091303661557992_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHcOBMTmJD9VSUaxawcwrDXrqhTs_2YxKOuqFOz_ZjEo2MKdPY7QCVF-ZIav7TWj6Fak5UCdoLGMYcbxBP-3n1H&_nc_ohc=n7HKhzpsUHcQ7kNvwH69Wws&_nc_oc=AdnGin57YBftxll75P9uoZMHDChE4jhsIYCFsOm1nd7D0rXv5OBDNHPbSGVrYtu4uVI&_nc_zt=23&_nc_ht=scontent.fsgn5-14.fna&oh=03_Q7cD3QE7v0z96UkO32YBWrbpoxbCYqzgXMm3Y0yEiyDik1_Daw&oe=69039E79" width="20%" />
+</p>
+
+> * Không có tính năng bộ lọc dẫn đến khó tìm kiếm theo ý mình, khó tìm sách mong muốn (do không phải lúc nào người đăng pass cũng để giá và tên sách ở mô tả làm cho lúc tìm thì không ra những bài viết đó).
+> * Không có khu vực, địa điểm trao đổi cụ thể dẫn đến việc khi tìm được sách mong muốn nhưng địa điểm trao đổi lại quá xa.
+> * Đăng bài dễ bị trôi, gặp spam.
 
 * **Khoảng trống:**
 > * Cộng đồng quá rộng lớn dẫn đến việc phạm vi thể loại sách quá rộng dẫn đến việc tìm sách phù hợp với học tập bị hạn chế.
@@ -139,9 +148,13 @@ Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các t
 > * Giao dịch an toàn qua sàn.
 
 * **Nhược điểm:**
-* <img src="https://scontent.fsgn5-14.fna.fbcdn.net/v/t1.15752-9/551069516_1317826019727749_6025046962236515608_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeF6obKB5wicrLAstpthQxH1IStyZClKKjohK3JkKUoqOpJDjQ9EIdnqFc5zm44k7hIoW2Kr7o2nVr7eOR7w9PWZ&_nc_ohc=2cbQWGaL1L0Q7kNvwGwq38P&_nc_oc=Adm92meD-6Wf-N3johK-Vtw97IjvbmmHWFcWgcOwxIlgQRDWHmRrsW4DphXkw0jNMZY&_nc_zt=23&_nc_ht=scontent.fsgn5-14.fna&oh=03_Q7cD3QExD3bWfkaaNg3mj__MXWYjvUD5a99OzPS06zVvgRELaw&oe=69038FE3"  width="20%" />
-> Ít sách chuyên ngành → chủ yếu là tiểu thuyết, kỹ năng khó tìm kiếm các sách chuyên ngành, tài liệu học tập.
-* <p align="center">
+<p align="center">
+<img src="https://scontent.fsgn5-14.fna.fbcdn.net/v/t1.15752-9/551069516_1317826019727749_6025046962236515608_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeF6obKB5wicrLAstpthQxH1IStyZClKKjohK3JkKUoqOpJDjQ9EIdnqFc5zm44k7hIoW2Kr7o2nVr7eOR7w9PWZ&_nc_ohc=2cbQWGaL1L0Q7kNvwGwq38P&_nc_oc=Adm92meD-6Wf-N3johK-Vtw97IjvbmmHWFcWgcOwxIlgQRDWHmRrsW4DphXkw0jNMZY&_nc_zt=23&_nc_ht=scontent.fsgn5-14.fna&oh=03_Q7cD3QExD3bWfkaaNg3mj__MXWYjvUD5a99OzPS06zVvgRELaw&oe=69038FE3"  width="20%" />
+</p>
+
+> * Ít sách chuyên ngành → chủ yếu là tiểu thuyết, kỹ năng khó tìm kiếm các sách chuyên ngành, tài liệu học tập.
+
+<p align="center">
   <img src="https://scontent.fsgn5-9.fna.fbcdn.net/v/t1.15752-9/551830468_826558886381816_3198838054798056760_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeFQAP_q5PgSqk6B0MXsHEsRF5j_CLiR9iwXmP8IuJH2LDqifc1gjWqn8hBCyB2rxn0tozp6n9X4Nzj3wV-iPDXf&_nc_ohc=CMb6DssvSdIQ7kNvwFKrTK7&_nc_oc=Adk9EPmhM-jM2H4GXcqWYbjmtpYkf3Izi2tqgfErzz1COwXohQlQhCzh62EovkdJtMU&_nc_zt=23&_nc_ht=scontent.fsgn5-9.fna&oh=03_Q7cD3QF_4Ebnb0g_el9P3d-_tL_-gKhKFu-ex53Az3yLVZ4zWQ&oe=69038AFC" width="30%"/>
   <img src="https://scontent.fsgn5-5.fna.fbcdn.net/v/t1.15752-9/552958357_1667214977278888_4683381171034878117_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHMWo3ksHeuyZmXfgG5flW5UwqRnk8fpytTCpGeTx-nK4jlZzrLTZzaBjeXxKJ9YuX9h0TAmaSFhrQrOwPx6cRp&_nc_ohc=mnOS4ygtZJUQ7kNvwEQqm3w&_nc_oc=AdktpoTYTOnFrz6lj0bSaF1NZ8dFBpLCqyjyK2rdr1n--mTECoVXAQUSWD1J7xnqrD8&_nc_zt=23&_nc_ht=scontent.fsgn5-5.fna&oh=03_Q7cD3QHC0XcSXnE0wnzHEeeoAAbk1VVEg6ywIUxMlkOgocHhHQ&oe=69038C90" width="30%"/>
   <img src="https://scontent.fsgn5-14.fna.fbcdn.net/v/t1.15752-9/551619371_811189108122594_1442321638066584952_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeGE0YRC-e87mmwrmBlRJ4KGJ0xQL8N2F2QnTFAvw3YXZMDcAeYcEoSgmJiLSmJfK9cq1DOvYvMcGyGsKONzfJEz&_nc_ohc=aY42WUpgR1EQ7kNvwHwzr6Y&_nc_oc=AdmaWm5MR5BQ700qptF2qwngmr2Ny1TMzl9BOI_cD1fMJmzS-lr9sc18BPxuLtjf6Q0&_nc_zt=23&_nc_ht=scontent.fsgn5-14.fna&oh=03_Q7cD3QHZiNthdFmEEBy1hjaIgSd64mo6eKI8PzcmsIuZ2LRfJw&oe=69037958" width="30%"/>
@@ -152,12 +165,12 @@ Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các t
 > * Luật lệ nhiều về quy trình do app làm rộng rãi, đăng được nhiều loại hàng.  
 
 * **Khoảng trống:**
-> Không tập trung cho nhu cầu sinh viên.
+> * Không tập trung cho nhu cầu sinh viên.
 
 ### Nền tảng Chợ tốt
 
 * **Lý do chọn giải pháp**  
-> Ứng dụng Thương mại điện tử lớn, có hệ thống đánh giá uy tín, nhiều shop đăng sách cũ.  
+> * Ứng dụng Thương mại điện tử lớn, có hệ thống đánh giá uy tín, nhiều shop đăng sách cũ.  
 
 * **Ưu điểm:**
 <p align="center">
@@ -172,9 +185,12 @@ Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các t
 > * Có bộ lọc nâng cao (giá, tình trạng, địa điểm).  
 
 * **Nhược điểm:**
-* <img  width="20%"  src="https://scontent.fsgn5-12.fna.fbcdn.net/v/t1.15752-9/552683519_1427810224984928_3767260051632316519_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHBPbrLmtskuDsoZFVoWr--zJxMmhPVs_TMnEyaE9Wz9NFcuC6_HLda9YeUhHu7YHeCUxNt2aySUO5XtObtjFJh&_nc_ohc=oX1FdIPwVeQQ7kNvwGWo8cj&_nc_oc=AdmCiomeRTOaovgVItFvDBgBYK1Vp-s_5ewOgaRfGm9bDC9VIIeMgteMLq8VzZGeJB8&_nc_zt=23&_nc_ht=scontent.fsgn5-12.fna&oh=03_Q7cD3QGc_eB3SbHpMEU2kQo8REO2XbwdHADxgQu6Zjc2-jjXhg&oe=69039DD0" />
-> Ít sách chuyên ngành → chủ yếu là bán đồ cũ, loại đồ bán quá rộng và ít người pass sách cũ trên nền tảng.
-> Phạm vi quá rộng dẫn đến không chuyên sau cho người đang cần tài liệu và sách để học.
+<p align="center">
+<img  width="20%"  src="https://scontent.fsgn5-12.fna.fbcdn.net/v/t1.15752-9/552683519_1427810224984928_3767260051632316519_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHBPbrLmtskuDsoZFVoWr--zJxMmhPVs_TMnEyaE9Wz9NFcuC6_HLda9YeUhHu7YHeCUxNt2aySUO5XtObtjFJh&_nc_ohc=oX1FdIPwVeQQ7kNvwGWo8cj&_nc_oc=AdmCiomeRTOaovgVItFvDBgBYK1Vp-s_5ewOgaRfGm9bDC9VIIeMgteMLq8VzZGeJB8&_nc_zt=23&_nc_ht=scontent.fsgn5-12.fna&oh=03_Q7cD3QGc_eB3SbHpMEU2kQo8REO2XbwdHADxgQu6Zjc2-jjXhg&oe=69039DD0" />
+</p>
+
+> * Ít sách chuyên ngành → chủ yếu là bán đồ cũ, loại đồ bán quá rộng và ít người pass sách cũ trên nền tảng.
+> * Phạm vi quá rộng dẫn đến không chuyên sau cho người đang cần tài liệu và sách để học.
 
 * **Khoảng trống:**
 > Không tập trung cho nhu cầu sinh viên.
@@ -197,10 +213,10 @@ Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các t
 > * Giao diện dễ dùng, có bộ lọc nâng cao (giá, thể loại, tình trạng sách).  
 
 * **Nhược điểm:**
-> Không có sách chuyên sâu của trường nếu học ở Việt Nam như sách chương trình dạy Giải tích 1 của đại học Bách Khoa,... .
-> Ứng dụng chưa phổ biến tại Việt Nam → mua bán chủ yếu ở thị trường Mỹ.
-> Chi phí vận chuyển về VN cao, thời gian giao lâu.
-> Không có tính năng trao đổi trực tiếp giữa sinh viên trong nước.
+> * Không có sách chuyên sâu của trường nếu học ở Việt Nam như sách chương trình dạy Giải tích 1 của đại học Bách Khoa,... .
+> * Ứng dụng chưa phổ biến tại Việt Nam → mua bán chủ yếu ở thị trường Mỹ.
+> * Chi phí vận chuyển về VN cao, thời gian giao lâu.
+> * Không có tính năng trao đổi trực tiếp giữa sinh viên trong nước.
 
 * **Khoảng trống:**
 > Mặc dù mạnh về sách quốc tế, nhưng chưa đáp ứng được nhu cầu sinh viên Việt Nam cần pass nhanh sách giáo trình, tài liệu học tập với chi phí thấp và trong phạm vi nội địa.
@@ -224,11 +240,11 @@ Sau khi khảo sát nhu cầu của gần 150 Học sinh/Sinh viên của các t
 > * Không tốn chi phí thuê sách.
 
 * **Nhược điểm:**
-> Hạn chế truy cập: chỉ sinh viên và giảng viên ĐHQG mới sử dụng được đầy đủ tính năng.
-> Chưa hỗ trợ thu gom sách hoặc pass sách cho sinh viên / chỉ xử lý được bên phía người mua còn người bán thì chưa.
-> Chưa có nhiều tài liệu scan sẵn, nhiều sách vẫn cần đến thư viện mượn bản giấy.
-> Có thời hạn mượn và thời gian gia hạn nhất định.
-> Yêu cầu về bảo quản sách mượn nghiêm ngạch.
+> * Hạn chế truy cập: chỉ sinh viên và giảng viên ĐHQG mới sử dụng được đầy đủ tính năng.
+> * Chưa hỗ trợ thu gom sách hoặc pass sách cho sinh viên / chỉ xử lý được bên phía người mua còn người bán thì chưa.
+> * Chưa có nhiều tài liệu scan sẵn, nhiều sách vẫn cần đến thư viện mượn bản giấy.
+> * Có thời hạn mượn và thời gian gia hạn nhất định.
+> * Yêu cầu về bảo quản sách mượn nghiêm ngạch.
 
 * **Khoảng trống:**
 > Mặc dù mạnh về tài liệu học thuật và cơ sở dữ liệu quốc tế, nhưng chưa đáp ứng được nhu cầu chia sẻ và trao đổi sách trực tiếp giữa sinh viên. Điều này tạo ra khoảng trống cho một ứng dụng hỗ trợ pass giáo trình, tài liệu cũ, hoặc mượn – cho mượn nhanh trong nội bộ sinh viên, giúp tiết kiệm thời gian.
