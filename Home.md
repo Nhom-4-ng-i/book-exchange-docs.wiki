@@ -5,6 +5,7 @@ Tại đây nhóm trình bày toàn bộ nội dung theo cấu trúc:
 * Xây dựng bộ tiêu chí đánh giá
 * Tổng hợp kết quả khảo sát
 * Mô hình Business Canvas
+
 Vui lòng sử dụng menu bên trái (_Sidebar) để xem chi tiết từng phần.
 
 ## Giới thiệu sơ đề tài: Quản lý sách/tài liệu cũ.
