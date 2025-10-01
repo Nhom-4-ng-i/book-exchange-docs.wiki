@@ -37,6 +37,30 @@ Sinh viên năm 3 (15 người) có nhu cầu mua bán giáo trình để hoàn 
 
 
 <img width="739" height="301" alt="Screenshot 2025-09-30 at 23 04 53" src="https://github.com/user-attachments/assets/52760909-6662-4130-8bd9-9cbaca706dfd" />
+
+# Nhận xét về thói quen sử dụng sách/tài liệu
+
+1. ***Kết hợp sách in và tài liệu điện tử*** (51 người):
+   - Thói quen này phổ biến nhất, cho thấy sinh viên hiện nay có xu hướng sử dụng ***cả sách giáo trình in và tài liệu điện tử*** để học tập. Điều này chứng tỏ ***tính linh hoạt*** trong việc sử dụng các tài liệu học tập từ nhiều nguồn khác nhau, từ sách in đến tài liệu số (PDF, eBook, bài giảng trực tuyến,...).
+   - ***Ứng dụng mua bán sách cũ (giáo trình)*** có thể mở rộng các tính năng giúp người dùng ***tìm mua sách in lẫn tài liệu điện tử***.
+
+2. ***Chủ yếu dùng tài liệu điện tử*** (27 người):
+   - Đây là xu hướng chuyển dịch mạnh mẽ sang việc sử dụng ***tài liệu số*** như PDF, eBooks, và các tài liệu trực tuyến khác.
+   - Sinh viên thuộc nhóm này có thể quan tâm đến ***việc mua bán tài liệu điện tử*** nhiều hơn là sách in. Đây là nhóm mục tiêu quan trọng để ứng dụng phát triển tính năng ***chuyển đổi sách in thành bản điện tử*** hoặc cung cấp ***tài liệu điện tử***.
+
+3. ***Chủ yếu dùng giáo trình in*** (11 người):
+   - Một số sinh viên vẫn thích sử dụng ***giáo trình in*** truyền thống trong quá trình học tập.
+   - Nhóm này có thể tìm kiếm ***các giáo trình cũ*** để tiết kiệm chi phí, đặc biệt trong các môn học chuyên ngành.
+
+4. ***Chủ yếu sử dụng khi ôn thi*** (7 người):
+   - Một số sinh viên chỉ tìm mua sách hoặc tài liệu khi có ***mục đích ôn thi***.
+   - Đây là nhóm có thể sử dụng ứng dụng vào các thời điểm nhất định trong năm học, đặc biệt vào kỳ thi cuối kỳ hoặc khi chuẩn bị cho tốt nghiệp.
+
+5. ***Không bao giờ sử dụng*** (2 người) và ***hiếm khi dùng sách/tài liệu*** (1 người):
+   - Phản ánh một nhóm sinh viên không có nhu cầu lớn về việc mua bán sách cũ, có thể do họ học chủ yếu qua các phương thức khác như khóa học trực tuyến hoặc các tài liệu khác.
+
+
+
 <img width="738" height="292" alt="Screenshot 2025-09-30 at 23 05 02" src="https://github.com/user-attachments/assets/43ed8eba-77a0-4db1-aa35-e4ee4de149c1" />
 <img width="746" height="324" alt="Screenshot 2025-09-30 at 23 05 10" src="https://github.com/user-attachments/assets/afddd546-e39b-44aa-87d2-a8ab68aa95d2" />
 <img width="744" height="299" alt="Screenshot 2025-09-30 at 23 05 17" src="https://github.com/user-attachments/assets/634bacc1-c7d7-4aa4-b9ac-a0b666d95d5b" />
