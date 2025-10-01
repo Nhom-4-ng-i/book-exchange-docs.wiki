@@ -307,7 +307,6 @@ Qua phân tích có thể thấy:
 > - Xây dựng hệ thống đánh giá và xác thực để tăng niềm tin giữa người mua và người bán.  
 > - Tối ưu trải nghiệm cho sinh viên: Cho phép lọc sách theo môn học, ngành, trường học, giá, tình trạng sách.  
 > - Tích hợp quản lý giao dịch: Theo dõi lịch sử mua bán, hỗ trợ xác nhận tình trạng sách.  
-> - Tăng cường yếu tố cộng đồng: Cho phép sinh viên review sách, chia sẻ kinh nghiệm học tập.  
 > - Hướng đến một nền tảng chuyên biệt cho sinh viên: Khác biệt so với các kênh TMĐT hoặc group chung, giúp tập trung đúng đối tượng và nhu cầu. 
 > - Tích hợp đặt lịch hẹn, gợi ý **điểm trao đổi trong khuôn viên**, tuỳ chọn “chỉ trao tay trong trường”.
 > - Bắt buộc các trường thông tin tối thiểu khi đăng (tên sách, mã môn, ảnh, tình trạng) để đảm bảo chất lượng dữ liệu.
