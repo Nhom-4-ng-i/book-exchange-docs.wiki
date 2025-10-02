@@ -14,7 +14,11 @@ Sinh viên trong các trường đại học thường gặp nhiều khó khăn 
 - Chi phí thấp, tiện lợi: App chỉ thu phí tượng trưng cho giao dịch >100k, phù hợp khả năng tài chính sinh viên (khác với phí cao trên các nền tảng thương mại).
 
 ## Customer/User
-Đối tượng chính của ứng dụng là sinh viên trong các trường đại học, cao đẳng, cụ sinh viên, nhóm người học tự do, học sinh bao gồm cả người bán - những người muốn thanh lý sách cũ mà mình không còn xài và người mua - những sinh viên có nhu cầu tìm sách cũ với giá rẻ.
+Đối tượng chính của ứng dụng là :
+- sinh viên trong các trường đại học, cao đẳng, cụ sinh viên, nhóm người học tự do, học sinh bao gồm cả người bán.
+- Các câu lạc bộ, thư viện trường có nhu cầu tặng hoặc thu gom sách/tài liệu. 
+- những người muốn thanh lý sách cũ mà mình không còn xài và người mua 
+- những sinh viên có nhu cầu tìm sách cũ với giá rẻ.
 
 ## Metrics đề xuất và giá trị kỳ vọng
 
