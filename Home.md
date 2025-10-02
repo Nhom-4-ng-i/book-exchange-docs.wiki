@@ -32,5 +32,5 @@ Nhiều sinh viên sau khi học xong môn học không còn dùng đến sách/
 * Khi chuyển nhà, ra trường.  
 
 ### Core Feature chốt lại:
-Ứng dụng quản lý sách/tài liệu cũ, cho phép đăng sách/tài liệu cần pass và mô tả cơ bản (tên sách/tài liệu, môn học, tình trạng, giá, địa điểm giao dịch), Tìm kiếm/lọc sách/tài liệu theo môn học và liên hệ trực tiếp với người pass.  
+Ứng dụng quản lý sách/tài liệu cũ, cho phép đăng sách/tài liệu cần pass và mô tả cơ bản (tên sách/tài liệu, môn học, tình trạng, giá, địa điểm giao dịch), Tìm kiếm/lọc sách/tài liệu theo môn học và liên hệ trực tiếp với người pass, danh sách wishlist.
 (Các tính năng khác như quản lý nhóm, chia sẻ file… có thể để roadmap.)
