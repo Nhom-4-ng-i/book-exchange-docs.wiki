@@ -41,21 +41,21 @@
 
 ---
 
-## 6. Definition of Ready
+## 4. Definition of Ready
 Một PBI được cho vào Sprint khi thỏa các điều kiện:
 1. Có tiêu đề rõ ràng + mô tả ngắn.  
 2. Có "Điều kiện hoàn thành" rõ ràng.
 
 ---
 
-## 7. Definition of Done
+## 5. Definition of Done
 Một item được coi là DONE nếu:
 - Code đã được merge vào nhánh main hoặc phần nội dung soạn đã được trưởng nhóm duyệt.
 - PR được review bởi nhóm trưởng.
 
 ---
 
-## 9. Quy tắc code, PR và review
+## 6. Quy tắc code, PR và review
 - **Branching:** `main` (release), `dev` (tích hợp), feature branches `feature/<mô-tả>`.  
 - **Pull Request:** Mỗi PR phải kèm issue (link), mô tả, ảnh chụp nếu làm FE.  
 - **Review:** Ít nhất 1 người review trước merge.  
@@ -63,13 +63,13 @@ Một item được coi là DONE nếu:
 
 ---
 
-## 11. Quản lý công việc
+## 7. Quản lý công việc
 - **Board columns đề xuất:** Backlog → To-Do → In Progress → In Review → Done.  
 - **Fields:** Assignee, Estimate (story points), Priority, Milestone (một trong: MVP Release / Beta / Final Presentation), Sprint label,... .  
 
 ---
 
-## 12. Quy tắc chấm điểm đóng góp (tham khảo)
+## 8. Quy tắc chấm điểm đóng góp (tham khảo)
 - **100%:** Hoàn thành nhiệm vụ được giao đúng hạn, chất lượng tốt, tích cực hỗ trợ team.  
 - **80–90%:** Hoàn thành tốt, có thiếu sót nhỏ về tiến độ/chi tiết.  
 - **60–70%:** Hoàn thành trung bình, cần cải thiện.  
@@ -78,14 +78,14 @@ Một item được coi là DONE nếu:
 
 ---
 
-## 13. Giải quyết mâu thuẫn & kỷ luật
+## 9. Giải quyết mâu thuẫn & kỷ luật
 - Trao đổi trực tiếp, tôn trọng, lắng nghe.  
 - Nếu không giải quyết được: Báo cho giảng viên.  
 - Không hoàn thành nhiệm vụ: nhắc nhở → cảnh cáo → trừ điểm theo quy tắc chấm điểm (cụ thể do nhóm thống nhất).
 
 ---
 
-## 14. Cam kết của thành viên
+## 10. Cam kết của thành viên
 - Tuân thủ quy tắc Scrum & hợp đồng nhóm.  
 - Trả lời thông báo trong 24 giờ.  
 - Cập nhật công việc trên GitHub (issue status, PR).  
