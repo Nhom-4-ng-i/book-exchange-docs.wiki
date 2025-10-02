@@ -27,7 +27,7 @@ Xuất phát từ vấn đề trên, nhóm chúng tôi đề xuất xây dựng 
 
 ## Đối tượng sử dụng và phạm vi ứng dụng
 ### Đối tượng sử dụng
-* Học sinh/Sinh viên các trường trung học, đại học, cao đẳng có nhu cầu thanh lý/trao đổi sách/tài liệu tại thành phố Hồ Chí Minh hay rộng hơn là cả nước.
+* Học sinh/Sinh viên các trường học, đại học, cao đẳng có nhu cầu thanh lý/trao đổi sách/tài liệu tại thành phố Hồ Chí Minh hay rộng hơn là cả nước.
 * Cựu sinh viên có nhu cầu thanh lý/trao đổi sách/tài liệu.
 * Các câu lạc bộ, thư viện trường có nhu cầu tặng hoặc thu gom sách/tài liệu.
 ### Phạm vi ứng 
