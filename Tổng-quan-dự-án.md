@@ -1,4 +1,4 @@
-## Giới thiệu đề tài
+## Giới thiệu dự án
 Dự án được thực hiện bởi nhóm 4 sinh viên Trường Đại học Bách Khoa TP.HCM.
 * **Tên dự án**: Dự án Trao đổi Sách Cũ.
 * **Slogan**: _Save money, share knowledge_.
@@ -45,4 +45,4 @@ Xuất phát từ vấn đề trên, nhóm chúng tôi đề xuất xây dựng 
 * **Thời gian:** Có kế hoạch cụ thể cho từng giai đoạn: khảo sát – phân tích yêu cầu – thiết kế – lập trình – kiểm thử – triển khai.
 
 ## Kết luận
-Giới thiệu tổng quan về đề tài **“Ứng dụng Trao đổi Sách Cũ cho Sinh viên”** bao gồm lý do chọn đề tài, mục tiêu – ý nghĩa, đối tượng và phạm vi ứng dụng, cùng những điều kiện cần thiết để hoàn thành. Đây là nền tảng định hướng quan trọng cho các chương tiếp theo, trong đó nhóm sẽ trình bày chi tiết về cơ sở lý thuyết, phân tích yêu cầu, thiết kế hệ thống và quá trình triển khai ứng dụng.
+Giới thiệu tổng quan về dự án **“Ứng dụng Trao đổi Sách Cũ cho Sinh viên”** bao gồm lý do chọn dự án, mục tiêu – ý nghĩa, đối tượng và phạm vi ứng dụng, cùng những điều kiện cần thiết để hoàn thành. Đây là nền tảng định hướng quan trọng cho các chương tiếp theo, trong đó nhóm sẽ trình bày chi tiết về cơ sở lý thuyết, phân tích yêu cầu, thiết kế hệ thống và quá trình triển khai ứng dụng.
