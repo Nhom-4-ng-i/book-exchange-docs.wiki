@@ -74,7 +74,8 @@ Các chỉ số dưới đây được nhóm đề xuất nhằm đo lường m�
 - **Mô hình premium:**  
   Ứng dụng cơ bản miễn phí, có thể cung cấp gói nâng cao (premium) cho phép:  
   - Đăng nhiều sách cùng lúc.  
-  - Được ưu tiên hiển thị trong kết quả tìm kiếm.  
+  - Được ưu tiên hiển thị trong kết quả tìm kiếm.
+  - Ưu tiên Wishlist hơn.
 
 - **In-app advertising:**  
   Cho phép hiển thị quảng cáo chọn lọc từ các thương hiệu liên quan đến sinh viên (sách tham khảo, văn phòng phẩm, khóa học online).  
