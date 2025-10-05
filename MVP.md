@@ -31,4 +31,4 @@ Khi quá trình trao đổi sách hoàn tất, người bán sẽ nhấn nút **
 
 # Impact-Effort Matrix
 
-![Impact-Effort Matrix]()
+![Impact-Effort Matrix](ImportEffortMatrix.png)
