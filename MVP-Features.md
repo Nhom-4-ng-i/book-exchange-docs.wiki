@@ -22,6 +22,6 @@ Người bán sau đó sẽ nhận được thông báo về yêu cầu này và
 - **Chấp nhận**: Bài đăng được chuyển sang trạng thái **“Đang chờ giao dịch”**, nhằm tránh việc có nhiều người khác cùng đặt mua cùng lúc.  
 - **Từ chối**: Yêu cầu bị hủy và bài đăng vẫn giữ nguyên trạng thái ban đầu.
 
-Sau khi yêu cầu được chấp nhận, người mua và người bán có thể liên hệ trực tiếp với nhau thông qua các thông tin liên hệ (như email, số điện thoại hoặc Zalo) để thống nhất thời gian và địa điểm giao dịch thực tế.
+Sau khi yêu cầu được chấp nhận, người mua và người bán có thể liên hệ trực tiếp với nhau thông qua các thông tin liên hệ (như email hoặc số điện thoại) để thống nhất thời gian và địa điểm giao dịch thực tế.
 
 Khi quá trình trao đổi sách hoàn tất, người bán sẽ nhấn nút **“Đã bán”** để đánh dấu rằng giao dịch đã thành công. Bài đăng lúc này sẽ được chuyển sang trạng thái **“Đã bán”** và không còn hiển thị trong danh sách tìm kiếm nữa.
