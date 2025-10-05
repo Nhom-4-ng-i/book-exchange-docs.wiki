@@ -8,7 +8,7 @@ Người dùng nhập vào tên sách / tài liệu cần tìm và hệ thống 
 # 3. Đăng bài
 Người dùng đăng bài để bán sách / tài liệu. Người dùng sẽ nhập các thông tin như ảnh bìa sách, tên sách, nhà xuất bản, tình trạng sách, v.v. Sau khi nhập xong các thông tin cần thiết thì chỉ cần nhấn **"Đăng bài"** để bài xuất hiện trong danh sách công khai.
 
-# 4. Quản lý bài đăng cá nhân
+# 4. Quản lý bài đăng
 Người dùng có thể:
   - Xem danh sách các bài đăng của mình  
   - Chỉnh sửa thông tin
