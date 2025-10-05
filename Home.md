@@ -15,12 +15,21 @@ Nhiều sinh viên sau khi học xong môn học không còn dùng đến sách/
 
 ### Câu hỏi phản biện:
 **Why:** Vì sao vấn đề này tồn tại lâu? 
+
 → Không có nền tảng tập trung chuyên cho việc bán lại sách/tài liệu hoặc mua lại sách/tài liệu cũ chuyên cho các ngành học trong trường và các group Facebook/Zalo quá dàn trải.Bên cạnh đó theo thói quen thì mọi người sẽ thường pass qua group, những việc đó chỉ tiện tức thời nếu qua các giai đoạn đó thì coi như bài viết đó của mình sẽ bị trôi. Việc tìm kiếm cũng khó do có thể người bán không nhập chi tiết tên sách/tài liệu vào phần nội dung(vì nó không bắt buộc) làm cho lúc tìm kiếm theo tên sách/tài liệu sẽ không trả ra kết quả.  
 
 **What:** Thách thức chính 
- Tạo ra thiết kế dễ sử dụng, đơn giản và có tính trải nghiệm người dùng cao trên điện thoại. Đồng thời hạn chế spam và rao vặt không liên quan. Tìm kiếm và lọc hiệu quả theo ngành, môn, trạng thái sách/tài liệu. Hỗ trợ giao dịch offline (gặp trao tận tay).  
+* Tạo ra thiết kế dễ sử dụng, đơn giản và có tính trải nghiệm người dùng cao trên điện thoại. 
+* Đồng thời hạn chế spam. 
+* Tìm kiếm và lọc hiệu quả theo ngành, môn, trạng thái sách/tài liệu. 
+* Hỗ trợ giao dịch offline (gặp trao tận tay).  
 
-**How:** Nhóm có thể xây dựng app mobile (Android và IOS). Form chuẩn để đăng sách/tài liệu: tên sách/tài liệu, tác giả, môn học, mã môn, trạng thái (mới/chưa đọc/khá/rách), giá, hình ảnh, vị trí (khuôn viên trường), phương thức trao đổi (gặp trực tiếp), liên hệ (số điện thoại / messenger). nơi sinh viên đăng sách/tài liệu muốn pass, tìm kiếm sách/tài liệu cần mua, và liên hệ trực tiếp. Cơ chế kiểm duyệt nhẹ (report, flag, blocking) và verification sinh viên (chỉ dùng email trường / mã sinh viên). Gửi thông báo khi có sách/tài liệu theo yêu cầu.  
+**How:** 
+* Xây dựng app mobile (Android và IOS).
+* Form chuẩn để đăng sách/tài liệu: tên sách/tài liệu, tác giả, môn học, mã môn, trạng thái (mới/chưa đọc/khá/rách), giá, hình ảnh, vị trí (khuôn viên trường), phương thức trao đổi (gặp trực tiếp), liên hệ (số điện thoại / messenger). 
+* Nơi sinh viên đăng sách/tài liệu muốn pass, tìm kiếm sách/tài liệu cần mua, và liên hệ trực tiếp. 
+* Cơ chế kiểm duyệt nhẹ (report, flag, blocking) và verification sinh viên (chỉ dùng email trường / mã sinh viên). 
+* Gửi thông báo khi có sách/tài liệu theo yêu cầu.  
 
 **Who:**  
 * Sinh viên (đặc biệt sinh viên Bách Khoa hoặc mọi trường đại học).  
