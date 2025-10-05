@@ -3,7 +3,6 @@
 ## 1. Đăng nhập bằng Gmail
 Người dùng sử dụng tài khoản Gmail để đăng nhập vào hệ thống. Việc này giúp người dùng truy cập nhanh chóng mà không cần tạo tài khoản thủ công.
 
-
 ## 2. Tìm kiếm theo tên
 Người dùng nhập vào tên sách / tài liệu cần tìm và hệ thống sẽ hiển thị ra các bài đăng bán có tên sách tương ứng.
 
@@ -31,4 +30,5 @@ Khi quá trình trao đổi sách hoàn tất, người bán sẽ nhấn nút **
 
 # Impact-Effort Matrix
 
-![Impact-Effort Matrix](ImportEffortMatrix.png)
+<img width="330" height="279" alt="ImportEffortMatrix" src="https://github.com/user-attachments/assets/87fed0b2-ad73-4309-8c12-0f043b3b0a15" />
+
