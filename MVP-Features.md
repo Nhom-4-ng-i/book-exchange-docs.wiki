@@ -16,8 +16,7 @@ Người dùng có thể:
   - Cập nhật trạng thái bài đăng (ví dụ: *“Đang chờ giao dịch”*, *“Đã bán”*)
 
 # 5. Giao dịch
-Khi người mua tìm thấy bài đăng có sách hoặc tài liệu mong muốn, họ có thể nhấn nút **“Đặt mua”** để gửi yêu cầu đến người bán.  
-Hệ thống sẽ tạo một **yêu cầu giao dịch** với trạng thái ban đầu là **“Chờ xác nhận”**.
+Khi người mua tìm thấy bài đăng có sách hoặc tài liệu mong muốn, họ có thể nhấn nút **“Đặt mua”** để gửi yêu cầu đến người bán. Hệ thống sẽ tạo một **yêu cầu giao dịch** với trạng thái ban đầu là **“Chờ xác nhận”**.
 
 Người bán sau đó sẽ nhận được thông báo về yêu cầu này và có thể lựa chọn:
 - **Chấp nhận**: Bài đăng được chuyển sang trạng thái **“Đang chờ giao dịch”**, nhằm tránh việc có nhiều người khác cùng đặt mua cùng lúc.  
