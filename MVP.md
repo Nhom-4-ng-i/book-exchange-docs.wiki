@@ -7,14 +7,13 @@ Người dùng sử dụng tài khoản Gmail để đăng nhập vào hệ th�
 Người dùng nhập vào tên sách / tài liệu cần tìm và hệ thống sẽ hiển thị ra các bài đăng bán có tên sách tương ứng.
 
 ## 3. Đăng bài
-Người dùng đăng bài để bán sách / tài liệu. Người dùng sẽ nhập các thông tin như ảnh bìa sách, tên sách, nhà xuất bản, tình trạng sách, v.v. Sau khi nhập xong các thông tin cần thiết thì chỉ cần nhấn **"Đăng bài"** để bài x
-uất hiện trong danh sách công khai.
+Người dùng đăng bài để bán sách / tài liệu. Người dùng sẽ nhập các thông tin như ảnh bìa sách, tên sách, nhà xuất bản, tình trạng sách, v.v. Sau khi nhập xong các thông tin cần thiết thì chỉ cần nhấn **"Đăng bài"** để bài xuất hiện trong danh sách công khai.
 
 ## 4. Quản lý bài đăng
 Người dùng có thể:
   - Xem danh sách các bài đăng của mình  
-  - Chỉnh sửa thông tin
-  - Xóa bài khi không còn bán
+  - Chỉnh sửa thông tin  
+  - Xóa bài khi không còn bán  
   - Cập nhật trạng thái bài đăng (ví dụ: *“Đang chờ giao dịch”*, *“Đã bán”*)
 
 ## 5. Giao dịch
@@ -28,7 +27,36 @@ Sau khi yêu cầu được chấp nhận, người mua và người bán có th
 
 Khi quá trình trao đổi sách hoàn tất, người bán sẽ nhấn nút **“Đã bán”** để đánh dấu rằng giao dịch đã thành công. Bài đăng lúc này sẽ được chuyển sang trạng thái **“Đã bán”** và không còn hiển thị trong danh sách tìm kiếm nữa.
 
-# Impact-Effort Matrix
+---
+
+# Impact–Effort Matrix
 
 <img width="330" height="279" alt="ImportEffortMatrix" src="https://github.com/user-attachments/assets/87fed0b2-ad73-4309-8c12-0f043b3b0a15" />
 
+Việc lựa chọn các tính năng trên cho bản phát hành MVP dựa trên mục tiêu:  
+Tạo ra phiên bản sản phẩm khả dụng tối thiểu, cho phép người dùng trải nghiệm luồng giá trị chính: Đăng nhập, Đăng bài, Quản lý, Tìm kiếm, Giao dịch.
+
+## 1. Đăng nhập bằng Gmail
+- Là bước đầu tiên giúp định danh và xác thực người dùng.  
+- Giảm rào cản đăng ký, tăng khả năng tiếp cận người dùng mới.  
+- Giúp hệ thống hạn chế tài khoản giả mạo, đảm bảo tính minh bạch cho các giao dịch sau này.
+
+## 2. Tìm kiếm theo tên
+- Là tính năng cốt lõi giúp người mua tìm thấy sách mong muốn nhanh chóng.
+- Tăng trải nghiệm người dùng và đảm bảo tính hữu dụng của nền tảng.
+- Nếu không có tìm kiếm, việc kết nối giữa người mua và người bán sẽ trở nên khó khăn.
+
+## 3. Đăng bài
+- Là nguồn dữ liệu đầu vào của hệ thống, nếu không có bài đăng thì không có sản phẩm để tìm kiếm hoặc giao dịch.  
+- Cung cấp thông tin chi tiết về sách, đảm bảo người mua có đầy đủ dữ liệu trước khi liên hệ.  
+- Là nền tảng cho mọi hoạt động khác của ứng dụng.
+
+## 4. Quản lý bài đăng
+- Cho phép người bán chủ động chỉnh sửa, cập nhật hoặc gỡ bài khi cần.  
+- Giúp người dùng có thể quản lý được các thông tin mình đã đăng.
+
+## 5. Giao dịch
+- Giúp hiện thực hóa việc trao đổi sách.  
+- Quy trình “Đặt mua → Xác nhận → Liên hệ → Hoàn tất” giúp đảm bảo giao dịch có kiểm soát và minh bạch.  
+- Giúp người bán quản lý yêu cầu mua, người mua biết rõ tình trạng đơn hàng.  
+- Dù có độ phức tạp cao hơn, nhưng đây là tính năng bắt buộc để hệ thống hoạt động đúng mục tiêu.
