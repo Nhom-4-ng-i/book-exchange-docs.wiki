@@ -45,3 +45,7 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 5. Hệ thống lưu thay đổi vào cơ sở dữ liệu và cập nhật giao diện.
 6. Hiển thị thông báo thành công (hoặc lỗi nếu có vấn đề).
 7. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
+
+## Diagram
+<img width="638" height="424" alt="image" src="https://github.com/user-attachments/assets/aeb771bf-5642-44f9-a990-3be68428cf21" />
+
