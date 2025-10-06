@@ -1,5 +1,3 @@
-# MVP Features
-
 ## 1. Đăng nhập bằng Gmail
 Người dùng sử dụng tài khoản Gmail để đăng nhập vào hệ thống. Việc này giúp người dùng truy cập nhanh chóng mà không cần tạo tài khoản thủ công.
 
