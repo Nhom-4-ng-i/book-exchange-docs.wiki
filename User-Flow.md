@@ -11,3 +11,37 @@ Người dùng có thể truy cập hệ thống một cách nhanh chóng mà kh
 5. Người dùng được chuyển đến trang chủ hoặc dashboard cá nhân.
 ## Diagram
 <img width="614" height="518" alt="image" src="https://github.com/user-attachments/assets/31a69301-887d-4a1d-8c0e-c1505148d642" />
+
+# User Flow - Tìm kiếm theo tên
+## Mục tiêu
+Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài liệu mong muốn bằng cách nhập từ khóa tên sách, đảm bảo quá trình tra cứu nhanh và chính xác.
+## Mô tả các bước
+1. Người dùng mở trang chủ hoặc trang danh sách sách.
+2. Người dùng nhìn thấy thanh tìm kiếm ở đầu trang.
+3. Người dùng nhập tên sách / tài liệu vào ô tìm kiếm.
+4. Hệ thống xử lý và truy vấn cơ sở dữ liệu để tìm các bài đăng có tên tương ứng.
+5. Hệ thống hiển thị kết quả tìm kiếm:
+> * Nếu có kết quả → Hiển thị danh sách các bài đăng phù hợp (tên, ảnh, giá, người bán, trạng thái).
+> * Nếu không có kết quả → Hiển thị thông báo “Không tìm thấy sách phù hợp”.
+6. Người dùng có thể:
+> * Nhấn vào chi tiết sách để xem thêm thông tin hoặc đặt mua.
+> * Quay lại trang trước để nhập từ khóa khác.
+
+## Diagram
+<img width="614" height="541" alt="image" src="https://github.com/user-attachments/assets/24a577bc-b1a4-41e6-bbbb-85146f687997" />
+
+# User Flow – Quản lý bài đăng
+## Mục tiêu
+Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã tạo, giúp việc chỉnh sửa, cập nhật hoặc gỡ bài trở nên chủ động và thuận tiện.
+
+## Mô tả các bước
+1. Người dùng đăng nhập vào hệ thống.
+2. Từ Dashboard / Trang cá nhân, người dùng chọn mục “Quản lý bài đăng”.
+3. Hệ thống hiển thị danh sách các bài đăng của người dùng (tên sách, giá, trạng thái, ngày tạo).
+4. Người dùng có thể thực hiện các hành động:
+> * Chỉnh sửa thông tin bài đăng (giá, mô tả, hình ảnh, trạng thái).
+> * Xóa bài đăng khi không còn bán.
+> * Cập nhật trạng thái bài đăng (ví dụ: “Đang bán” → “Đang chờ giao dịch” → “Đã bán”).
+5. Hệ thống lưu thay đổi vào cơ sở dữ liệu và cập nhật giao diện.
+6. Hiển thị thông báo thành công (hoặc lỗi nếu có vấn đề).
+7. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
