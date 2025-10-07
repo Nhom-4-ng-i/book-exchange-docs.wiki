@@ -25,13 +25,18 @@ Sau khi yêu cầu được chấp nhận, người mua và người bán có th
 
 Khi quá trình trao đổi sách hoàn tất, người bán sẽ nhấn nút **“Đã bán”** để đánh dấu rằng giao dịch đã thành công. Bài đăng lúc này sẽ được chuyển sang trạng thái **“Đã bán”** và không còn hiển thị trong danh sách tìm kiếm nữa.
 
+## 6. Giỏ hàng
+Người dùng có thể:
+  - Xem danh sách các cuốn sách mình đang chờ xác nhận hoặc đang giao dịch
+  - Hủy đơn
+
 ---
 
 # Impact–Effort Matrix
 
 <img width="330" height="279" alt="ImportEffortMatrix" src="https://github.com/user-attachments/assets/87fed0b2-ad73-4309-8c12-0f043b3b0a15" />
 
-Việc lựa chọn các tính năng trên cho bản phát hành MVP dựa trên mục tiêu: Tạo ra phiên bản sản phẩm khả dụng tối thiểu, cho phép người dùng trải nghiệm luồng giá trị chính: Đăng nhập, Đăng bài, Quản lý, Tìm kiếm, Giao dịch.
+Việc lựa chọn các tính năng trên cho bản phát hành MVP dựa trên mục tiêu: Tạo ra phiên bản sản phẩm khả dụng tối thiểu, cho phép người dùng trải nghiệm luồng giá trị chính: Đăng nhập, Đăng bài, Quản lý, Tìm kiếm, Giao dịch, Giỏ hàng.
 
 ## 1. Đăng nhập bằng Gmail
 - Là bước đầu tiên giúp định danh và xác thực người dùng.  
@@ -57,3 +62,7 @@ Việc lựa chọn các tính năng trên cho bản phát hành MVP dựa trên
 - Quy trình “Đặt mua → Xác nhận → Liên hệ → Hoàn tất” giúp đảm bảo giao dịch có kiểm soát và minh bạch.  
 - Giúp người bán quản lý yêu cầu mua, người mua biết rõ tình trạng đơn hàng.  
 - Dù có độ phức tạp cao hơn, nhưng đây là tính năng bắt buộc để hệ thống hoạt động đúng mục tiêu.
+
+## 6. Giỏ hàng
+- Cho phép người mua chủ động theo dõi trạng thái của các đơn hàng.
+- Giúp người mua có thể hủy đơn nếu lỡ ấn nhầm.
