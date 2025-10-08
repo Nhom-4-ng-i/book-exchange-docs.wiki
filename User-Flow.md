@@ -91,6 +91,14 @@ Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bá
 4. Người bán lựa chọn:
 > * Chấp nhận → Hệ thống cập nhật:
 >> * Bài đăng chuyển sang trạng thái “Đang chờ giao dịch” (tạm khóa để tránh nhiều người đặt mua trùng).
+>> * Hiện thông tin liên hệ (email/số điện thoại) của cả hai bên để tự sắp xếp gặp trực tiếp.
+> * Từ chối → Hệ thống cập nhật:
+>> * Yêu cầu giao dịch sang trạng thái “Bị từ chối”.
+>> * Bài đăng giữ nguyên trạng thái ban đầu (tiếp tục hiển thị công khai).
+5. Sau khi bên bán chấp nhận, người mua và người bán liên hệ trực tiếp ngoài ứng dụng để thỏa thuận thời gian/địa điểm giao dịch.
+6. Khi giao dịch thực tế hoàn tất, người bán nhấn “Đã bán” trên ứng dụng.
+7. Hệ thống cập nhật bài đăng sang trạng thái “Đã bán” và ẩn khỏi kết quả tìm kiếm.
+
 
 
 
