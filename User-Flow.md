@@ -50,6 +50,7 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 <img width="638" height="424" alt="image" src="https://github.com/user-attachments/assets/aeb771bf-5642-44f9-a990-3be68428cf21" />
 
 #User Flow – Giao dịch (Đặt mua và Xác nhận bán)
+
 ##Mục tiêu
 Giúp người mua gửi yêu cầu mua sách hoặc tài liệu mong muốn, đồng thời giúp người bán quản lý và xác nhận giao dịch một cách rõ ràng, tránh trùng lặp đơn và đảm bảo bài đăng được cập nhật đúng trạng thái.
 ##Mô tả các bước
