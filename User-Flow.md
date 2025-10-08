@@ -49,3 +49,14 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 ## Diagram
 <img width="638" height="424" alt="image" src="https://github.com/user-attachments/assets/aeb771bf-5642-44f9-a990-3be68428cf21" />
 
+#User Flow - Giao dịch (Đặt mua và Xác nhận bán)
+## Mục tiêu
+Giúp người mua gửi yêu cầu mua sách hoặc tài liệu mong muốn, đồng thời giúp người bán quản lý và xác nhận giao dịch một cách rõ ràng, tránh trùng lặp đơn và đảm bảo bài đăng được cập nhật đúng trạng thái.
+##Mô tả các bước 
+1.Người mua duyệt danh sách bài đăng và tìm thấy cuốn sách hoặc tài liệu mong muốn.
+2.Người mua nhấn nút “Đặt mua” trên bài đăng.
+3.Hệ thống tạo một Yêu cầu giao dịch (Transaction Request) mới với trạng thái ban đầu là “Chờ xác nhận”.
+4.Hệ thống gửi thông báo đến người bán về yêu cầu đặt mua này.
+5.Người bán mở ứng dụng và xem chi tiết yêu cầu giao dịch.
+6.Người bán có thể lựa chọn:
+
