@@ -49,31 +49,4 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 ## Diagram
 <img width="638" height="424" alt="image" src="https://github.com/user-attachments/assets/aeb771bf-5642-44f9-a990-3be68428cf21" />
 
-#User Flow – Giao dịch (Đặt mua và Xác nhận bán)
-
-##Mục tiêu
-Giúp người mua gửi yêu cầu mua sách hoặc tài liệu mong muốn, đồng thời giúp người bán quản lý và xác nhận giao dịch một cách rõ ràng, tránh trùng lặp đơn và đảm bảo bài đăng được cập nhật đúng trạng thái.
-##Mô tả các bước
-1.Người mua duyệt danh sách bài đăng và tìm thấy cuốn sách hoặc tài liệu mong muốn.
-2.Người mua nhấn nút “Đặt mua” trên bài đăng.
-3.Hệ thống tạo một Yêu cầu giao dịch (Transaction Request) mới với trạng thái ban đầu là “Chờ xác nhận”.
-4.Hệ thống gửi thông báo đến người bán về yêu cầu đặt mua này.
-5.Người bán mở ứng dụng và xem chi tiết yêu cầu giao dịch.
-6.Người bán có thể lựa chọn:
-Chấp nhận yêu cầu →
-Hệ thống cập nhật:
-Yêu cầu giao dịch sang trạng thái “Đã chấp nhận”.
-Bài đăng sang trạng thái “Đang chờ giao dịch” (để tránh nhiều người cùng đặt mua).
-Gửi thông tin liên hệ (email hoặc số điện thoại) của cả hai bên để họ tự sắp xếp việc gặp gỡ.
-Từ chối yêu cầu →
-Hệ thống cập nhật:
-Yêu cầu giao dịch sang trạng thái “Bị từ chối”.
-Giữ nguyên trạng thái bài đăng là “Còn hiển thị” (Published).
-Gửi thông báo đến người mua rằng yêu cầu đã bị từ chối.
-7.Nếu yêu cầu được chấp nhận, người mua và người bán sẽ tự liên hệ ngoài ứng dụng để thống nhất thời gian và địa điểm giao dịch thực tế (ví dụ: tại thư viện hoặc khuôn viên trường).
-8.Sau khi giao dịch hoàn tất, người bán mở ứng dụng và nhấn nút “Đã bán”.
-9.Hệ thống cập nhật:
-Bài đăng sang trạng thái “Đã bán”.
-Yêu cầu giao dịch sang trạng thái “Hoàn tất”.
-Ẩn bài đăng khỏi kết quả tìm kiếm và danh sách hiển thị.
-10.Người mua có thể quay lại trang chính để tiếp tục tìm kiếm các sách khác.
+# User Flow - Đăng Bài
