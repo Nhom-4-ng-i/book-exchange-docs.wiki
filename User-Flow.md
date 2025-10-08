@@ -41,6 +41,25 @@ Cho phép người dùng (người bán) đăng bài bán sách hoặc tài li�
 > * Giá bán.
 > * Tình trạng sách (Mới, Tốt, Đã qua sử dụng, ...).
 > * Mô tả chi tiết, Nhà xuất bản, Tác giả, Năm xuất bản (không bắt buộc).
+3. Người dùng nhập đầy đủ thông tin cần thiết.
+4. Hệ thống kiểm tra tính hợp lệ của các trường thông tin.
+5. Sau khi kiểm tra hợp lệ:
+> * Nếu thiếu thông tin → Hệ thống hiển thị thông báo lỗi và yêu cầu người dùng bổ sung.
+> * Nếu hợp lệ → Cho phép người dùng xem trước bài đăng.
+6. Người dùng nhấn nút “Đăng bài” để xác nhận.
+7. Hệ thống thực hiện:
+> * Tải (upload) ảnh lên máy chủ.
+> * Gửi dữ liệu bài đăng (JSON) đến API /v1/posts.
+> * Lưu bài đăng vào cơ sở dữ liệu với trạng thái ban đầu là Active hoặc Pending (nếu cần kiểm duyệt).
+8. Sau khi đăng thành công:
+> * Hiển thị thông báo “Đăng bài thành công”.
+> * Bài đăng xuất hiện trong danh sách công khai cho mọi người dùng khác.
+9. Nếu mất kết nối mạng trong quá trình đăng:
+> * Hệ thống tự động lưu bài đăng ở trạng thái Nháp (Draft).
+> * Khi có mạng trở lại, hệ thống sẽ tự động gửi lại hoặc cho phép người dùng đăng thủ công.
+10. Người dùng có thể truy cập mục “Quản lý bài đăng” để xem, chỉnh sửa hoặc xóa bài đăng bất kỳ lúc nào.
+<img width="1284" height="780" alt="Screenshot 2025-10-08 at 19 36 50" src="https://github.com/user-attachments/assets/6f3e6461-250c-40d9-8761-09f5a5e6027d" />
+
 
 
 # User Flow – Quản lý bài đăng
