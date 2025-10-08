@@ -1,4 +1,4 @@
-<img width="1435" height="772" alt="Screenshot 2025-10-08 at 17 42 24" src="https://github.com/user-attachments/assets/8680530f-3e34-4ab7-b3e6-a55b7e955bd5" /># User Flow – Đăng nhập bằng Gmail
+# User Flow – Đăng nhập bằng Gmail
 ## Mục tiêu
 Người dùng có thể truy cập hệ thống một cách nhanh chóng mà không cần đăng ký thủ công.
 ## Mô tả các bước
@@ -64,4 +64,4 @@ Giúp người mua gửi yêu cầu mua sách hoặc tài liệu mong muốn, đ
 7. Nếu yêu cầu được chấp nhận, người mua và người bán sẽ tự liên hệ ngoài ứng dụng để thống nhất thời gian và địa điểm giao dịch thực tế (ví dụ: tại thư viện hoặc khuôn viên trường).
 8. Sau khi giao dịch hoàn tất, người bán mở ứng dụng và nhấn nút “Đã bán”.
 9. Hệ thống cập nhật: "Đã Bán".
-<img width="1435" height="772" alt="Screenshot 2025-10-08 at 17 42 24" src="https://github.com/user-attachments/assets/5eed0afd-df52-47ff-a738-b4ce9365d7c2" />
+<img width="1435" height="772" alt="Screenshot 2025-10-08 at 17 42 24" src="https://github.com/user-attachments/assets/8680530f-3e34-4ab7-b3e6-a55b7e955bd5" />
