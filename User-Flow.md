@@ -1,4 +1,4 @@
-# User Flow – Đăng nhập bằng Gmail
+# 1. User Flow – Đăng nhập bằng Gmail
 ## Mục tiêu
 Người dùng có thể truy cập hệ thống một cách nhanh chóng mà không cần đăng ký thủ công.
 ## Mô tả các bước
@@ -12,7 +12,7 @@ Người dùng có thể truy cập hệ thống một cách nhanh chóng mà kh
 ## Diagram
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/31a69301-887d-4a1d-8c0e-c1505148d642" />
 
-# User Flow - Tìm kiếm theo tên
+# 2. User Flow - Tìm kiếm theo tên
 ## Mục tiêu
 Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài liệu mong muốn bằng cách nhập từ khóa tên sách, đảm bảo quá trình tra cứu nhanh và chính xác.
 ## Mô tả các bước
@@ -30,7 +30,7 @@ Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài li�
 ## Diagram
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/24a577bc-b1a4-41e6-bbbb-85146f687997" />
 
-# User Flow – Đăng bài bán sách / tài liệu
+# 3. User Flow – Đăng bài bán sách / tài liệu
 ## Mục tiêu
 Cho phép người dùng (người bán) đăng bài bán sách hoặc tài liệu của mình lên hệ thống một cách nhanh chóng, thuận tiện và hiển thị công khai để người mua có thể dễ dàng tìm thấy.
 ## Mô tả các bước
@@ -60,9 +60,7 @@ Cho phép người dùng (người bán) đăng bài bán sách hoặc tài li�
 10. Người dùng có thể truy cập mục “Quản lý bài đăng” để xem, chỉnh sửa hoặc xóa bài đăng bất kỳ lúc nào.
 <img width="80%" alt="Screenshot 2025-10-08 at 19 36 50" src="https://github.com/user-attachments/assets/6f3e6461-250c-40d9-8761-09f5a5e6027d" />
 
-
-
-# User Flow – Quản lý bài đăng
+# 4. User Flow – Quản lý bài đăng
 ## Mục tiêu
 Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã tạo, giúp việc chỉnh sửa, cập nhật hoặc gỡ bài trở nên chủ động và thuận tiện.
 
@@ -81,7 +79,7 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 ## Diagram
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/aeb771bf-5642-44f9-a990-3be68428cf21" />
 
-# User Flow - Giao Dịch
+# 5. User Flow - Giao Dịch
 ## Mục tiêu
 Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bán xác nhận giao dịch một cách rõ ràng, tránh trùng lặp, đồng thời cập nhật trạng thái bài đăng chính xác.
 ## Mô tả các bước
@@ -101,7 +99,7 @@ Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bá
 
 <img width="80%" alt="Screenshot 2025-10-08 at 20 02 02" src="https://github.com/user-attachments/assets/ae224fed-1df3-46cf-84ad-eaa615e4d326" />
 
-# User Flow – Giỏ hàng
+# 6. User Flow – Giỏ hàng
 ## Mục tiêu
 Cho phép người mua dễ dàng theo dõi trạng thái các đơn hàng của mình, đồng thời có thể hủy yêu cầu giao dịch trong trường hợp đặt nhầm hoặc thay đổi quyết định trước khi người bán xác nhận.
 ## Mô tả các bước
