@@ -6,4 +6,5 @@
 - 🔍 [Nghiên cứu thị trường](./Nghiên-cứu-thị-trường)
 - 🧩 [Mô hình Business Canvas](./Mô-hình-Business-Canvas)
 - 🚀 [MVP Features](./MVP-Features)
+- 🧭 [User Flow](./User-Flow)
 - 🗺️🧪 [Roadmap & Testing](./Roadmap-&-Testing)
