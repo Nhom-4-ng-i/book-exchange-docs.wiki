@@ -59,4 +59,8 @@ Giúp người mua gửi yêu cầu mua sách hoặc tài liệu mong muốn, đ
 4. Hệ thống gửi thông báo đến người bán về yêu cầu đặt mua này.
 5. Người bán mở ứng dụng và xem chi tiết yêu cầu giao dịch.
 6. Người bán có thể lựa chọn:
-> * Chấp nhận yêu cầu -> Hệ thống cập nhật:Gửi thông tin liên hệ (email hoặc số điện thoại) của cả hai bên để họ tự sắp xếp việc gặp gỡ.
+> * Chấp nhận yêu cầu → Hệ thống cập nhật:Gửi thông tin liên hệ (email hoặc số điện thoại) của cả hai bên để họ tự sắp xếp việc gặp gỡ.
+> * Từ chối yêu cầu → Hệ thống cập nhật: Yêu cầu giao dịch sang trạng thái “Bị từ chối”.
+7. Nếu yêu cầu được chấp nhận, người mua và người bán sẽ tự liên hệ ngoài ứng dụng để thống nhất thời gian và địa điểm giao dịch thực tế (ví dụ: tại thư viện hoặc khuôn viên trường).
+8. Sau khi giao dịch hoàn tất, người bán mở ứng dụng và nhấn nút “Đã bán”.
+9. Hệ thống cập nhật: "Đã Bán".
