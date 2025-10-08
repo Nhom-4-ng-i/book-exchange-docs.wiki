@@ -10,7 +10,7 @@ Người dùng có thể truy cập hệ thống một cách nhanh chóng mà kh
 > * Nếu là người dùng cũ → Hệ thống tải thông tin và đăng nhập vào hệ thống.
 5. Người dùng được chuyển đến trang chủ hoặc dashboard cá nhân.
 ## Diagram
-<img width="614" height="518" alt="image" src="https://github.com/user-attachments/assets/31a69301-887d-4a1d-8c0e-c1505148d642" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/31a69301-887d-4a1d-8c0e-c1505148d642" />
 
 # User Flow - Tìm kiếm theo tên
 ## Mục tiêu
@@ -28,7 +28,7 @@ Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài li�
 > * Quay lại trang trước để nhập từ khóa khác.
 
 ## Diagram
-<img width="614" height="541" alt="image" src="https://github.com/user-attachments/assets/24a577bc-b1a4-41e6-bbbb-85146f687997" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/24a577bc-b1a4-41e6-bbbb-85146f687997" />
 
 # User Flow – Đăng bài bán sách / tài liệu
 ## Mục tiêu
@@ -58,7 +58,7 @@ Cho phép người dùng (người bán) đăng bài bán sách hoặc tài li�
 > * Hệ thống tự động lưu bài đăng ở trạng thái Nháp (Draft).
 > * Khi có mạng trở lại, hệ thống sẽ tự động gửi lại hoặc cho phép người dùng đăng thủ công.
 10. Người dùng có thể truy cập mục “Quản lý bài đăng” để xem, chỉnh sửa hoặc xóa bài đăng bất kỳ lúc nào.
-<img width="1284" height="780" alt="Screenshot 2025-10-08 at 19 36 50" src="https://github.com/user-attachments/assets/6f3e6461-250c-40d9-8761-09f5a5e6027d" />
+<img width="80%" alt="Screenshot 2025-10-08 at 19 36 50" src="https://github.com/user-attachments/assets/6f3e6461-250c-40d9-8761-09f5a5e6027d" />
 
 
 
@@ -79,7 +79,7 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 7. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
 
 ## Diagram
-<img width="638" height="424" alt="image" src="https://github.com/user-attachments/assets/aeb771bf-5642-44f9-a990-3be68428cf21" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/aeb771bf-5642-44f9-a990-3be68428cf21" />
 
 # User Flow - Giao Dịch
 ## Mục tiêu
@@ -99,7 +99,7 @@ Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bá
 6. Khi giao dịch thực tế hoàn tất, người bán nhấn “Đã bán” trên ứng dụng.
 7. Hệ thống cập nhật bài đăng sang trạng thái “Đã bán” và ẩn khỏi kết quả tìm kiếm.
 
-<img width="1301" height="781" alt="Screenshot 2025-10-08 at 20 02 02" src="https://github.com/user-attachments/assets/ae224fed-1df3-46cf-84ad-eaa615e4d326" />
+<img width="80%" alt="Screenshot 2025-10-08 at 20 02 02" src="https://github.com/user-attachments/assets/ae224fed-1df3-46cf-84ad-eaa615e4d326" />
 
 # User Flow – Giỏ hàng
 ## Mục tiêu
@@ -120,6 +120,6 @@ Cho phép người mua dễ dàng theo dõi trạng thái các đơn hàng của
 > * “Hủy đơn thành công” nếu người dùng chọn hủy.
 > *“Đơn hàng đang chờ người bán xác nhận” nếu giữ nguyên.
 7. Người mua có thể quay lại danh sách để tiếp tục theo dõi hoặc đặt mua sản phẩm khác.
-<img width="1286" height="788" alt="Screenshot 2025-10-08 at 20 12 56" src="https://github.com/user-attachments/assets/652d76d7-0bdd-412a-a300-aafc52b20097" />
+<img width="80%" alt="Screenshot 2025-10-08 at 20 12 56" src="https://github.com/user-attachments/assets/652d76d7-0bdd-412a-a300-aafc52b20097" />
 
 
