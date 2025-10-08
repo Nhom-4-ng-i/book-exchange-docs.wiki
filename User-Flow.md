@@ -83,17 +83,14 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 
 # User Flow - Giao Dịch
 ## Mục tiêu
-Giúp người mua gửi yêu cầu mua sách hoặc tài liệu mong muốn, đồng thời giúp người bán quản lý và xác nhận giao dịch một cách rõ ràng, tránh trùng lặp đơn và đảm bảo bài đăng được cập nhật đúng trạng thái.
+Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bán xác nhận giao dịch một cách rõ ràng, tránh trùng lặp, đồng thời cập nhật trạng thái bài đăng chính xác.
 ## Mô tả các bước
-1. Người mua duyệt danh sách bài đăng và tìm thấy cuốn sách hoặc tài liệu mong muốn.
-2. Người mua nhấn nút “Đặt mua” trên bài đăng.
-3. Hệ thống tạo một Yêu cầu giao dịch (Transaction Request) mới với trạng thái ban đầu là “Chờ xác nhận”.
-4. Hệ thống gửi thông báo đến người bán về yêu cầu đặt mua này.
-5. Người bán mở ứng dụng và xem chi tiết yêu cầu giao dịch.
-6. Người bán có thể lựa chọn:
-> * Chấp nhận yêu cầu → Hệ thống cập nhật:Gửi thông tin liên hệ (email hoặc số điện thoại) của cả hai bên để họ tự sắp xếp việc gặp gỡ.
-> * Từ chối yêu cầu → Hệ thống cập nhật: Yêu cầu giao dịch sang trạng thái “Bị từ chối”.
-7. Nếu yêu cầu được chấp nhận, người mua và người bán sẽ tự liên hệ ngoài ứng dụng để thống nhất thời gian và địa điểm giao dịch thực tế (ví dụ: tại thư viện hoặc khuôn viên trường).
-8. Sau khi giao dịch hoàn tất, người bán mở ứng dụng và nhấn nút “Đã bán”.
-9. Hệ thống cập nhật: "Đã Bán".
+1. Người mua tìm thấy bài đăng phù hợp và nhấn nút “Đặt mua”.
+2. Hệ thống tạo Yêu cầu giao dịch mới với trạng thái ban đầu “Chờ xác nhận” và gửi thông báo đến người bán.
+3. Người bán mở ứng dụng và xem chi tiết yêu cầu giao dịch.
+4. Người bán lựa chọn:
+> * Chấp nhận → Hệ thống cập nhật:
+> * * Bài đăng chuyển sang trạng thái “Đang chờ giao dịch” (tạm khóa để tránh nhiều người đặt mua trùng).
 <img width="1435" height="772" alt="Screenshot 2025-10-08 at 17 42 24" src="https://github.com/user-attachments/assets/8680530f-3e34-4ab7-b3e6-a55b7e955bd5" />
+
+
