@@ -30,6 +30,19 @@ Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài li�
 ## Diagram
 <img width="614" height="541" alt="image" src="https://github.com/user-attachments/assets/24a577bc-b1a4-41e6-bbbb-85146f687997" />
 
+# User Flow – Đăng bài bán sách / tài liệu
+## Mục tiêu
+Cho phép người dùng (người bán) đăng bài bán sách hoặc tài liệu của mình lên hệ thống một cách nhanh chóng, thuận tiện và hiển thị công khai để người mua có thể dễ dàng tìm thấy.
+## Mô tả các bước
+1. Người dùng đăng nhập vào hệ thống và chọn mục “Đăng bài bán sách” trên thanh menu hoặc trang chính.
+2. Giao diện đăng bài xuất hiện, hiển thị các trường cần nhập:
+> * Ảnh bìa hoặc ảnh thật của sách (bắt buộc ít nhất 1 ảnh).
+> * Tên sách hoặc tài liệu.
+> * Giá bán.
+> * Tình trạng sách (Mới, Tốt, Đã qua sử dụng, ...).
+> * Mô tả chi tiết, Nhà xuất bản, Tác giả, Năm xuất bản (không bắt buộc).
+
+
 # User Flow – Quản lý bài đăng
 ## Mục tiêu
 Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã tạo, giúp việc chỉnh sửa, cập nhật hoặc gỡ bài trở nên chủ động và thuận tiện.
