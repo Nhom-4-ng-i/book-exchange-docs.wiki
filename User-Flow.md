@@ -90,7 +90,7 @@ Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bá
 3. Người bán mở ứng dụng và xem chi tiết yêu cầu giao dịch.
 4. Người bán lựa chọn:
 > * Chấp nhận → Hệ thống cập nhật:
-> * * Bài đăng chuyển sang trạng thái “Đang chờ giao dịch” (tạm khóa để tránh nhiều người đặt mua trùng).
-<img width="1435" height="772" alt="Screenshot 2025-10-08 at 17 42 24" src="https://github.com/user-attachments/assets/8680530f-3e34-4ab7-b3e6-a55b7e955bd5" />
+> > * * Bài đăng chuyển sang trạng thái “Đang chờ giao dịch” (tạm khóa để tránh nhiều người đặt mua trùng).
+
 
 
