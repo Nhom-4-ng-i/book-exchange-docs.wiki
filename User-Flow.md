@@ -101,5 +101,25 @@ Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bá
 
 <img width="1301" height="781" alt="Screenshot 2025-10-08 at 20 02 02" src="https://github.com/user-attachments/assets/ae224fed-1df3-46cf-84ad-eaa615e4d326" />
 
+# User Flow – Giỏ hàng
+## Mục tiêu
+Cho phép người mua dễ dàng theo dõi trạng thái các đơn hàng của mình, đồng thời có thể hủy yêu cầu giao dịch trong trường hợp đặt nhầm hoặc thay đổi quyết định trước khi người bán xác nhận.
+## Mô tả các bước
+1. Người mua đăng nhập vào hệ thống.
+2. Từ menu hoặc trang cá nhân, người mua chọn mục “Giỏ hàng / Đơn hàng của tôi”.
+3. Hệ thống hiển thị danh sách tất cả các yêu cầu giao dịch mà người mua đã tạo, bao gồm:
+> * Tên sách / tài liệu.
+> * Giá.
+> * Tên người bán.
+> *Trạng thái hiện tại (Chờ xác nhận / Đang chờ giao dịch / Đã bán / Bị từ chối).
+4. Người mua có thể xem chi tiết từng đơn hàng.
+5. Nếu đơn hàng đang ở trạng thái “Chờ xác nhận”, người mua có quyền:
+> * Nhấn “Hủy đơn” nếu đặt nhầm → Hệ thống cập nhật trạng thái đơn hàng sang “Đã hủy”.
+> * Giữ nguyên để chờ người bán xác nhận.
+6. Hệ thống cập nhật trạng thái và hiển thị thông báo:
+> * “Hủy đơn thành công” nếu người dùng chọn hủy.
+> *“Đơn hàng đang chờ người bán xác nhận” nếu giữ nguyên.
+7. Người mua có thể quay lại danh sách để tiếp tục theo dõi hoặc đặt mua sản phẩm khác.
+<img width="1286" height="788" alt="Screenshot 2025-10-08 at 20 12 56" src="https://github.com/user-attachments/assets/652d76d7-0bdd-412a-a300-aafc52b20097" />
 
 
