@@ -83,7 +83,7 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 7. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
 
 ## Diagram
-<img width="621" height="669" alt="QLBD drawio" src="https://github.com/user-attachments/assets/57b02fa6-2916-4773-9fef-51744c342238" />
+<img width="621" height="669" alt="QLBD drawio" src="https://github.com/user-attachments/assets/acb6e7e4-2296-4d64-b652-b724d886e08e" />
 
 # 5. User Flow - Giao Dịch
 ## Mục tiêu
