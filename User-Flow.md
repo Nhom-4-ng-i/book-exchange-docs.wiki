@@ -103,7 +103,8 @@ Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bá
 7. Hệ thống cập nhật bài đăng sang trạng thái “Đã bán” và ẩn khỏi kết quả tìm kiếm.
 
 ## Diagram
-<img width="80%" alt="Screenshot 2025-10-09 at 16 08 09" src="https://github.com/user-attachments/assets/05ab80a7-d110-467c-8556-dc3dfd67735b" />
+
+<img width="301" height="684" alt="Screenshot 2025-10-10 at 00 42 22" src="https://github.com/user-attachments/assets/1ef157ee-475d-407d-8043-49be9de21564" />
 
 
 # 6. User Flow – Giỏ hàng
