@@ -29,7 +29,8 @@ Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài li�
 > * Quay lại trang trước để nhập từ khóa khác.
 
 ## Diagram
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/d59f9550-b0b5-4198-b440-9ad4297f89c1" />
+<img width="419" height="672" alt="Screenshot 2025-10-09 at 17 52 27" src="https://github.com/user-attachments/assets/703a275a-a728-4701-afad-5a5b12f5b94b" />
+
 
 # 3. User Flow – Đăng bài bán sách / tài liệu
 ## Mục tiêu
