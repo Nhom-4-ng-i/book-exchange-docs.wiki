@@ -77,7 +77,7 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 7. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
 
 ## Diagram
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/aeb771bf-5642-44f9-a990-3be68428cf21" />
+<img width="1140" height="676" alt="image" src="https://github.com/user-attachments/assets/771c6e7b-8f71-466e-b530-3a2bf3fbd970" />
 
 # 5. User Flow - Giao Dịch
 ## Mục tiêu
