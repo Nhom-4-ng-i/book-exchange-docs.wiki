@@ -99,7 +99,8 @@ Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bá
 6. Khi giao dịch thực tế hoàn tất, người bán nhấn “Đã bán” trên ứng dụng.
 7. Hệ thống cập nhật bài đăng sang trạng thái “Đã bán” và ẩn khỏi kết quả tìm kiếm.
 
-<img width="80%" alt="Screenshot 2025-10-08 at 20 02 02" src="https://github.com/user-attachments/assets/ae224fed-1df3-46cf-84ad-eaa615e4d326" />
+<img width="298" height="483" alt="Screenshot 2025-10-09 at 16 08 09" src="https://github.com/user-attachments/assets/05ab80a7-d110-467c-8556-dc3dfd67735b" />
+
 
 # 6. User Flow – Giỏ hàng
 ## Mục tiêu
