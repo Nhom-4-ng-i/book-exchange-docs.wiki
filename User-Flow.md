@@ -128,6 +128,7 @@ Cho phép người mua dễ dàng theo dõi trạng thái các đơn hàng của
 7. Người mua có thể quay lại danh sách để tiếp tục theo dõi hoặc đặt mua sản phẩm khác.
 
 ## Diagram
-<img width="218" height="425" alt="Screenshot 2025-10-09 at 16 12 22" src="https://github.com/user-attachments/assets/a6f6dfa1-05f7-4878-b4e7-ab3500b28d5f" />
+
+<img width="414" height="733" alt="Screenshot 2025-10-09 at 23 36 28" src="https://github.com/user-attachments/assets/18175c86-b525-4484-9dd3-4acb8de0cf60" />
 
 
