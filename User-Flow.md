@@ -8,9 +8,10 @@ Người dùng có thể truy cập hệ thống một cách nhanh chóng mà kh
 4. Sau khi xác người dùng chấp nhận quyền truy cập:
 > * Nếu người dùng chấp nhận → Đăng nhập thành công → Hiển thị thông báo đăng nhập thành công → Chuyển đến trang chủ.
 > * Nếu người dùng không chấp nhận → Hiển thị thông báo lỗi hoặc yêu cầu thử lại.
+5. Kết thúc quy trình.
 
 ## Diagram
-<img width="384" height="641" alt="DNGG drawio" src="https://github.com/user-attachments/assets/47f9ccda-0be2-46f6-b71a-6f08cd342472" />
+<img width="50%" alt="DNGG drawio" src="https://github.com/user-attachments/assets/47f9ccda-0be2-46f6-b71a-6f08cd342472" />
 
 ## Link Diagram: https://drive.google.com/file/d/12evAgPRJ_JyCy5t_ZS22bnFh-IiLMmSL/view?usp=sharing
 
@@ -25,9 +26,10 @@ Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài li�
 5. Hệ thống hiển thị kết quả tìm kiếm:
 > * Nếu có kết quả → Hiển thị danh sách các bài đăng phù hợp → Người dùng chọn bài đăng để xem chi tiết.
 > * Nếu không có kết quả → Hiển thị thông báo “Không tìm thấy kết quả phù hợp”.
+6. Kết thúc quy trình.
 
 ## Diagram
-<img width="409" height="601" alt="TK drawio" src="https://github.com/user-attachments/assets/a1f61ea9-3829-4db0-ab06-77ed3ab15221" />
+<img width="50%" alt="TK drawio" src="https://github.com/user-attachments/assets/a1f61ea9-3829-4db0-ab06-77ed3ab15221" />
 
 ## Link Diagram: https://drive.google.com/file/d/1LPjt0N82TC7J7Vb0lolqlVayW4Z4NdOM/view?usp=sharing
 
@@ -35,35 +37,23 @@ Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài li�
 ## Mục tiêu
 Cho phép người dùng (người bán) đăng bài bán sách hoặc tài liệu của mình lên hệ thống một cách nhanh chóng, thuận tiện và hiển thị công khai để người mua có thể dễ dàng tìm thấy.
 ## Mô tả các bước
-1. Người dùng đăng nhập vào hệ thống và chọn mục “Đăng bài bán sách” trên thanh menu hoặc trang chính.
-2. Giao diện đăng bài xuất hiện, hiển thị các trường cần nhập:
-> * Ảnh bìa hoặc ảnh thật của sách (bắt buộc ít nhất 1 ảnh).
-> * Tên sách hoặc tài liệu.
-> * Giá bán.
-> * Tình trạng sách (Mới, Tốt, Đã qua sử dụng, ...).
-> * Mô tả chi tiết, Nhà xuất bản, Tác giả, Năm xuất bản (không bắt buộc).
-3. Người dùng nhập đầy đủ thông tin cần thiết.
-4. Hệ thống kiểm tra tính hợp lệ của các trường thông tin.
-5. Sau khi kiểm tra hợp lệ:
-> * Nếu thiếu thông tin → Hệ thống hiển thị thông báo lỗi và yêu cầu người dùng bổ sung.
-> * Nếu hợp lệ → Cho phép người dùng xem trước bài đăng.
-6. Người dùng nhấn nút “Đăng bài” để xác nhận.
-7. Hệ thống thực hiện:
-> * Tải (upload) ảnh lên máy chủ.
-> * Gửi dữ liệu bài đăng (JSON) đến API /v1/posts.
-> * Lưu bài đăng vào cơ sở dữ liệu với trạng thái ban đầu là Active hoặc Pending (nếu cần kiểm duyệt).
-8. Sau khi đăng thành công:
-> * Hiển thị thông báo “Đăng bài thành công”.
-> * Bài đăng xuất hiện trong danh sách công khai cho mọi người dùng khác.
-9. Nếu mất kết nối mạng trong quá trình đăng:
-> * Hệ thống tự động lưu bài đăng ở trạng thái Nháp (Draft).
-> * Khi có mạng trở lại, hệ thống sẽ tự động gửi lại hoặc cho phép người dùng đăng thủ công.
-10. Người dùng có thể truy cập mục “Quản lý bài đăng” để xem, chỉnh sửa hoặc xóa bài đăng bất kỳ lúc nào.
+1. Người dùng nhấn nút "Đăng bài" trên ứng dụng.
+2. Ứng dụng kiểm tra xem người dùng đã đăng nhập hay chưa.
+> * Nếu chưa đăng nhập → Chuyển đến trang đăng nhập, người dùng nhập thông tin đăng nhập → Sau khi đăng nhập thành công, chuyển về trang Home → Người dùng nhấn lại nút “Đăng bài”.
+> * Nếu đã đăng nhập → Chuyển đến form điền thông tin bài đăng.
+3. Người dùng điền các thông tin cần thiết trong form bài đăng.
+4. Người dùng nhấn núy "Đăng bài".
+> * Nếu chưa hoàn tất điền thông tin → Hiển thị lỗi hoặc yêu cầu điền đầy đủ → Quay lại form.
+> * Nếu hợp lệ → hiển thị phần xem trước bài đăng.
+5. Người dùng bấm "Tiếp tục" để xác nhận đăng.
+6. ứng dụng hiển thị thông báo "Đăng bài thành công".
+7. Kết thúc quy trình.
 
 ## Diagram
 
-<img width="209" height="420" alt="Screenshot 2025-10-10 at 00 43 48" src="https://github.com/user-attachments/assets/4e59fca9-11b6-48d1-967b-b9a80f210c7e" />
+<img width="50%" alt="Screenshot 2025-10-10 at 00 43 48" src="https://scontent.fsgn5-5.fna.fbcdn.net/v/t1.15752-9/553754424_1933415237558396_4067990400441829361_n.png?_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHRTl_wio2V0X-x2vzyLXKmJ8d1OLj5zyMnx3U4uPnPIwQWfC47Wh7eSKGsFf-x4De2ecfoYFmGg7sCNVh6ZfVQ&_nc_ohc=TH5Oa6vndCQQ7kNvwFW7X6v&_nc_oc=Adk7F2vltoVGYTYRr24zPY_G-HROEKMj_RBepu15h-kDy5EtgdvX24FzZxdYqL0gPO8&_nc_zt=23&_nc_ht=scontent.fsgn5-5.fna&oh=03_Q7cD3gHC_zRMaQfrJZ-yHzLCoA543WntVYo0WXIWWOVsoBdTHg&oe=690F5F59" />
 
+## Link Diagram: https://drive.google.com/file/d/1hcKdUgXWD_k8ivByV3XsfVPcRf0nmP2x/view?usp=sharing
 
 # 4. User Flow – Quản lý bài đăng
 ## Mục tiêu
@@ -79,9 +69,10 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 > * Xóa bài đăng → Người dùng xác nhận xóa.
 5. Hiển thị thông báo thành công (hoặc lỗi nếu có vấn đề).
 6. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
+7. Kết thúc quy trình.
 
 ## Diagram
-<img width="617" height="689" alt="QLBD drawio" src="https://github.com/user-attachments/assets/be8e82d9-3c16-42cc-b623-db94982cd54e" />
+<img width="50%" alt="QLBD drawio" src="https://github.com/user-attachments/assets/be8e82d9-3c16-42cc-b623-db94982cd54e" />
 
 ## Link Diagram: https://drive.google.com/file/d/10YGyz9WZhYh_w8HVVx9cgIsw2p763w3B/view?usp=sharing
 
@@ -89,48 +80,43 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 ## Mục tiêu
 Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bán xác nhận giao dịch một cách rõ ràng, tránh trùng lặp, đồng thời cập nhật trạng thái bài đăng chính xác.
 ## Mô tả các bước
-1. Người mua tìm thấy bài đăng phù hợp và nhấn nút “Đặt mua”.
-2. Hệ thống tạo Yêu cầu giao dịch mới với trạng thái ban đầu “Chờ xác nhận” và gửi thông báo đến người bán.
-3. Người bán mở ứng dụng và xem chi tiết yêu cầu giao dịch.
-4. Người bán lựa chọn:
-> * Chấp nhận → Hệ thống cập nhật:
->> * Bài đăng chuyển sang trạng thái “Đang chờ giao dịch” (tạm khóa để tránh nhiều người đặt mua trùng).
->> * Hiện thông tin liên hệ (email/số điện thoại) của cả hai bên để tự sắp xếp gặp trực tiếp.
-> * Từ chối → Hệ thống cập nhật:
->> * Yêu cầu giao dịch sang trạng thái “Bị từ chối”.
->> * Bài đăng giữ nguyên trạng thái ban đầu (tiếp tục hiển thị công khai).
-5. Sau khi bên bán chấp nhận, người mua và người bán liên hệ trực tiếp ngoài ứng dụng để thỏa thuận thời gian/địa điểm giao dịch.
-6. Khi giao dịch thực tế hoàn tất, người bán nhấn “Đã bán” trên ứng dụng.
-7. Hệ thống cập nhật bài đăng sang trạng thái “Đã bán” và ẩn khỏi kết quả tìm kiếm.
+1. Người mua tìm thấy bài đăng phù hợp.  
+2. Người mua nhấn nút “Đặt mua”.  
+3. Ứng dụng hiển thị thông báo “Yêu cầu giao dịch đang chờ xác nhận”.  
+4. Người bán mở ứng dụng và xem yêu cầu giao dịch.  
+5. Hệ thống hiển thị lựa chọn “Người mua chấp nhận?”  
+> * Nếu Người mua chấp nhận →  
+>   - Bài đăng chuyển sang trạng thái “Đang chờ giao dịch (Tạm khóa)”.  
+>   - Cả hai bên nhận được thông tin liên hệ (email/số điện thoại).  
+>   - Người mua và người bán liên hệ bên ngoài ứng dụng để hẹn gặp.  
+>   - Sau khi giao dịch thành công, người bán nhấn “Đã bán” để kết thúc bài đăng.  
+> * Nếu Người mua không chấp nhận →  
+>   - Yêu cầu giao dịch bị từ chối, bài đăng vẫn hiển thị công khai.  
+>   - Người mua nhận thông báo từ chối và có thể tìm bài đăng khác.  
+6. Kết thúc quy trình.
 
 ## Diagram
 
-<img width="301" height="684" alt="Screenshot 2025-10-10 at 00 42 22" src="https://github.com/user-attachments/assets/1ef157ee-475d-407d-8043-49be9de21564" />
+<img width="50%" alt="Screenshot 2025-10-10 at 00 42 22" src="https://scontent.fsgn5-5.fna.fbcdn.net/v/t1.15752-9/553447296_1325662369053767_2544911713991122445_n.png?_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeH2zk22A98TBYolX1Mj1Q9pe7_9zY2mjxZ7v_3NjaaPFu098P9EJliGcv9y0ckDQRIGbUBF1cvUwqUXMoLbLBUV&_nc_ohc=pHoTN6BtemUQ7kNvwGfZmBW&_nc_oc=AdmRrWYfl3IN_VrgyUtwOtukE_KtkFZY06KuzkiRA8hKnB2o4trTdgbQVFcHt-Tl724&_nc_zt=23&_nc_ht=scontent.fsgn5-5.fna&oh=03_Q7cD3gFLqRLN6TXP7ERGuMPfpKTi08FGexKIWJtwmMJ9YMXkNA&oe=690F8172" />
 
+## Link Diagram: https://drive.google.com/file/d/1hcKdUgXWD_k8ivByV3XsfVPcRf0nmP2x/view?usp=sharing
 
 # 6. User Flow – Giỏ hàng
 ## Mục tiêu
 Cho phép người mua dễ dàng theo dõi trạng thái các đơn hàng của mình, đồng thời có thể hủy yêu cầu giao dịch trong trường hợp đặt nhầm hoặc thay đổi quyết định trước khi người bán xác nhận.
 ## Mô tả các bước
-1. Người mua đăng nhập vào hệ thống.
-2. Từ menu hoặc trang cá nhân, người mua chọn mục “Giỏ hàng / Đơn hàng của tôi”.
-3. Hệ thống hiển thị danh sách tất cả các yêu cầu giao dịch mà người mua đã tạo, bao gồm:
-> * Tên sách / tài liệu.
-> * Giá.
-> * Tên người bán.
-> *Trạng thái hiện tại (Chờ xác nhận / Đang chờ giao dịch / Đã bán / Bị từ chối).
-4. Người mua có thể xem chi tiết từng đơn hàng.
-5. Nếu đơn hàng đang ở trạng thái “Chờ xác nhận”, người mua có quyền:
-> * Nhấn “Hủy đơn” nếu đặt nhầm → Hệ thống cập nhật trạng thái đơn hàng sang “Đã hủy”.
-> * Giữ nguyên để chờ người bán xác nhận.
-6. Hệ thống cập nhật trạng thái và hiển thị thông báo:
-> * “Hủy đơn thành công” nếu người dùng chọn hủy.
-> *“Đơn hàng đang chờ người bán xác nhận” nếu giữ nguyên.
-7. Người mua có thể quay lại danh sách để tiếp tục theo dõi hoặc đặt mua sản phẩm khác.
+1. Người dùng chọn mục “Giỏ hàng” trên ứng dụng.  
+2. Ứng dụng kiểm tra xem có danh sách yêu cầu giao dịch hay không.  
+> * Nếu không có → Hiển thị thông báo “Không có danh sách yêu cầu”.  
+> * Nếu có → Hiển thị danh sách yêu cầu giao dịch.  
+3. Người dùng chọn xem chi tiết đơn hàng hoặc xóa đơn hàng.  
+> * Nếu chọn xem chi tiết đơn hàng → Ứng dụng hiển thị thông tin chi tiết đơn hàng.  
+> * Nếu chọn xóa đơn hàng → Người dùng nhấn nút “Xóa đơn hàng”, sau đó hiển thị thông báo “Xóa thành công”.  
+4. Kết thúc quy trình.
 
 ## Diagram
 
-<img width="473" height="620" alt="Screenshot 2025-10-10 at 00 45 41" src="https://github.com/user-attachments/assets/8e6a9b58-d6d6-4cca-ab64-3606979d4ecc" />
+<img width="50%" alt="Screenshot 2025-10-10 at 00 45 41" src="https://scontent.fsgn5-5.fna.fbcdn.net/v/t1.15752-9/554817717_829934882944194_3899796145262631785_n.png?_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeH1UJvz0_16wU4CXYXdzUpF0Du28pLMWxfQO7byksxbF_pl5_UxwhfAK8ZSnc3-vcFMgzDfeKd8z4NMQPIdDJdL&_nc_ohc=3QWhFIF51usQ7kNvwE4-f22&_nc_oc=AdmpWiKNQLN2qbqD5byFhasqKb9Q8_zJnSvenys1wuXQ3l8o3j4rlnfMxtd4NUm0kwU&_nc_zt=23&_nc_ht=scontent.fsgn5-5.fna&oh=03_Q7cD3gEntxMFMgNLOzx2Mh9In_aDYMQq_AcUHwxqQPxlXSIO4A&oe=690F7E61" />
 
-
+## Link Diagram: https://drive.google.com/file/d/1hcKdUgXWD_k8ivByV3XsfVPcRf0nmP2x/view?usp=sharing
 
