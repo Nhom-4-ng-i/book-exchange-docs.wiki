@@ -10,7 +10,7 @@ Người dùng có thể truy cập hệ thống một cách nhanh chóng mà kh
 > * Nếu là người dùng cũ → Hệ thống tải thông tin và đăng nhập vào hệ thống.
 5. Người dùng được chuyển đến trang chủ hoặc dashboard cá nhân.
 ## Diagram
-<img width="501" height="461" alt="image" src="https://github.com/user-attachments/assets/dc852462-ca48-4ec8-b0da-196da6043c0b" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/dc852462-ca48-4ec8-b0da-196da6043c0b" />
 
 # 2. User Flow - Tìm kiếm theo tên
 ## Mục tiêu
@@ -28,7 +28,7 @@ Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài li�
 > * Quay lại trang trước để nhập từ khóa khác.
 
 ## Diagram
-<img width="614" height="421" alt="image" src="https://github.com/user-attachments/assets/d59f9550-b0b5-4198-b440-9ad4297f89c1" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/d59f9550-b0b5-4198-b440-9ad4297f89c1" />
 
 # 3. User Flow – Đăng bài bán sách / tài liệu
 ## Mục tiêu
@@ -77,7 +77,7 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 7. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
 
 ## Diagram
-<img width="1140" height="676" alt="image" src="https://github.com/user-attachments/assets/771c6e7b-8f71-466e-b530-3a2bf3fbd970" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/771c6e7b-8f71-466e-b530-3a2bf3fbd970" />
 
 # 5. User Flow - Giao Dịch
 ## Mục tiêu
