@@ -58,7 +58,9 @@ Cho phép người dùng (người bán) đăng bài bán sách hoặc tài li�
 > * Hệ thống tự động lưu bài đăng ở trạng thái Nháp (Draft).
 > * Khi có mạng trở lại, hệ thống sẽ tự động gửi lại hoặc cho phép người dùng đăng thủ công.
 10. Người dùng có thể truy cập mục “Quản lý bài đăng” để xem, chỉnh sửa hoặc xóa bài đăng bất kỳ lúc nào.
-<img width="100%" alt="Screenshot 2025-10-08 at 19 36 50" src="https://github.com/user-attachments/assets/6f3e6461-250c-40d9-8761-09f5a5e6027d" />
+
+<img width="1307" height="304" alt="Screenshot 2025-10-09 at 16 00 14" src="https://github.com/user-attachments/assets/81dd855b-33e1-456d-a9be-522d70e608dc" />
+
 
 # 4. User Flow – Quản lý bài đăng
 ## Mục tiêu
