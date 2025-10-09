@@ -33,8 +33,7 @@ Người dùng có thể:
 ---
 
 # Impact–Effort Matrix
-
-<img width="330" height="279" alt="ImportEffortMatrix" src="https://github.com/user-attachments/assets/87fed0b2-ad73-4309-8c12-0f043b3b0a15" />
+<img width="330" height="279" alt="ImportEffortMatrix" src="https://github.com/user-attachments/assets/6ad8304e-d2fb-4c31-a40a-63b1a33f7094" />
 
 Việc lựa chọn các tính năng trên cho bản phát hành MVP dựa trên mục tiêu: Tạo ra phiên bản sản phẩm khả dụng tối thiểu, cho phép người dùng trải nghiệm luồng giá trị chính: Đăng nhập, Đăng bài, Quản lý, Tìm kiếm, Giao dịch, Giỏ hàng.
 
