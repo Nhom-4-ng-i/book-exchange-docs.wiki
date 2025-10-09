@@ -130,6 +130,7 @@ Cho phép người mua dễ dàng theo dõi trạng thái các đơn hàng của
 
 ## Diagram
 
-<img width="80%" alt="Screenshot 2025-10-09 at 23 36 28" src="https://github.com/user-attachments/assets/18175c86-b525-4484-9dd3-4acb8de0cf60" />
+<img width="473" height="620" alt="Screenshot 2025-10-10 at 00 45 41" src="https://github.com/user-attachments/assets/8e6a9b58-d6d6-4cca-ab64-3606979d4ecc" />
+
 
 
