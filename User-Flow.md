@@ -9,6 +9,7 @@ Người dùng có thể truy cập hệ thống một cách nhanh chóng mà kh
 > * Nếu là người dùng mới → Hệ thống tự động tạo tài khoản mới.
 > * Nếu là người dùng cũ → Hệ thống tải thông tin và đăng nhập vào hệ thống.
 5. Người dùng được chuyển đến trang chủ hoặc dashboard cá nhân.
+
 ## Diagram
 <img width="397" height="710" alt="Screenshot 2025-10-09 at 17 43 39" src="https://github.com/user-attachments/assets/fe1f51bd-290c-4e63-9979-d850a6684d64" />
 
@@ -61,6 +62,7 @@ Cho phép người dùng (người bán) đăng bài bán sách hoặc tài li�
 > * Khi có mạng trở lại, hệ thống sẽ tự động gửi lại hoặc cho phép người dùng đăng thủ công.
 10. Người dùng có thể truy cập mục “Quản lý bài đăng” để xem, chỉnh sửa hoặc xóa bài đăng bất kỳ lúc nào.
 
+## Diagram
 <img width="1307" height="304" alt="Screenshot 2025-10-09 at 16 00 14" src="https://github.com/user-attachments/assets/81dd855b-33e1-456d-a9be-522d70e608dc" />
 
 
@@ -81,7 +83,7 @@ Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã t�
 7. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
 
 ## Diagram
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/771c6e7b-8f71-466e-b530-3a2bf3fbd970" />
+<img width="621" height="669" alt="QLBD drawio" src="https://github.com/user-attachments/assets/57b02fa6-2916-4773-9fef-51744c342238" />
 
 # 5. User Flow - Giao Dịch
 ## Mục tiêu
@@ -101,6 +103,7 @@ Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bá
 6. Khi giao dịch thực tế hoàn tất, người bán nhấn “Đã bán” trên ứng dụng.
 7. Hệ thống cập nhật bài đăng sang trạng thái “Đã bán” và ẩn khỏi kết quả tìm kiếm.
 
+## Diagram
 <img width="298" height="483" alt="Screenshot 2025-10-09 at 16 08 09" src="https://github.com/user-attachments/assets/05ab80a7-d110-467c-8556-dc3dfd67735b" />
 
 
@@ -123,6 +126,8 @@ Cho phép người mua dễ dàng theo dõi trạng thái các đơn hàng của
 > * “Hủy đơn thành công” nếu người dùng chọn hủy.
 > *“Đơn hàng đang chờ người bán xác nhận” nếu giữ nguyên.
 7. Người mua có thể quay lại danh sách để tiếp tục theo dõi hoặc đặt mua sản phẩm khác.
+
+## Diagram
 <img width="218" height="425" alt="Screenshot 2025-10-09 at 16 12 22" src="https://github.com/user-attachments/assets/a6f6dfa1-05f7-4878-b4e7-ab3500b28d5f" />
 
 
