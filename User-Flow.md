@@ -10,7 +10,7 @@ Người dùng có thể truy cập hệ thống một cách nhanh chóng mà kh
 > * Nếu là người dùng cũ → Hệ thống tải thông tin và đăng nhập vào hệ thống.
 5. Người dùng được chuyển đến trang chủ hoặc dashboard cá nhân.
 ## Diagram
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/31a69301-887d-4a1d-8c0e-c1505148d642" />
+<img width="501" height="461" alt="image" src="https://github.com/user-attachments/assets/dc852462-ca48-4ec8-b0da-196da6043c0b" />
 
 # 2. User Flow - Tìm kiếm theo tên
 ## Mục tiêu
@@ -28,7 +28,7 @@ Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài li�
 > * Quay lại trang trước để nhập từ khóa khác.
 
 ## Diagram
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/24a577bc-b1a4-41e6-bbbb-85146f687997" />
+<img width="614" height="421" alt="image" src="https://github.com/user-attachments/assets/d59f9550-b0b5-4198-b440-9ad4297f89c1" />
 
 # 3. User Flow – Đăng bài bán sách / tài liệu
 ## Mục tiêu
