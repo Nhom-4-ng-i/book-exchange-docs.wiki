@@ -69,7 +69,7 @@ Việc lựa chọn các tính năng trên cho bản phát hành MVP dựa trên
 
 ---
 
-| **Tính năng** | **Mức độ ảnh hưởng (Impact)** | **Nỗ lực thực hiện (Effort)** | **Mức ưu tiên** | **Giải thích / Nhận xét** |
+| **Tính năng** | **Impact** | **Effort** | **Mức ưu tiên** | **Giải thích** |
 |:--|:--:|:--:|:--:|:--|
 | **Đăng nhập bằng Gmail** | Cao | Thấp | 1 | Giúp người dùng truy cập nhanh, giảm rào cản đăng ký. Là bước nền để định danh và xác thực tài khoản. |
 | **Tìm kiếm theo tên** | Cao | Trung bình | 1 | Là tính năng cốt lõi giúp người mua tìm thấy sản phẩm mong muốn. Trực tiếp tạo ra giá trị cho người dùng. |
