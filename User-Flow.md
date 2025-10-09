@@ -61,7 +61,8 @@ Cho phép người dùng (người bán) đăng bài bán sách hoặc tài li�
 10. Người dùng có thể truy cập mục “Quản lý bài đăng” để xem, chỉnh sửa hoặc xóa bài đăng bất kỳ lúc nào.
 
 ## Diagram
-<img width="80%" alt="Screenshot 2025-10-09 at 16 00 14" src="https://github.com/user-attachments/assets/81dd855b-33e1-456d-a9be-522d70e608dc" />
+
+<img width="209" height="420" alt="Screenshot 2025-10-10 at 00 43 48" src="https://github.com/user-attachments/assets/4e59fca9-11b6-48d1-967b-b9a80f210c7e" />
 
 
 # 4. User Flow – Quản lý bài đăng
