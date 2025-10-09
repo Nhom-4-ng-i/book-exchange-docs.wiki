@@ -121,6 +121,6 @@ Cho phép người mua dễ dàng theo dõi trạng thái các đơn hàng của
 > * “Hủy đơn thành công” nếu người dùng chọn hủy.
 > *“Đơn hàng đang chờ người bán xác nhận” nếu giữ nguyên.
 7. Người mua có thể quay lại danh sách để tiếp tục theo dõi hoặc đặt mua sản phẩm khác.
-<img width="80%" alt="Screenshot 2025-10-08 at 20 12 56" src="https://github.com/user-attachments/assets/652d76d7-0bdd-412a-a300-aafc52b20097" />
+<img width="218" height="425" alt="Screenshot 2025-10-09 at 16 12 22" src="https://github.com/user-attachments/assets/a6f6dfa1-05f7-4878-b4e7-ab3500b28d5f" />
 
 
