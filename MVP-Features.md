@@ -75,5 +75,5 @@ Việc lựa chọn các tính năng trên cho bản phát hành MVP dựa trên
 | **Tìm kiếm theo tên** | Cao | Trung bình | 1 | Là tính năng cốt lõi giúp người mua tìm thấy sản phẩm mong muốn. Trực tiếp tạo ra giá trị cho người dùng. |
 | **Đăng bài** | Cao | Trung bình | 1 | Là nguồn dữ liệu đầu vào cho hệ thống. Nếu không có bài đăng, nền tảng không thể vận hành. |
 | **Giao dịch** | Rất cao | Cao | 1 | Là tính năng chính tạo nên giá trị của ứng dụng. Giúp kết nối người mua – người bán, hiện thực hóa quy trình trao đổi. Cần hoàn thiện đầu tiên. |
-| **Giỏ hàng** | Trung bình | Cao | 2 | Tăng trải nghiệm người mua, cho phép theo dõi và hủy đơn. |
+| **Giỏ hàng** | Trung bình | Trung bình| 2 | Tăng trải nghiệm người mua, cho phép theo dõi và hủy đơn. |
 | **Quản lý bài đăng** | Trung bình | Trung bình | 2 | Giúp người bán chỉnh sửa, cập nhật hoặc gỡ bài khi cần. Tăng khả năng kiểm soát nội dung của người dùng. |
