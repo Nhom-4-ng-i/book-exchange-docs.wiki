@@ -10,7 +10,8 @@ Người dùng có thể truy cập hệ thống một cách nhanh chóng mà kh
 > * Nếu là người dùng cũ → Hệ thống tải thông tin và đăng nhập vào hệ thống.
 5. Người dùng được chuyển đến trang chủ hoặc dashboard cá nhân.
 ## Diagram
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/dc852462-ca48-4ec8-b0da-196da6043c0b" />
+<img width="397" height="710" alt="Screenshot 2025-10-09 at 17 43 39" src="https://github.com/user-attachments/assets/fe1f51bd-290c-4e63-9979-d850a6684d64" />
+
 
 # 2. User Flow - Tìm kiếm theo tên
 ## Mục tiêu
