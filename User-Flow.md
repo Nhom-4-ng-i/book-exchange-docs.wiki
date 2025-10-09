@@ -2,36 +2,34 @@
 ## Mục tiêu
 Người dùng có thể truy cập hệ thống một cách nhanh chóng mà không cần đăng ký thủ công.
 ## Mô tả các bước
-1. Người dùng mở trang web và chọn Đăng nhập bằng Gmail.
-2. Hệ thống chuyển hướng đến trang xác thực của Google.
-3. Người dùng chấp nhận quyền truy cập (email, tên, avatar, …).
-4. Sau khi xác thực thành công:
-> * Nếu là người dùng mới → Hệ thống tự động tạo tài khoản mới.
-> * Nếu là người dùng cũ → Hệ thống tải thông tin và đăng nhập vào hệ thống.
-5. Người dùng được chuyển đến trang chủ hoặc dashboard cá nhân.
+1. Người dùng mở ứng dụng.
+2. Người dùng chọn "Đăng nhập bằng Gmail".
+3. Chuyển hướng đến trang đăng nhập Google.
+4. Sau khi xác người dùng chấp nhận quyền truy cập:
+> * Nếu người dùng chấp nhận → Đăng nhập thành công → Hiển thị thông báo đăng nhập thành công → Chuyển đến trang chủ.
+> * Nếu người dùng không chấp nhận → Hiển thị thông báo lỗi hoặc yêu cầu thử lại.
 
 ## Diagram
-<img width="80%" alt="Screenshot 2025-10-09 at 17 43 39" src="https://github.com/user-attachments/assets/fe1f51bd-290c-4e63-9979-d850a6684d64" />
+<img width="384" height="641" alt="DNGG drawio" src="https://github.com/user-attachments/assets/47f9ccda-0be2-46f6-b71a-6f08cd342472" />
 
+## Link Diagram: https://drive.google.com/file/d/12evAgPRJ_JyCy5t_ZS22bnFh-IiLMmSL/view?usp=sharing
 
 # 2. User Flow - Tìm kiếm theo tên
 ## Mục tiêu
 Giúp người dùng (người mua) dễ dàng tìm thấy sách hoặc tài liệu mong muốn bằng cách nhập từ khóa tên sách, đảm bảo quá trình tra cứu nhanh và chính xác.
 ## Mô tả các bước
-1. Người dùng mở trang chủ hoặc trang danh sách sách.
+1. Người dùng mở trang chủ hoặc trang danh sách sách / tài liệu.
 2. Người dùng nhìn thấy thanh tìm kiếm ở đầu trang.
 3. Người dùng nhập tên sách / tài liệu vào ô tìm kiếm.
-4. Hệ thống xử lý và truy vấn cơ sở dữ liệu để tìm các bài đăng có tên tương ứng.
+4. Người dùng nhấn nút tìm kiếm.
 5. Hệ thống hiển thị kết quả tìm kiếm:
-> * Nếu có kết quả → Hiển thị danh sách các bài đăng phù hợp (tên, ảnh, giá, người bán, trạng thái).
-> * Nếu không có kết quả → Hiển thị thông báo “Không tìm thấy sách phù hợp”.
-6. Người dùng có thể:
-> * Nhấn vào chi tiết sách để xem thêm thông tin hoặc đặt mua.
-> * Quay lại trang trước để nhập từ khóa khác.
+> * Nếu có kết quả → Hiển thị danh sách các bài đăng phù hợp → Người dùng chọn bài đăng để xem chi tiết.
+> * Nếu không có kết quả → Hiển thị thông báo “Không tìm thấy kết quả phù hợp”.
 
 ## Diagram
-<img width="80%" alt="Screenshot 2025-10-09 at 17 52 27" src="https://github.com/user-attachments/assets/703a275a-a728-4701-afad-5a5b12f5b94b" />
+<img width="409" height="601" alt="TK drawio" src="https://github.com/user-attachments/assets/a1f61ea9-3829-4db0-ab06-77ed3ab15221" />
 
+## Link Diagram: https://drive.google.com/file/d/1LPjt0N82TC7J7Vb0lolqlVayW4Z4NdOM/view?usp=sharing
 
 # 3. User Flow – Đăng bài bán sách / tài liệu
 ## Mục tiêu
@@ -71,19 +69,20 @@ Cho phép người dùng (người bán) đăng bài bán sách hoặc tài li�
 Cho phép người bán quản lý toàn bộ các bài đăng mà họ đã tạo, giúp việc chỉnh sửa, cập nhật hoặc gỡ bài trở nên chủ động và thuận tiện.
 
 ## Mô tả các bước
-1. Người dùng đăng nhập vào hệ thống.
-2. Từ Dashboard / Trang cá nhân, người dùng chọn mục “Quản lý bài đăng”.
-3. Hệ thống hiển thị danh sách các bài đăng của người dùng (tên sách, giá, trạng thái, ngày tạo).
+1. Người dùng đăng nhập vào ứng dụng.
+2. Người dùng chọn mục “Quản lý bài đăng”.
+3. Hệ thống hiển thị danh sách các bài đăng của người dùng.
 4. Người dùng có thể thực hiện các hành động:
-> * Chỉnh sửa thông tin bài đăng (giá, mô tả, hình ảnh, trạng thái).
-> * Xóa bài đăng khi không còn bán.
-> * Cập nhật trạng thái bài đăng (ví dụ: “Đang bán” → “Đang chờ giao dịch” → “Đã bán”).
-5. Hệ thống lưu thay đổi vào cơ sở dữ liệu và cập nhật giao diện.
-6. Hiển thị thông báo thành công (hoặc lỗi nếu có vấn đề).
-7. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
+> * Xem bài đăng → Hiển thị danh sách bài đăng.
+> * Chỉnh sửa thông tin bài đăng → Cập nhật thông tin bài đăng → Người dùng Xác nhận lưu thay đổi.
+> * Xóa bài đăng → Người dùng xác nhận xóa.
+5. Hiển thị thông báo thành công (hoặc lỗi nếu có vấn đề).
+6. Người dùng có thể quay lại danh sách và tiếp tục thao tác với bài khác.
 
 ## Diagram
-<img width="80%" alt="QLBD drawio" src="https://github.com/user-attachments/assets/acb6e7e4-2296-4d64-b652-b724d886e08e" />
+<img width="617" height="689" alt="QLBD drawio" src="https://github.com/user-attachments/assets/be8e82d9-3c16-42cc-b623-db94982cd54e" />
+
+## Link Diagram: https://drive.google.com/file/d/10YGyz9WZhYh_w8HVVx9cgIsw2p763w3B/view?usp=sharing
 
 # 5. User Flow - Giao Dịch
 ## Mục tiêu
