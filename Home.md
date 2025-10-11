@@ -21,7 +21,7 @@ Nhiều sinh viên sau khi học xong môn học không còn dùng đến sách/
 **What:** Thách thức chính 
 * Tạo ra thiết kế dễ sử dụng, đơn giản và có tính trải nghiệm người dùng cao trên điện thoại. 
 * Đồng thời hạn chế spam. 
-* Tìm kiếm và lọc hiệu quả theo ngành, môn, trạng thái sách/tài liệu. 
+* Tìm kiếm và lọc hiệu quả theo môn, trạng thái sách/tài liệu. 
 * Hỗ trợ giao dịch offline (gặp trao tận tay).  
 
 **How:** 
