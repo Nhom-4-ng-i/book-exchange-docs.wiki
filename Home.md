@@ -26,7 +26,7 @@ Nhiều sinh viên sau khi học xong môn học không còn dùng đến sách/
 
 **How:** 
 * Xây dựng app mobile (Android và IOS).
-* Form chuẩn để đăng sách/tài liệu: tên sách/tài liệu, tác giả, môn học, mã môn, trạng thái (mới/chưa đọc/khá/rách), giá, hình ảnh, vị trí (khuôn viên trường), phương thức trao đổi (gặp trực tiếp), liên hệ (số điện thoại / messenger). 
+* Form chuẩn để đăng sách/tài liệu: tên sách/tài liệu, tác giả, môn học, trạng thái (mới/chưa đọc/khá/rách), giá, hình ảnh, vị trí (khuôn viên trường), phương thức trao đổi (gặp trực tiếp), liên hệ (số điện thoại / messenger). 
 * Nơi sinh viên đăng sách/tài liệu muốn pass, tìm kiếm sách/tài liệu cần mua, và liên hệ trực tiếp. 
 * Cơ chế kiểm duyệt nhẹ (report, flag, blocking) và verification sinh viên (chỉ dùng email trường / mã sinh viên). 
 * Gửi thông báo khi có sách/tài liệu theo yêu cầu.  
