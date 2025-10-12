@@ -1,4 +1,4 @@
-## 📅 Lộ trình phát triển (Roadmap)
+# 📅 Lộ trình phát triển (Roadmap)
 
 > **Mục tiêu:** Ra mắt nhanh một **MVP** có thể vận hành, sau đó mở rộng và tối ưu theo nhu cầu thực tế của sinh viên — ưu tiên: tiện dụng, đáng tin cậy, giảm rào cản giao dịch trực tiếp.
 
