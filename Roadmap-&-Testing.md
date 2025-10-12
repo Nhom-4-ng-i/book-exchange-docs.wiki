@@ -3,7 +3,7 @@
 > **Mục tiêu:** Ra mắt nhanh một **MVP** có thể vận hành, sau đó mở rộng và tối ưu theo nhu cầu thực tế của sinh viên — ưu tiên: tiện dụng, đáng tin cậy, giảm rào cản giao dịch trực tiếp.
 
 **Trình tự các giai đoạn:**  
-🧩 **G0 — Product Design & Validation** → 🟢 **G1 — MVP** → 🟡 **G2 — Mở rộng (Tăng giá trị)** → 🟣 **G3 — Beta** → ⭐ **G4 — Mở rộng & Tối ưu** → 🎓 **G5 — Final Presentation**
+🧩 **G0 — Product Design & Validation** → 🟢 **G1 — MVP** → 🟡 **G2 — Extend** → 🟣 **G3 — Beta** → 🎓 **G4 — Final Presentation**
 
 ### 🧩 G0 — Product Design & Validation
 **Mục tiêu:** Hoàn thiện concept, khảo sát và tài liệu để chuyển G1.  
@@ -41,15 +41,7 @@
 
 ---
 
-### ⭐ G4 — Mở rộng & Tối ưu
-**Mục tiêu:** Chuẩn bị để scale và hoàn thiện tính năng nâng cao.  
-- Tự động nhận dạng thông tin bìa (OCR/AI).  
-- Backup đám mây & chia sẻ theo nhóm học tập.  
-- Lên kế hoạch mở rộng ra nhiều trường/TP.
-
----
-
-### 🎓 G5 — Final Presentation
+### 🎓 G4 — Final Presentation
 **Mục tiêu:** Hoàn thiện sản phẩm & trình bày kết quả.  
 - Tổng hợp dữ liệu thử nghiệm, metrics, feedback.  
 - Chuẩn bị báo cáo, slide, video demo và case-study.  
