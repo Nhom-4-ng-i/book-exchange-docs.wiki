@@ -3,7 +3,7 @@
 > **Mục tiêu:** Ra mắt nhanh một **MVP** có thể vận hành, sau đó mở rộng và tối ưu theo nhu cầu thực tế của sinh viên — ưu tiên: tiện dụng, đáng tin cậy, giảm rào cản giao dịch trực tiếp.
 
 **Trình tự các giai đoạn:**  
-🧩 **G0 — Product Design & Validation** → 🟢 **G1 — MVP** → 🟡 **G2 — Extend** → 🟣 **G3 — Beta** → 🎓 **G4 — Final Presentation**
+🧩 **G0 — Product Design & Validation** → 🟢 **G1 — MVP** → 🟡 **G2 — Beta** → 🟣 **G3 — Extend** → 🎓 **G4 — Final Presentation**
 
 ### 🧩 G0 — Product Design & Validation
 **Mục tiêu:** Hoàn thiện concept, khảo sát và tài liệu để chuyển G1.  
@@ -23,21 +23,21 @@
 
 ---
 
-### 🟡 G2 — Mở rộng (Tăng giá trị)
-**Mục tiêu:** Nâng cao trải nghiệm và tăng tỷ lệ chuyển đổi.  
-- Bộ lọc theo ngành, mức giá, tình trạng, mã môn.  
-- Wishlist / theo dõi; thông báo khi có sách khớp yêu cầu.  
-- Tối ưu thao tác (one-tap upload ảnh, autosave).  
-**Đo lường:** tỉ lệ xem → liên hệ đạt ngưỡng (xác định sau khảo sát).
-
----
-
-### 🟣 G3 — Beta thử nghiệm
+### 🟡 G2 — Beta thử nghiệm
 **Mục tiêu:** Triển khai giới hạn để thu feedback có cấu trúc và tinh chỉnh.  
 - Mở cho 1–2 lớp hoặc 1 khoa làm nhóm Beta.  
 - Thực hiện usability test, bug report, NPS.  
 - Tối ưu hiệu năng, sửa lỗi phổ biến.  
 **Kết quả mong đợi:** danh sách fix & priorities cho bản chính thức.
+
+---
+
+### 🟣 G3 — Mở rộng (Tăng giá trị)
+**Mục tiêu:** Nâng cao trải nghiệm và tăng tỷ lệ chuyển đổi.  
+- Bộ lọc theo ngành, mức giá, tình trạng, mã môn.  
+- Wishlist / theo dõi; thông báo khi có sách khớp yêu cầu.  
+- Tối ưu thao tác (one-tap upload ảnh, autosave).  
+**Đo lường:** tỉ lệ xem → liên hệ đạt ngưỡng (xác định sau khảo sát).
 
 ---
 
