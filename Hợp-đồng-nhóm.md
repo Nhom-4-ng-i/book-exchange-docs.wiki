@@ -59,8 +59,12 @@ Một item được coi là DONE nếu:
 - **Branching:** `main` (release), `dev` (tích hợp), feature branches `feature/<mô-tả>`.  
 - **Pull Request:** Mỗi PR phải kèm issue (link), mô tả, ảnh chụp nếu làm FE.  
 - **Review:** Ít nhất 1 người review trước merge.  
-- **Commit message:** Tiêu chuẩn (type: scope) e.g. `feat(auth): add login endpoint` (được viết theo dạng [commit convention](https://www.conventionalcommits.org/en/v1.0.0)).
-
+- **Commit message:** Tiêu chuẩn (type: scope) e.g. `feat(auth): add login endpoint` (được viết theo dạng [commit convention](https://www.conventionalcommits.org/en/v1.0.0)). Hướng dẫn cách viết nhanh trong VScode:
+1. Tải Extension có tên "Conventional Commits" như hình dưới
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/10ff0f84-8bfb-4913-a19e-93e03e247876" />
+2. Khi viết commit thì dùng thao tác trên bàn phím Ctrl + Shift + P rồi chọn cái "Conventional Commits"
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3e86bf96-39ea-459f-83db-084ce1ee537b" />
+3. Sau đó thực hiện lựa theo hướng dẫn của nó là hoàn thành.
 ---
 
 ## 7. Quản lý công việc
