@@ -51,7 +51,7 @@ Cho phép người dùng (người bán) đăng bài bán sách hoặc tài li�
 
 ## Diagram
 
-<img width="50%" alt="Screenshot 2025-10-10 at 00 43 48" src="https://scontent.fsgn5-5.fna.fbcdn.net/v/t1.15752-9/553754424_1933415237558396_4067990400441829361_n.png?_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHRTl_wio2V0X-x2vzyLXKmJ8d1OLj5zyMnx3U4uPnPIwQWfC47Wh7eSKGsFf-x4De2ecfoYFmGg7sCNVh6ZfVQ&_nc_ohc=TH5Oa6vndCQQ7kNvwFW7X6v&_nc_oc=Adk7F2vltoVGYTYRr24zPY_G-HROEKMj_RBepu15h-kDy5EtgdvX24FzZxdYqL0gPO8&_nc_zt=23&_nc_ht=scontent.fsgn5-5.fna&oh=03_Q7cD3gHC_zRMaQfrJZ-yHzLCoA543WntVYo0WXIWWOVsoBdTHg&oe=690F5F59" />
+<img width="50%" alt="Screenshot 2025-10-10 at 00 43 48" src="https://github.com/Nhom-4-ng-i/book-exchange-docs/blob/main/Bản%20sao%20của%20mobile-Đăng%20bài.drawio.png" />
 
 ## Link Diagram: https://drive.google.com/file/d/1hcKdUgXWD_k8ivByV3XsfVPcRf0nmP2x/view?usp=sharing
 
@@ -97,7 +97,7 @@ Giúp người mua gửi yêu cầu mua sách/tài liệu và giúp người bá
 
 ## Diagram
 
-<img width="50%" alt="Screenshot 2025-10-10 at 00 42 22" src="https://scontent.fsgn5-5.fna.fbcdn.net/v/t1.15752-9/553447296_1325662369053767_2544911713991122445_n.png?_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeH2zk22A98TBYolX1Mj1Q9pe7_9zY2mjxZ7v_3NjaaPFu098P9EJliGcv9y0ckDQRIGbUBF1cvUwqUXMoLbLBUV&_nc_ohc=pHoTN6BtemUQ7kNvwGfZmBW&_nc_oc=AdmRrWYfl3IN_VrgyUtwOtukE_KtkFZY06KuzkiRA8hKnB2o4trTdgbQVFcHt-Tl724&_nc_zt=23&_nc_ht=scontent.fsgn5-5.fna&oh=03_Q7cD3gFLqRLN6TXP7ERGuMPfpKTi08FGexKIWJtwmMJ9YMXkNA&oe=690F8172" />
+<img width="50%" alt="Screenshot 2025-10-10 at 00 42 22" src="https://github.com/Nhom-4-ng-i/book-exchange-docs/blob/main/Bản%20sao%20của%20mobile-Giao%20dịch.drawio.png" />
 
 ## Link Diagram: https://drive.google.com/file/d/1hcKdUgXWD_k8ivByV3XsfVPcRf0nmP2x/view?usp=sharing
 
@@ -116,7 +116,7 @@ Cho phép người mua dễ dàng theo dõi trạng thái các đơn hàng của
 
 ## Diagram
 
-<img width="50%" alt="Screenshot 2025-10-10 at 00 45 41" src="https://scontent.fsgn5-5.fna.fbcdn.net/v/t1.15752-9/554817717_829934882944194_3899796145262631785_n.png?_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeH1UJvz0_16wU4CXYXdzUpF0Du28pLMWxfQO7byksxbF_pl5_UxwhfAK8ZSnc3-vcFMgzDfeKd8z4NMQPIdDJdL&_nc_ohc=3QWhFIF51usQ7kNvwE4-f22&_nc_oc=AdmpWiKNQLN2qbqD5byFhasqKb9Q8_zJnSvenys1wuXQ3l8o3j4rlnfMxtd4NUm0kwU&_nc_zt=23&_nc_ht=scontent.fsgn5-5.fna&oh=03_Q7cD3gEntxMFMgNLOzx2Mh9In_aDYMQq_AcUHwxqQPxlXSIO4A&oe=690F7E61" />
+<img width="50%" alt="Screenshot 2025-10-10 at 00 45 41" src="https://github.com/Nhom-4-ng-i/book-exchange-docs/blob/main/Bản%20sao%20của%20mobile-Giỏ%20hàng.drawio.png" />
 
 ## Link Diagram: https://drive.google.com/file/d/1hcKdUgXWD_k8ivByV3XsfVPcRf0nmP2x/view?usp=sharing
 
